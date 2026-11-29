@@ -48,8 +48,474 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-11-28 01:07",
+  "updatedAt": "2026-11-29 01:02",
   "editions": [
+    {
+      "date": "2026-11-29",
+      "weekday": "周日",
+      "issue": 15,
+      "updatedAt": "2026-11-29 01:02",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261129-ai-1",
+              "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+              "desc": "一个AI应用从想法到落地，往往要跨过不少门槛： 从开发环境搭建、数据预处理，到模型训练微调、推理部署上线，每一步都离不开算力的支撑，也需要计算资源、运行环境、数据存储和任务调度的协同配合。 但对很多企业和开发者来说，这些环节往往分散在不同的。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+                  "url": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：双城联动首发｜共绩算力云平台，一站式跑通",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8F%8C%E5%9F%8E%E8%81%94%E5%8A%A8%E9%A6%96%E5%8F%91%EF%BD%9C%E5%85%B1%E7%BB%A9%E7%AE%97%E5%8A%9B%E4%BA%91%E5%B9%B3%E5%8F%B0%20%E4%B8%80%E7%AB%99%E5%BC%8F%E8%B7%91%E9%80%9A%20AI%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：双城联动首发｜共绩算力云平台，一站式跑通",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%8C%E5%9F%8E%E8%81%94%E5%8A%A8%E9%A6%96%E5%8F%91%EF%BD%9C%E5%85%B1%E7%BB%A9%E7%AE%97%E5%8A%9B%E4%BA%91%E5%B9%B3%E5%8F%B0%20%E4%B8%80%E7%AB%99%E5%BC%8F%E8%B7%91%E9%80%9A%20AI%20"
+                }
+              ]
+            },
+            {
+              "id": "20261129-ai-2",
+              "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+              "desc": "来自量子位的热点：刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+                  "url": "https://www.qbitai.com/2026/11/513535.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：刚刚，8192张昇腾训出285B大模型！",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%88%9A%E5%88%9A%208192%E5%BC%A0%E6%98%87%E8%85%BE%E8%AE%AD%E5%87%BA285B%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E6%9D%83%E9%87%8D%E5%BC%80%E6%BA%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：刚刚，8192张昇腾训出285B大模型！",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%88%9A%E5%88%9A%208192%E5%BC%A0%E6%98%87%E8%85%BE%E8%AE%AD%E5%87%BA285B%E5%A4%A7%E6%A8%A1%E5%9E%8B%20%E6%9D%83%E9%87%8D%E5%BC%80%E6%BA%90"
+                }
+              ]
+            },
+            {
+              "id": "20261129-ai-3",
+              "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+              "desc": "IT之家 11 月 29 日消息，早在 Copilot+ PC 出现之前，微软和其合作伙伴就已经在推销可跑本地模型的“AI PC”了，只是那时搭载的神经网络处理器（NPU）性能更弱。到了 Copilot+ PC，微软的说法变成 AI 终于在。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+                  "url": "https://www.ithome.com/1/034/031.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：戴尔高管：早年 AI PC 或操之过急，",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%88%B4%E5%B0%94%E9%AB%98%E7%AE%A1%EF%BC%9A%E6%97%A9%E5%B9%B4%20AI%20PC%20%E6%88%96%E6%93%8D%E4%B9%8B%E8%BF%87%E6%80%A5%20%E7%8E%B0%E5%9C%A8%E6%AF%94%E4%BB%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：戴尔高管：早年 AI PC 或操之过急，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%B4%E5%B0%94%E9%AB%98%E7%AE%A1%EF%BC%9A%E6%97%A9%E5%B9%B4%20AI%20PC%20%E6%88%96%E6%93%8D%E4%B9%8B%E8%BF%87%E6%80%A5%20%E7%8E%B0%E5%9C%A8%E6%AF%94%E4%BB%A5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261129-social-1",
+              "title": "从“深圳时间”到“天宫”迎客",
+              "desc": "来自百度热搜的热点：从“深圳时间”到“天宫”迎客。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "从“深圳时间”到“天宫”迎客",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8E%E2%80%9C%E6%B7%B1%E5%9C%B3%E6%97%B6%E9%97%B4%E2%80%9D%E5%88%B0%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E8%BF%8E%E5%AE%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：从“深圳时间”到“天宫”迎客",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8E%E2%80%9C%E6%B7%B1%E5%9C%B3%E6%97%B6%E9%97%B4%E2%80%9D%E5%88%B0%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E8%BF%8E%E5%AE%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：从“深圳时间”到“天宫”迎客",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8E%E2%80%9C%E6%B7%B1%E5%9C%B3%E6%97%B6%E9%97%B4%E2%80%9D%E5%88%B0%E2%80%9C%E5%A4%A9%E5%AE%AB%E2%80%9D%E8%BF%8E%E5%AE%A2"
+                }
+              ]
+            },
+            {
+              "id": "20261129-social-2",
+              "title": "梅朗雄：没有人能在军事上击败中国",
+              "desc": "来自百度热搜的热点：梅朗雄：没有人能在军事上击败中国。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "梅朗雄：没有人能在军事上击败中国",
+                  "url": "https://m.baidu.com/s?word=%E6%A2%85%E6%9C%97%E9%9B%84%EF%BC%9A%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：梅朗雄：没有人能在军事上击败中国",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%A2%85%E6%9C%97%E9%9B%84%EF%BC%9A%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：梅朗雄：没有人能在军事上击败中国",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%A2%85%E6%9C%97%E9%9B%84%EF%BC%9A%E6%B2%A1%E6%9C%89%E4%BA%BA%E8%83%BD%E5%9C%A8%E5%86%9B%E4%BA%8B%E4%B8%8A%E5%87%BB%E8%B4%A5%E4%B8%AD%E5%9B%BD"
+                }
+              ]
+            },
+            {
+              "id": "20261129-social-3",
+              "title": "30万亿市场大调整：大额存单10万能买",
+              "desc": "来自百度热搜的热点：30万亿市场大调整：大额存单10万能买。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "30万亿市场大调整：大额存单10万能买",
+                  "url": "https://m.baidu.com/s?word=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：30万亿市场大调整：大额存单10万能买",
+                  "url": "https://www.zhihu.com/search?type=content&q=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：30万亿市场大调整：大额存单10万能买",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=30%E4%B8%87%E4%BA%BF%E5%B8%82%E5%9C%BA%E5%A4%A7%E8%B0%83%E6%95%B4%EF%BC%9A%E5%A4%A7%E9%A2%9D%E5%AD%98%E5%8D%9510%E4%B8%87%E8%83%BD%E4%B9%B0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261129-meme-1",
+              "title": "「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发布者将承担哪",
+              "desc": "据多家媒体报道，有网友发视频称，近日，她在上课时，一只七八厘米长的老鼠钻进自己的阔腿裤，快窜至腰间。为避免惊吓到学生、引发混乱，她强压恐惧，隔着裤子捏住老鼠，等到下课间隙独自到卫生间处理。 这一事件在网络热传，引发众多讨论。有人直呼“又心疼。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "「老鼠钻进女老师裤子」被网友质疑为流量剧本，平台回应一经查实必从严处理，若属实发",
+                  "url": "https://www.zhihu.com/question/2109593802969019600"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：「老鼠钻进女老师裤子」被网友质疑为流量剧",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E3%80%8C%E8%80%81%E9%BC%A0%E9%92%BB%E8%BF%9B%E5%A5%B3%E8%80%81%E5%B8%88%E8%A3%A4%E5%AD%90%E3%80%8D%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%B4%A8%E7%96%91%E4%B8%BA%E6%B5%81%E9%87%8F%E5%89%A7%E6%9C%AC%20%E5%B9%B3%E5%8F%B0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：「老鼠钻进女老师裤子」被网友质疑为流量剧",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E3%80%8C%E8%80%81%E9%BC%A0%E9%92%BB%E8%BF%9B%E5%A5%B3%E8%80%81%E5%B8%88%E8%A3%A4%E5%AD%90%E3%80%8D%E8%A2%AB%E7%BD%91%E5%8F%8B%E8%B4%A8%E7%96%91%E4%B8%BA%E6%B5%81%E9%87%8F%E5%89%A7%E6%9C%AC%20%E5%B9%B3%E5%8F%B0"
+                }
+              ]
+            },
+            {
+              "id": "20261129-meme-2",
+              "title": "阿姨买120g金条藏鞋里寄网友被拦截",
+              "desc": "来自百度热搜的热点：阿姨买120g金条藏鞋里寄网友被拦截。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "阿姨买120g金条藏鞋里寄网友被拦截",
+                  "url": "https://m.baidu.com/s?word=%E9%98%BF%E5%A7%A8%E4%B9%B0120g%E9%87%91%E6%9D%A1%E8%97%8F%E9%9E%8B%E9%87%8C%E5%AF%84%E7%BD%91%E5%8F%8B%E8%A2%AB%E6%8B%A6%E6%88%AA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：阿姨买120g金条藏鞋里寄网友被拦截",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%98%BF%E5%A7%A8%E4%B9%B0120g%E9%87%91%E6%9D%A1%E8%97%8F%E9%9E%8B%E9%87%8C%E5%AF%84%E7%BD%91%E5%8F%8B%E8%A2%AB%E6%8B%A6%E6%88%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：阿姨买120g金条藏鞋里寄网友被拦截",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%98%BF%E5%A7%A8%E4%B9%B0120g%E9%87%91%E6%9D%A1%E8%97%8F%E9%9E%8B%E9%87%8C%E5%AF%84%E7%BD%91%E5%8F%8B%E8%A2%AB%E6%8B%A6%E6%88%AA"
+                }
+              ]
+            },
+            {
+              "id": "20261129-meme-3",
+              "title": "芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？",
+              "desc": "来自知乎热榜的热点：芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "芒果台的《后会友期》第七期上播出后，为什么网友的观感和观察室嘉宾反差如此之大？",
+                  "url": "https://www.zhihu.com/question/2109608896067380200"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：芒果台的《后会友期》第七期上播出后，为什",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%8A%92%E6%9E%9C%E5%8F%B0%E7%9A%84%E3%80%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E3%80%8B%E7%AC%AC%E4%B8%83%E6%9C%9F%E4%B8%8A%E6%92%AD%E5%87%BA%E5%90%8E%20%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BD%91%E5%8F%8B%E7%9A%84"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：芒果台的《后会友期》第七期上播出后，为什",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%8A%92%E6%9E%9C%E5%8F%B0%E7%9A%84%E3%80%8A%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E3%80%8B%E7%AC%AC%E4%B8%83%E6%9C%9F%E4%B8%8A%E6%92%AD%E5%87%BA%E5%90%8E%20%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BD%91%E5%8F%8B%E7%9A%84"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261129-edu-1",
+              "title": "德胜学区初中盘点：无弱校的「第一梯队」学区",
+              "desc": "德胜学区初中含四中、八中、十三中、十三分什刹海校区、三帆、三帆裕中、北师大二附中西城实验、西城外国语等。小学端有实验二小德胜校区、育翔、五路通、西师附小、三帆附小，是西城公认顶配学区。",
+              "take": "五路通小学所在的德胜学区，兜底校质量全区最高，这是它的底牌。",
+              "tags": [
+                "德胜学区",
+                "初中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261129-edu-2",
+              "title": "幼升小到小升初的完整时间线（西城）",
+              "desc": "4 月 30 日前完成毕业生信息核对；5 月 8-14 日受理外区/外省市回西城审核；5 月下旬直升资格认定；5 月 19-21 日一次性填报全部入学意向；6 月完成全区派位等批次；7 月 2 日学区派位录取，7 月上旬发通知书。",
+              "take": "西城升学是按月推进的流程战，5 月中下旬的填报窗口错过就只剩兜底。",
+              "tags": [
+                "时间线"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261129-edu-3",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261129-house-1",
+              "title": "731 政策对购房的直接影响：买房 ≠ 锁定学校",
+              "desc": "2020 年 7 月 31 日后购房，幼升小走多校划片（在学区或相邻学区内派位），「买哪套房 = 上哪所学校」的公式在西城已不成立。房子决定的是划片池，摇号与调剂仍有变数，二孩顺位是唯一的强确定项。",
+              "take": "为「某所学校」付高溢价的逻辑已经变了，为「学区整体质量」付费更稳。",
+              "tags": [
+                "731政策",
+                "购房逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 多校划片 买房",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%20%E5%A4%9A%E6%A0%A1%E5%88%92%E7%89%87%20%E4%B9%B0%E6%88%BF"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261129-house-2",
+              "title": "新明胡同：育翔/实验二小双划片的老社区",
+              "desc": "划片育翔小学与实验二小德胜校区，2021 年高点约 16 万/㎡，2026 年约 9.7 万/㎡（跌幅 40%）。社区老但紧邻人定湖公园，生活配套成熟，月成交稳定在 5 套上下，流通性不错。",
+              "take": "公园旁边的老社区，居住体验比数字上的「老」要好，适合实地验证。",
+              "tags": [
+                "改善盘",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新明胡同",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E6%98%8E%E8%83%A1%E5%90%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261129-house-3",
+              "title": "德胜里一区：1987 年楼龄，成交活跃的育翔划片盘",
+              "desc": "育翔小学划片，1987 年建成，18 层带电梯塔楼，10 月成交 48-60㎡ 户型单价 10.3-11.4 万/㎡。满五唯一房源为主，挂牌价与成交价差距不大，是德胜置换链条里的标准盘。",
+              "take": "带电梯的老塔楼比无电梯板楼抗跌，看房时先看楼体形态再谈价格。",
+              "tags": [
+                "育翔划片",
+                "成交活跃"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德胜里一区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E8%83%9C%E9%87%8C%E4%B8%80%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "weekday": "周六",
