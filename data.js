@@ -48,8 +48,465 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-11-29 01:02",
+  "updatedAt": "2026-11-30 01:09",
   "editions": [
+    {
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "issue": 16,
+      "updatedAt": "2026-11-30 01:09",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261130-ai-1",
+              "title": "第二十八届高交会科学智能分论坛：从理解科学到自主实验，AI4S如何跨越产业化拐点？",
+              "desc": "当大模型开始调用科研软件，机器人能够执行实验，算法直接进入电池与中药研发流程，AI for Science所改变的，已不只是科研中的某一个环节，也在改变科学发现走向产业应用的方式。 2026年11月26日，深圳宝安。 第二十八届中国国际高新。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "第二十八届高交会科学智能分论坛：从理解科学到自主实验，AI4S如何跨越产业化拐点",
+                  "url": "https://www.leiphone.com/category/ai/c8sG7O6YKz3vKB6a.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：第二十八届高交会科学智能分论坛：从理解科",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AB%E5%B1%8A%E9%AB%98%E4%BA%A4%E4%BC%9A%E7%A7%91%E5%AD%A6%E6%99%BA%E8%83%BD%E5%88%86%E8%AE%BA%E5%9D%9B%EF%BC%9A%E4%BB%8E%E7%90%86%E8%A7%A3%E7%A7%91%E5%AD%A6%E5%88%B0%E8%87%AA%E4%B8%BB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：第二十八届高交会科学智能分论坛：从理解科",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%85%AB%E5%B1%8A%E9%AB%98%E4%BA%A4%E4%BC%9A%E7%A7%91%E5%AD%A6%E6%99%BA%E8%83%BD%E5%88%86%E8%AE%BA%E5%9D%9B%EF%BC%9A%E4%BB%8E%E7%90%86%E8%A7%A3%E7%A7%91%E5%AD%A6%E5%88%B0%E8%87%AA%E4%B8%BB"
+                }
+              ]
+            },
+            {
+              "id": "20261130-ai-2",
+              "title": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+              "desc": "IT之家 11 月 30 日消息，知名人工智能研究者杨立昆（Yann LeCun）正在反驳业界对扩大文本型 LLM（大语言模型的简称）规模的严重依赖。他认为，只用书面数据训练系统，永远不可能产生达到人类水平的智能。在近日的一次访谈中，杨立昆。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "杨立昆：仅靠文本训练 AI 永远无法达到人类水平智能",
+                  "url": "https://www.ithome.com/1/034/261.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：杨立昆：仅靠文本训练 AI 永远无法达到",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%9D%A8%E7%AB%8B%E6%98%86%EF%BC%9A%E4%BB%85%E9%9D%A0%E6%96%87%E6%9C%AC%E8%AE%AD%E7%BB%83%20AI%20%E6%B0%B8%E8%BF%9C%E6%97%A0%E6%B3%95%E8%BE%BE%E5%88%B0%E4%BA%BA%E7%B1%BB%E6%B0%B4%E5%B9%B3"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：杨立昆：仅靠文本训练 AI 永远无法达到",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%A8%E7%AB%8B%E6%98%86%EF%BC%9A%E4%BB%85%E9%9D%A0%E6%96%87%E6%9C%AC%E8%AE%AD%E7%BB%83%20AI%20%E6%B0%B8%E8%BF%9C%E6%97%A0%E6%B3%95%E8%BE%BE%E5%88%B0%E4%BA%BA%E7%B1%BB%E6%B0%B4%E5%B9%B3"
+                }
+              ]
+            },
+            {
+              "id": "20261130-ai-3",
+              "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产",
+              "desc": "来自量子位的热点：无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI开始创造生产力。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "无需Agent！Manifold AI流形空间登顶RoboDojo主榜，物理AI",
+                  "url": "https://www.qbitai.com/2026/11/513753.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：无需Agent！Manifold AI流",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%97%A0%E9%9C%80Agent%20Manifold%20AI%E6%B5%81%E5%BD%A2%E7%A9%BA%E9%97%B4%E7%99%BB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：无需Agent！Manifold AI流",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A0%E9%9C%80Agent%20Manifold%20AI%E6%B5%81%E5%BD%A2%E7%A9%BA%E9%97%B4%E7%99%BB"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261130-social-1",
+              "title": "神23返回舱着陆 五星红旗迎风飘扬",
+              "desc": "来自百度热搜的热点：神23返回舱着陆 五星红旗迎风飘扬。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "神23返回舱着陆 五星红旗迎风飘扬",
+                  "url": "https://m.baidu.com/s?word=%E7%A5%9E23%E8%BF%94%E5%9B%9E%E8%88%B1%E7%9D%80%E9%99%86+%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%BF%8E%E9%A3%8E%E9%A3%98%E6%89%AC&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：神23返回舱着陆 五星红旗迎风飘扬",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%A5%9E23%E8%BF%94%E5%9B%9E%E8%88%B1%E7%9D%80%E9%99%86%20%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%BF%8E%E9%A3%8E%E9%A3%98%E6%89%AC"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：神23返回舱着陆 五星红旗迎风飘扬",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A5%9E23%E8%BF%94%E5%9B%9E%E8%88%B1%E7%9D%80%E9%99%86%20%E4%BA%94%E6%98%9F%E7%BA%A2%E6%97%97%E8%BF%8E%E9%A3%8E%E9%A3%98%E6%89%AC"
+                }
+              ]
+            },
+            {
+              "id": "20261130-social-2",
+              "title": "民生服务守护“一老一小”",
+              "desc": "来自百度热搜的热点：民生服务守护“一老一小”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "民生服务守护“一老一小”",
+                  "url": "https://m.baidu.com/s?word=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：民生服务守护“一老一小”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：民生服务守护“一老一小”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B0%91%E7%94%9F%E6%9C%8D%E5%8A%A1%E5%AE%88%E6%8A%A4%E2%80%9C%E4%B8%80%E8%80%81%E4%B8%80%E5%B0%8F%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261130-social-3",
+              "title": "巴航天员出舱 自己拉上拉链保暖",
+              "desc": "来自百度热搜的热点：巴航天员出舱 自己拉上拉链保暖。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "巴航天员出舱 自己拉上拉链保暖",
+                  "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1+%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：巴航天员出舱 自己拉上拉链保暖",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%20%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：巴航天员出舱 自己拉上拉链保暖",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E8%88%AA%E5%A4%A9%E5%91%98%E5%87%BA%E8%88%B1%20%E8%87%AA%E5%B7%B1%E6%8B%89%E4%B8%8A%E6%8B%89%E9%93%BE%E4%BF%9D%E6%9A%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261130-meme-1",
+              "title": "“我在中国过‘黑五’”为什么火了",
+              "desc": "来自百度热搜的热点：“我在中国过‘黑五’”为什么火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“我在中国过‘黑五’”为什么火了",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E6%88%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%BF%87%E2%80%98%E9%BB%91%E4%BA%94%E2%80%99%E2%80%9D%E4%B8%BA%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“我在中国过‘黑五’”为什么火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E6%88%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%BF%87%E2%80%98%E9%BB%91%E4%BA%94%E2%80%99%E2%80%9D%E4%B8%BA%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“我在中国过‘黑五’”为什么火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E6%88%91%E5%9C%A8%E4%B8%AD%E5%9B%BD%E8%BF%87%E2%80%98%E9%BB%91%E4%BA%94%E2%80%99%E2%80%9D%E4%B8%BA%E4%BB%80%E4%B9%88%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261130-meme-2",
+              "title": "乡村振兴“好样子”",
+              "desc": "来自百度热搜的热点：乡村振兴“好样子”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "乡村振兴“好样子”",
+                  "url": "https://m.baidu.com/s?word=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：乡村振兴“好样子”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：乡村振兴“好样子”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B9%A1%E6%9D%91%E6%8C%AF%E5%85%B4%E2%80%9C%E5%A5%BD%E6%A0%B7%E5%AD%90%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261130-meme-3",
+              "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价",
+              "desc": "来自知乎热榜的热点：男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+15，如何评价本场比赛？",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "男篮世预赛，中国男篮加时 100-101 黎巴嫩男篮，李弘权30分，周琦21+1",
+                  "url": "https://www.zhihu.com/question/2110493581592848400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：男篮世预赛，中国男篮加时 100-101",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%20%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%20100-101%20%E9%BB%8E%E5%B7%B4%E5%AB%A9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：男篮世预赛，中国男篮加时 100-101",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%B7%E7%AF%AE%E4%B8%96%E9%A2%84%E8%B5%9B%20%E4%B8%AD%E5%9B%BD%E7%94%B7%E7%AF%AE%E5%8A%A0%E6%97%B6%20100-101%20%E9%BB%8E%E5%B7%B4%E5%AB%A9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261130-edu-1",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261130-edu-2",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261130-edu-3",
+              "title": "初中新增「三年一学位」：学位记录小学初中分开算",
+              "desc": "自 2026 年 5 月起，房产地址用于转学或回西城升初中后，登记当年至初中毕业原则上不再提供转学及回区初中学位。小学「六年一学位」与初中「三年一学位」独立记录、互不干扰。",
+              "take": "买二手学区房前要同时查小学和初中的学位占用记录，两个系统是分开的。",
+              "tags": [
+                "学位政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261130-house-1",
+              "title": "总价段分布：500-800 万是德胜的主战场",
+              "desc": "10 月成交中 500-800 万占 74%，这就是德胜刚改家庭的主力区间。低于 500 万的多为小面积或特殊房况，高于 900 万的塔尖房源买家池小、去化慢，议价空间反而更大。",
+              "take": "你的预算落在主力区间，选择最多、可以慢慢挑；越偏离主力，越要警惕流动性。",
+              "tags": [
+                "预算规划"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261130-house-2",
+              "title": "新风南里：同一小区同一周，单价能差 4.6 万",
+              "desc": "10 月同一周内：35.6㎡ 一居成交 486 万（13.65 万/㎡），62.8㎡ 两居成交 567 万（9.03 万/㎡）。小户型的价格按「最低上车门槛」定价，不看每平米值多少，看最少多少钱能进来。",
+              "take": "均价是小户型的记分牌——你买大户型，就别被小户型的高单价吓到。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风南里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E5%8D%97%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261130-house-3",
+              "title": "裕中西里 / 裕中东里：德胜的成交量发动机",
+              "desc": "三帆附小划片，两个小区 10 月各成交 11 套并列第一，单价多在 8-11 万、总价 500-700 万，挂牌量大、流通性最好。80% 直升三帆中学的通路在这两个老院子里兑现得最直接。",
+              "take": "预算 600 万上下求直升确定性，这两个盘是绕不开的第一站。",
+              "tags": [
+                "三帆附小",
+                "走量盘"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：裕中西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E8%A3%95%E4%B8%AD%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "weekday": "周日",
