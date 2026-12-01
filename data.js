@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-11-30 01:09",
+  "updatedAt": "2026-12-01 01:35",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "weekday": "周二",
+      "issue": 17,
+      "updatedAt": "2026-12-01 01:35",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261201-ai-1",
+              "title": "FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA",
+              "desc": "聚焦 AI Systems、Agent Infrastructure 与 AI for Systems，探索大模型与 Agent 时代的下一代计算底座。 作者丨张岂萍 编辑丨张 驰 微软亚洲研究院高级研究员刘璟（Jing Liu）今日在社交。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA",
+                  "url": "https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：FAST 最佳论文得主、微软亚研刘璟，将",
+                  "url": "https://www.zhihu.com/search?type=content&q=FAST%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%BE%97%E4%B8%BB%E3%80%81%E5%BE%AE%E8%BD%AF%E4%BA%9A%E7%A0%94%E5%88%98%E7%92%9F%20%E5%B0%86%E5%85%A5%E8%81%8C%E7%8A%B9%E4%BB%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：FAST 最佳论文得主、微软亚研刘璟，将",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=FAST%20%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%E5%BE%97%E4%B8%BB%E3%80%81%E5%BE%AE%E8%BD%AF%E4%BA%9A%E7%A0%94%E5%88%98%E7%92%9F%20%E5%B0%86%E5%85%A5%E8%81%8C%E7%8A%B9%E4%BB%96"
+                }
+              ]
+            },
+            {
+              "id": "20261201-ai-2",
+              "title": "谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能",
+              "desc": "IT之家 12 月 1 日消息，谷歌正在撤回今年早些时候宣布的一项有争议的政策调整，该政策原本允许这家科技巨头利用用户的搜索记录来训练其人工智能模型，除非用户完全关闭搜索记录功能。 按照旧政策，谷歌可以调取用户在搜索、地图、购物、航班、酒店。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "谷歌让步：用户不用再为了阻止 AI 训练而关闭搜索历史记录功能",
+                  "url": "https://www.ithome.com/1/034/771.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：谷歌让步：用户不用再为了阻止 AI 训练",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B0%B7%E6%AD%8C%E8%AE%A9%E6%AD%A5%EF%BC%9A%E7%94%A8%E6%88%B7%E4%B8%8D%E7%94%A8%E5%86%8D%E4%B8%BA%E4%BA%86%E9%98%BB%E6%AD%A2%20AI%20%E8%AE%AD%E7%BB%83%E8%80%8C%E5%85%B3%E9%97%AD%E6%90%9C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：谷歌让步：用户不用再为了阻止 AI 训练",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B0%B7%E6%AD%8C%E8%AE%A9%E6%AD%A5%EF%BC%9A%E7%94%A8%E6%88%B7%E4%B8%8D%E7%94%A8%E5%86%8D%E4%B8%BA%E4%BA%86%E9%98%BB%E6%AD%A2%20AI%20%E8%AE%AD%E7%BB%83%E8%80%8C%E5%85%B3%E9%97%AD%E6%90%9C"
+                }
+              ]
+            },
+            {
+              "id": "20261201-ai-3",
+              "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+              "desc": "来自量子位的热点：70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+                  "url": "https://www.qbitai.com/2026/11/513919.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：70+机器人公司投出具身第一云：优化Eg",
+                  "url": "https://www.zhihu.com/search?type=content&q=70%2B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%8A%95%E5%87%BA%E5%85%B7%E8%BA%AB%E7%AC%AC%E4%B8%80%E4%BA%91%EF%BC%9A%E4%BC%98%E5%8C%96Ego%E8%A7%86%E9%A2%91%E4%BD%8D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：70+机器人公司投出具身第一云：优化Eg",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=70%2B%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%85%AC%E5%8F%B8%E6%8A%95%E5%87%BA%E5%85%B7%E8%BA%AB%E7%AC%AC%E4%B8%80%E4%BA%91%EF%BC%9A%E4%BC%98%E5%8C%96Ego%E8%A7%86%E9%A2%91%E4%BD%8D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261201-social-1",
+              "title": "无人驾驶加速驶向现实生活",
+              "desc": "来自百度热搜的热点：无人驾驶加速驶向现实生活。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "无人驾驶加速驶向现实生活",
+                  "url": "https://m.baidu.com/s?word=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：无人驾驶加速驶向现实生活",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：无人驾驶加速驶向现实生活",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A0%E4%BA%BA%E9%A9%BE%E9%A9%B6%E5%8A%A0%E9%80%9F%E9%A9%B6%E5%90%91%E7%8E%B0%E5%AE%9E%E7%94%9F%E6%B4%BB"
+                }
+              ]
+            },
+            {
+              "id": "20261201-social-2",
+              "title": "排队到2027年！这一行业非常缺人",
+              "desc": "来自百度热搜的热点：排队到2027年！这一行业非常缺人。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "排队到2027年！这一行业非常缺人",
+                  "url": "https://m.baidu.com/s?word=%E6%8E%92%E9%98%9F%E5%88%B02027%E5%B9%B4%EF%BC%81%E8%BF%99%E4%B8%80%E8%A1%8C%E4%B8%9A%E9%9D%9E%E5%B8%B8%E7%BC%BA%E4%BA%BA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：排队到2027年！这一行业非常缺人",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%8E%92%E9%98%9F%E5%88%B02027%E5%B9%B4%20%E8%BF%99%E4%B8%80%E8%A1%8C%E4%B8%9A%E9%9D%9E%E5%B8%B8%E7%BC%BA%E4%BA%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：排队到2027年！这一行业非常缺人",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8E%92%E9%98%9F%E5%88%B02027%E5%B9%B4%20%E8%BF%99%E4%B8%80%E8%A1%8C%E4%B8%9A%E9%9D%9E%E5%B8%B8%E7%BC%BA%E4%BA%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261201-social-3",
+              "title": "12名师范生入职三月等来一句不能聘",
+              "desc": "来自百度热搜的热点：12名师范生入职三月等来一句不能聘。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "12名师范生入职三月等来一句不能聘",
+                  "url": "https://m.baidu.com/s?word=12%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：12名师范生入职三月等来一句不能聘",
+                  "url": "https://www.zhihu.com/search?type=content&q=12%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：12名师范生入职三月等来一句不能聘",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=12%E5%90%8D%E5%B8%88%E8%8C%83%E7%94%9F%E5%85%A5%E8%81%8C%E4%B8%89%E6%9C%88%E7%AD%89%E6%9D%A5%E4%B8%80%E5%8F%A5%E4%B8%8D%E8%83%BD%E8%81%98"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261201-meme-1",
+              "title": "如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？",
+              "desc": "近期《两京十五日》播出，但是多年前的《大明风华》被网友搬了出来，对比朱瞻基这个角色的演绎。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？",
+                  "url": "https://www.zhihu.com/question/2109578734303037400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待电视剧《两京十五日》播出后，朱亚",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E7%94%B5%E8%A7%86%E5%89%A7%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E6%92%AD%E5%87%BA%E5%90%8E%20%E6%9C%B1%E4%BA%9A%E6%96%87%E7%89%88%E7%9A%84%E6%9C%B1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待电视剧《两京十五日》播出后，朱亚",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E7%94%B5%E8%A7%86%E5%89%A7%E3%80%8A%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E3%80%8B%E6%92%AD%E5%87%BA%E5%90%8E%20%E6%9C%B1%E4%BA%9A%E6%96%87%E7%89%88%E7%9A%84%E6%9C%B1"
+                }
+              ]
+            },
+            {
+              "id": "20261201-meme-2",
+              "title": "如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全",
+              "desc": "近日，2027中缅瑞丽—木姐跨国半程马拉松开启报名，“部分赛程在缅甸”的信息引发网友关注，很多网友期待“一马跑两国”的别样体验，也有个别网友担心参赛者的安全。11月29日，赛事承办单位向极目新闻记者回应称，赛事确有700多米赛程位于缅甸境内。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内",
+                  "url": "https://www.zhihu.com/question/2110686990966449400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待云南瑞丽中缅跨国半程马拉松首次要",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E4%BA%91%E5%8D%97%E7%91%9E%E4%B8%BD%E4%B8%AD%E7%BC%85%E8%B7%A8%E5%9B%BD%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%A6%96%E6%AC%A1%E8%A6%81%E6%B1%82%E9%80%89%E6%89%8B%E4%BD%A9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待云南瑞丽中缅跨国半程马拉松首次要",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E4%BA%91%E5%8D%97%E7%91%9E%E4%B8%BD%E4%B8%AD%E7%BC%85%E8%B7%A8%E5%9B%BD%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%A6%96%E6%AC%A1%E8%A6%81%E6%B1%82%E9%80%89%E6%89%8B%E4%BD%A9"
+                }
+              ]
+            },
+            {
+              "id": "20261201-meme-3",
+              "title": "“鲲鹏”之大 一屏装不下",
+              "desc": "来自百度热搜的热点：“鲲鹏”之大 一屏装不下。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“鲲鹏”之大 一屏装不下",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%B2%B2%E9%B9%8F%E2%80%9D%E4%B9%8B%E5%A4%A7+%E4%B8%80%E5%B1%8F%E8%A3%85%E4%B8%8D%E4%B8%8B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“鲲鹏”之大 一屏装不下",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E9%B2%B2%E9%B9%8F%E2%80%9D%E4%B9%8B%E5%A4%A7%20%E4%B8%80%E5%B1%8F%E8%A3%85%E4%B8%8D%E4%B8%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“鲲鹏”之大 一屏装不下",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E9%B2%B2%E9%B9%8F%E2%80%9D%E4%B9%8B%E5%A4%A7%20%E4%B8%80%E5%B1%8F%E8%A3%85%E4%B8%8D%E4%B8%8B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261201-edu-1",
+              "title": "初中到高中的通路：西城中考公办普高录取率 93.55%",
+              "desc": "2026 年西城约 1.56 万人中考，公办普高录取率 93.55%。德胜学区初中（德胜中学、华夏女中）平均分领跑全区。四中、八中、北师大实验、北师大附中等为头部高中，校额到校比例持续提高。",
+              "take": "进了西城初中只是起点，中考才是第一次真正分层，校额到校让普通初中也有通道。",
+              "tags": [
+                "中考",
+                "高中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261201-edu-2",
+              "title": "从高中到大学：北京高考格局与西城的位置",
+              "desc": "西城高中第一梯队为四中、八中、北师大实验、北师大附中等，清北录取与 985 率常年全市领先。北京高考以「强基计划 + 综合评价 + 统招」三条路并行，头部高中在综评和强基报名资源上优势明显。",
+              "take": "升学规划拉长到 12 年看：小学学区的意义是「起点站位」，真正分层在初升高和高考。",
+              "tags": [
+                "高考",
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京高考升学路径",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%20%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%20%E7%BB%BC%E5%90%88%E8%AF%84%E4%BB%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261201-edu-3",
+              "title": "官方信息渠道清单：政策以谁发布为准",
+              "desc": "西城升学政策的唯一权威出口是西城区教育考试中心（每年 4-5 月发布义务教育入学政策）与北京市教委官网；北京市义务教育入学服务平台为统一报名入口。公众号解读文章仅作参考，冲突时以官方为准。",
+              "take": "所有升学决策前，先去官方渠道核对当年原文——每年政策都有微调。",
+              "tags": [
+                "官方渠道"
+              ],
+              "links": [
+                {
+                  "platform": "北京市教委",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "北京市教育委员会官网",
+                  "url": "https://jw.beijing.gov.cn/"
+                },
+                {
+                  "platform": "北京市义务教育入学服务平台",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "义务教育入学服务平台",
+                  "url": "https://yjcx.bjedu.cn/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261201-house-1",
+              "title": "马甸南村：月成交 10 套的老盘，议价空间典型案例",
+              "desc": "10 月成交 10 套，76.6㎡ 三居从挂牌 795 万谈到 681 万（议价 14.3%）。1985-89 年楼龄，南北两居三居为主。议价率高的房子多半一开始就挂高了，谈价空间要按挂牌价的虚高程度算。",
+              "take": "在德胜没有「按挂牌价成交」的默认选项，平均折价 7-8% 是常态。",
+              "tags": [
+                "议价案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：马甸南村",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%A9%AC%E7%94%B8%E5%8D%97%E6%9D%91/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261201-house-2",
+              "title": "新外大街甲 8 号院：央产房集中，也是高折价警示区",
+              "desc": "1979-92 年央产房社区，62-87㎡ 南北户型 10.3-11.4 万/㎡。10 月曾出现 81.5㎡ 从 910 万砍到 603.6 万成交（折价 33.7%）的极端个案——反常低价背后往往有硬伤（楼层、学位、抵押、户型）。",
+              "take": "占坑心态捡漏之前，先把产权、抵押、学位占用三件事查透。",
+              "tags": [
+                "央产房",
+                "风险案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新外大街甲8号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E5%A4%96%E5%A4%A7%E8%A1%97%E7%94%B28%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261201-house-3",
+              "title": "户型结构：两居是德胜主力，三居改善行情开始回暖",
+              "desc": "10 月德胜成交：两居 59 套占近半（10.09 万/㎡），一居 28 套单价最硬（12.01 万/㎡），三居 33 套且单价环比上涨 0.2 万——改善客户入场，大三居行情回暖，四居成交极少、波动大。",
+              "take": "改善买三居正在变得有议价筹码：供应增多、行情刚抬头、卖家在让价。",
+              "tags": [
+                "户型选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "weekday": "周一",
