@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-01 01:35",
+  "updatedAt": "2026-12-02 01:56",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "weekday": "周三",
+      "issue": 18,
+      "updatedAt": "2026-12-02 01:56",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261202-ai-1",
+              "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
+              "desc": "12月1日，百度正式发布并开源文心 Unlimited SVG，能够以人类画师临摹作品的方式，一笔一画复刻原始图像，最终输出高度可编辑、可修改 SVG 矢量图。该模型仅约 0.5B 激活参数，可实时生成超过 10,000 个 Token 的。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键",
+                  "url": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：百度开源文心Unlimited SVG，",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%99%BE%E5%BA%A6%E5%BC%80%E6%BA%90%E6%96%87%E5%BF%83Unlimited%20SVG%20%E5%83%8F%E4%BA%BA%E4%B8%80%E6%A0%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：百度开源文心Unlimited SVG，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%99%BE%E5%BA%A6%E5%BC%80%E6%BA%90%E6%96%87%E5%BF%83Unlimited%20SVG%20%E5%83%8F%E4%BA%BA%E4%B8%80%E6%A0%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261202-ai-2",
+              "title": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”",
+              "desc": "IT之家 12 月 2 日消息，在华盛顿特区 GTC 大会期间，美国东部时间 12 月 1 日 15 点 40 分召开的《掌握你的智能：从开放模型到智能体》主题演讲中，英伟达开放模型与软件副总裁卡里 · 布里斯基（Kari Briski）围。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "告别手敲代码！英伟达高管预言：开源 AI 正掀起一场软件界的“工业革命”",
+                  "url": "https://www.ithome.com/1/035/393.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：告别手敲代码！英伟达高管预言：开源 AI",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%91%8A%E5%88%AB%E6%89%8B%E6%95%B2%E4%BB%A3%E7%A0%81%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%AB%98%E7%AE%A1%E9%A2%84%E8%A8%80%EF%BC%9A%E5%BC%80%E6%BA%90%20AI%20%E6%AD%A3%E6%8E%80%E8%B5%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：告别手敲代码！英伟达高管预言：开源 AI",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%91%8A%E5%88%AB%E6%89%8B%E6%95%B2%E4%BB%A3%E7%A0%81%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%AB%98%E7%AE%A1%E9%A2%84%E8%A8%80%EF%BC%9A%E5%BC%80%E6%BA%90%20AI%20%E6%AD%A3%E6%8E%80%E8%B5%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261202-ai-3",
+              "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+              "desc": "来自量子位的热点：黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Ag",
+                  "url": "https://www.qbitai.com/2026/12/514331.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：黄仁勋缺席GTC，英伟达照样放开源大招：",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%BC%BA%E5%B8%ADGTC%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%85%A7%E6%A0%B7%E6%94%BE%E5%BC%80%E6%BA%90%E5%A4%A7%E6%8B%9B%EF%BC%9A%E6%97%97%E8%88%B0%E5%BC%80%E6%BA%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：黄仁勋缺席GTC，英伟达照样放开源大招：",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E7%BC%BA%E5%B8%ADGTC%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%85%A7%E6%A0%B7%E6%94%BE%E5%BC%80%E6%BA%90%E5%A4%A7%E6%8B%9B%EF%BC%9A%E6%97%97%E8%88%B0%E5%BC%80%E6%BA%90"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261202-social-1",
+              "title": "巴菲特去世前一周还在吃雪糕谈生意",
+              "desc": "来自百度热搜的热点：巴菲特去世前一周还在吃雪糕谈生意。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "巴菲特去世前一周还在吃雪糕谈生意",
+                  "url": "https://m.baidu.com/s?word=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%E5%89%8D%E4%B8%80%E5%91%A8%E8%BF%98%E5%9C%A8%E5%90%83%E9%9B%AA%E7%B3%95%E8%B0%88%E7%94%9F%E6%84%8F&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：巴菲特去世前一周还在吃雪糕谈生意",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%E5%89%8D%E4%B8%80%E5%91%A8%E8%BF%98%E5%9C%A8%E5%90%83%E9%9B%AA%E7%B3%95%E8%B0%88%E7%94%9F%E6%84%8F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：巴菲特去世前一周还在吃雪糕谈生意",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96%E5%89%8D%E4%B8%80%E5%91%A8%E8%BF%98%E5%9C%A8%E5%90%83%E9%9B%AA%E7%B3%95%E8%B0%88%E7%94%9F%E6%84%8F"
+                }
+              ]
+            },
+            {
+              "id": "20261202-social-2",
+              "title": "中国人的三餐四季 正被世界看见",
+              "desc": "来自百度热搜的热点：中国人的三餐四季 正被世界看见。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国人的三餐四季 正被世界看见",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3+%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国人的三餐四季 正被世界看见",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%20%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国人的三餐四季 正被世界看见",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E4%B8%89%E9%A4%90%E5%9B%9B%E5%AD%A3%20%E6%AD%A3%E8%A2%AB%E4%B8%96%E7%95%8C%E7%9C%8B%E8%A7%81"
+                }
+              ]
+            },
+            {
+              "id": "20261202-social-3",
+              "title": "72岁长子回应巴菲特去世",
+              "desc": "来自百度热搜的热点：72岁长子回应巴菲特去世。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "72岁长子回应巴菲特去世",
+                  "url": "https://m.baidu.com/s?word=72%E5%B2%81%E9%95%BF%E5%AD%90%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：72岁长子回应巴菲特去世",
+                  "url": "https://www.zhihu.com/search?type=content&q=72%E5%B2%81%E9%95%BF%E5%AD%90%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：72岁长子回应巴菲特去世",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=72%E5%B2%81%E9%95%BF%E5%AD%90%E5%9B%9E%E5%BA%94%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261202-meme-1",
+              "title": "网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？",
+              "desc": "[视频]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么",
+                  "url": "https://www.zhihu.com/question/2110323116136035800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友称避风塘是用味精炸出来的，这一说法究",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E7%A7%B0%E9%81%BF%E9%A3%8E%E5%A1%98%E6%98%AF%E7%94%A8%E5%91%B3%E7%B2%BE%E7%82%B8%E5%87%BA%E6%9D%A5%E7%9A%84%20%E8%BF%99%E4%B8%80%E8%AF%B4%E6%B3%95%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%A4%9A%E5%B0%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友称避风塘是用味精炸出来的，这一说法究",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E7%A7%B0%E9%81%BF%E9%A3%8E%E5%A1%98%E6%98%AF%E7%94%A8%E5%91%B3%E7%B2%BE%E7%82%B8%E5%87%BA%E6%9D%A5%E7%9A%84%20%E8%BF%99%E4%B8%80%E8%AF%B4%E6%B3%95%E7%A9%B6%E7%AB%9F%E6%9C%89%E5%A4%9A%E5%B0%91"
+                }
+              ]
+            },
+            {
+              "id": "20261202-meme-2",
+              "title": "如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服",
+              "desc": "我们正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。 基于本次已完成的优化，DeepInfer 在华为昇腾平台上实现了全球第一梯队的低延迟和经济性，并。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 ",
+                  "url": "https://www.zhihu.com/question/2111195290569131800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待DeepSeek 开源生产级昇腾",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85DeepSeek%20%E5%BC%80%E6%BA%90%E7%94%9F%E4%BA%A7%E7%BA%A7%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待DeepSeek 开源生产级昇腾",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85DeepSeek%20%E5%BC%80%E6%BA%90%E7%94%9F%E4%BA%A7%E7%BA%A7%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81"
+                }
+              ]
+            },
+            {
+              "id": "20261202-meme-3",
+              "title": "中国大使分享美国人用三蹦子接娃视频",
+              "desc": "来自百度热搜的热点：中国大使分享美国人用三蹦子接娃视频。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国大使分享美国人用三蹦子接娃视频",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%88%86%E4%BA%AB%E7%BE%8E%E5%9B%BD%E4%BA%BA%E7%94%A8%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A7%86%E9%A2%91&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国大使分享美国人用三蹦子接娃视频",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%88%86%E4%BA%AB%E7%BE%8E%E5%9B%BD%E4%BA%BA%E7%94%A8%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A7%86%E9%A2%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国大使分享美国人用三蹦子接娃视频",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E5%A4%A7%E4%BD%BF%E5%88%86%E4%BA%AB%E7%BE%8E%E5%9B%BD%E4%BA%BA%E7%94%A8%E4%B8%89%E8%B9%A6%E5%AD%90%E6%8E%A5%E5%A8%83%E8%A7%86%E9%A2%91"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261202-edu-1",
+              "title": "给小学家长的长期视角：比择校更稳的三件事",
+              "desc": "政策年年微调，能穿越周期的只有：稳定的家庭学习环境（习惯与阅读量）、身体素质与视力储备、亲子沟通质量。西城路径的意义在于托底与公平，孩子长期的竞争力不来自某一次派位结果。",
+              "take": "把「必须进某校」的焦虑换成「六年里每天可做的事」，性价比高得多。",
+              "tags": [
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城升学 规划",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20%E5%8D%87%E5%AD%A6%20%E8%A7%84%E5%88%92"
+                }
+              ]
+            },
+            {
+              "id": "20261202-edu-2",
+              "title": "热门学区小升初的隐性门槛：六年级上学期成绩",
+              "desc": "2026 年热门学区（如德胜）部分学校录取中，六年级上学期 290 分以上成为坊间流传的参考硬门槛（非官方标准）。小升初名义免试，但热门校的实际筛选仍会参考过程性评价与校内排名。",
+              "take": "免试就近是规则，但校内成绩始终是隐性货币，六上这一学期别松。",
+              "tags": [
+                "小升初",
+                "校内成绩"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261202-edu-3",
+              "title": "特色校、寄宿班与民办校：第二优先级的三类选择",
+              "desc": "与全区派位同批填报：特色校 6 所（回民学校、徐悲鸿美术、月坛日语、西城外国语多语种等）、寄宿校 3 所、民办校可兼报多所。特色校之间不可兼报，被多校同时初录只能确认 1 所且不可更改。",
+              "take": "有明确特长方向（外语、美术）的孩子，这一批次值得用足。",
+              "tags": [
+                "小升初",
+                "特色校"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261202-house-1",
+              "title": "黄寺大街 24 号院：挂实价的房子谈不动，也最抢手",
+              "desc": "60㎡ 挂 539 万成交 528 万，议价仅 2%。10 月成交 4 套。这印证了当前买家的心态：不怕贵，怕不明码标价——虚高挂盘的房子要多挂两三个月再降价，实价房反而成交最快。",
+              "take": "反过来用它：挂盘价接近实价的房源，遇到合适的就该果断。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：黄寺大街24号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%BB%84%E5%AF%BA%E5%A4%A7%E8%A1%9724%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261202-house-2",
+              "title": "六铺炕一区 / 二区：西师附小划片，「上车票」逻辑的极致",
+              "desc": "26.4㎡ 一居成交 425 万、单价 16.1 万/㎡，是当月单价最高——它的逻辑不是每平米值多少，而是 425 万是当周最便宜的上车票。西师附小划片房源本来就少，超小户型是稀有物种。",
+              "take": "单价的房价≠房价的贵贱，小户型市场自成一套定价体系。",
+              "tags": [
+                "西师附小",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：六铺炕二区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%85%AD%E9%93%BA%E7%82%95%E4%BA%8C%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261202-house-3",
+              "title": "税费速查：满五唯一、满二、不满二差多少钱",
+              "desc": "德胜成交以满五唯一为主（免增值税与个税）；满二免增值税但有个税（或按原值差额）；不满二增值税+个税都要交，成本可差几十万。央产房还需办上市手续，二类经适房补交土地出让金。",
+              "take": "同样总价的两套房，税费差出来的钱够装一整个房子，签前先算税。",
+              "tags": [
+                "税费"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京 二手房 满五唯一 税费",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%20%E4%BA%8C%E6%89%8B%E6%88%BF%20%E6%BB%A1%E4%BA%94%E5%94%AF%E4%B8%80%20%E7%A8%8E%E8%B4%B9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "weekday": "周二",
