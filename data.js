@@ -48,8 +48,480 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-02 01:56",
+  "updatedAt": "2026-12-03 02:13",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "issue": 19,
+      "updatedAt": "2026-12-03 02:13",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261203-ai-1",
+              "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+              "desc": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。 作者丨 齐铖湧 编辑丨岑 峰 半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+                  "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：75.7%！清华系具身大脑公司拿下 LA",
+                  "url": "https://www.zhihu.com/search?type=content&q=75.7%25%20%E6%B8%85%E5%8D%8E%E7%B3%BB%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%E5%85%AC%E5%8F%B8%E6%8B%BF%E4%B8%8B%20LADDER"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：75.7%！清华系具身大脑公司拿下 LA",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=75.7%25%20%E6%B8%85%E5%8D%8E%E7%B3%BB%E5%85%B7%E8%BA%AB%E5%A4%A7%E8%84%91%E5%85%AC%E5%8F%B8%E6%8B%BF%E4%B8%8B%20LADDER"
+                }
+              ]
+            },
+            {
+              "id": "20261203-ai-2",
+              "title": "人类出题用了 5 个月，OpenAI 前沿模型仅用 5 小时攻克英国最难网络安全测试",
+              "desc": "IT之家 12 月 3 日消息，当地时间 1 日，据英国《卫报》报道，OpenAI 旗下前沿模型 GPT-6.2 Astra 攻克了英国人工智能安全研究所（AISI） 有史以来最难的一项网络安全挑战 。人类专家团队花了 5 个月设计这道难题。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "人类出题用了 5 个月，OpenAI 前沿模型仅用 5 小时攻克英国最难网络安全",
+                  "url": "https://www.ithome.com/1/036/079.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：人类出题用了 5 个月，OpenAI 前",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%BA%E7%B1%BB%E5%87%BA%E9%A2%98%E7%94%A8%E4%BA%86%205%20%E4%B8%AA%E6%9C%88%20OpenAI%20%E5%89%8D%E6%B2%BF%E6%A8%A1%E5%9E%8B%E4%BB%85"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：人类出题用了 5 个月，OpenAI 前",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%BA%E7%B1%BB%E5%87%BA%E9%A2%98%E7%94%A8%E4%BA%86%205%20%E4%B8%AA%E6%9C%88%20OpenAI%20%E5%89%8D%E6%B2%BF%E6%A8%A1%E5%9E%8B%E4%BB%85"
+                }
+              ]
+            },
+            {
+              "id": "20261203-ai-3",
+              "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+              "desc": "来自量子位的热点：刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+                  "url": "https://www.qbitai.com/2026/12/514404.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：刚刚，「云计算一哥」首个开源大模型发布！",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%88%9A%E5%88%9A%20%E3%80%8C%E4%BA%91%E8%AE%A1%E7%AE%97%E4%B8%80%E5%93%A5%E3%80%8D%E9%A6%96%E4%B8%AA%E5%BC%80%E6%BA%90%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%20%E6%9C%89%E7%BE%8E%E7%89%88D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：刚刚，「云计算一哥」首个开源大模型发布！",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%88%9A%E5%88%9A%20%E3%80%8C%E4%BA%91%E8%AE%A1%E7%AE%97%E4%B8%80%E5%93%A5%E3%80%8D%E9%A6%96%E4%B8%AA%E5%BC%80%E6%BA%90%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%20%E6%9C%89%E7%BE%8E%E7%89%88D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261203-social-1",
+              "title": "全面推行中小学教师交流轮岗",
+              "desc": "来自百度热搜的热点：全面推行中小学教师交流轮岗。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "全面推行中小学教师交流轮岗",
+                  "url": "https://m.baidu.com/s?word=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：全面推行中小学教师交流轮岗",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：全面推行中小学教师交流轮岗",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97"
+                }
+              ]
+            },
+            {
+              "id": "20261203-social-2",
+              "title": "这四座城承载读懂中国的时间坐标",
+              "desc": "来自百度热搜的热点：这四座城承载读懂中国的时间坐标。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "这四座城承载读懂中国的时间坐标",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：这四座城承载读懂中国的时间坐标",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：这四座城承载读懂中国的时间坐标",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E5%9B%9B%E5%BA%A7%E5%9F%8E%E6%89%BF%E8%BD%BD%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E7%9A%84%E6%97%B6%E9%97%B4%E5%9D%90%E6%A0%87"
+                }
+              ]
+            },
+            {
+              "id": "20261203-social-3",
+              "title": "王兴兴：人已经打不过机器人了",
+              "desc": "来自百度热搜的热点：王兴兴：人已经打不过机器人了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "王兴兴：人已经打不过机器人了",
+                  "url": "https://m.baidu.com/s?word=%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E4%BA%BA%E5%B7%B2%E7%BB%8F%E6%89%93%E4%B8%8D%E8%BF%87%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：王兴兴：人已经打不过机器人了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E4%BA%BA%E5%B7%B2%E7%BB%8F%E6%89%93%E4%B8%8D%E8%BF%87%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：王兴兴：人已经打不过机器人了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E4%BA%BA%E5%B7%B2%E7%BB%8F%E6%89%93%E4%B8%8D%E8%BF%87%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261203-meme-1",
+              "title": "中国新款飞机亮相 美媒破防",
+              "desc": "来自百度热搜的热点：中国新款飞机亮相 美媒破防。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国新款飞机亮相 美媒破防",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%AC%BE%E9%A3%9E%E6%9C%BA%E4%BA%AE%E7%9B%B8+%E7%BE%8E%E5%AA%92%E7%A0%B4%E9%98%B2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国新款飞机亮相 美媒破防",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%AC%BE%E9%A3%9E%E6%9C%BA%E4%BA%AE%E7%9B%B8%20%E7%BE%8E%E5%AA%92%E7%A0%B4%E9%98%B2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国新款飞机亮相 美媒破防",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%AC%BE%E9%A3%9E%E6%9C%BA%E4%BA%AE%E7%9B%B8%20%E7%BE%8E%E5%AA%92%E7%A0%B4%E9%98%B2"
+                }
+              ]
+            },
+            {
+              "id": "20261203-meme-2",
+              "title": "读懂中国关键要读懂中国共产党",
+              "desc": "来自百度热搜的热点：读懂中国关键要读懂中国共产党。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "读懂中国关键要读懂中国共产党",
+                  "url": "https://m.baidu.com/s?word=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：读懂中国关键要读懂中国共产党",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：读懂中国关键要读懂中国共产党",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B3%E9%94%AE%E8%A6%81%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%85%B1%E4%BA%A7%E5%85%9A"
+                }
+              ]
+            },
+            {
+              "id": "20261203-meme-3",
+              "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有可能涉及学术",
+              "desc": "2026年6月10日，深圳医学科学院与清华团队在《Nature》发表题为《Diverse binding poses of agonistic neurotoxins on human Nav1.6》的论文，通讯作者为黄健、靳雪芹与颜宁，主。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "颜宁团队《Nature》论文遭 PubPeer 质疑，380 个数值完全一致，有",
+                  "url": "https://www.zhihu.com/question/2111578255526466800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：颜宁团队《Nature》论文遭 PubP",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%A2%9C%E5%AE%81%E5%9B%A2%E9%98%9F%E3%80%8ANature%E3%80%8B%E8%AE%BA%E6%96%87%E9%81%AD%20PubPeer%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：颜宁团队《Nature》论文遭 PubP",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A2%9C%E5%AE%81%E5%9B%A2%E9%98%9F%E3%80%8ANature%E3%80%8B%E8%AE%BA%E6%96%87%E9%81%AD%20PubPeer%20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261203-edu-1",
+              "title": "「731 政策」：2020 年 7 月 31 日是西城幼升小的分水岭",
+              "desc": "731 后在西城购房或迁入户籍的，孩子幼升小不再对应单一划片学校，全部以多校划片方式在学区或相邻学区入学；731 前购房的仍可单校划片。这是西城学区房最核心的一条时间线。",
+              "take": "买房时间点直接决定入学方式，比选哪个小区更要紧。",
+              "tags": [
+                "幼升小",
+                "731政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 政策",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%E6%94%BF%E7%AD%96"
+                }
+              ]
+            },
+            {
+              "id": "20261203-edu-2",
+              "title": "多校划片的「三优先」：二孩顺位、房本早、父母房",
+              "desc": "731 后多校划片录取顺序：同一家庭二孩可直接顺位继承老大就读的学校；同类房产中房本取得时间越早越有优势；父母房优先于四老房（祖辈房）。2027 年起父母新购房可重新超越 731 前的四老房本。",
+              "take": "多校划片不是纯摇号，家庭房产结构本身就有先后手。",
+              "tags": [
+                "幼升小",
+                "多校划片"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261203-edu-3",
+              "title": "西城小升初六大途径的录取顺序，一次填报全部生效",
+              "desc": "所有入学意向 5 月下旬一次性同时填报，按顺序录取：全区派位 → 特色/寄宿/民办 → 对口直升 → 学区登记 → 学区派位。前一批次录取后，后面批次自动作废。理解顺序是填志愿的前提。",
+              "take": "全区派位是「冲高」机会，一旦命中后面志愿全部作废，顺序要按真实意愿排。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261203-house-1",
+              "title": "人定湖西里：半地下 5.95 万/㎡，便宜都是有理由的",
+              "desc": "63.68㎡ 两居成交 378.8 万、单价 5.95 万，是当周全片区最低——因为它是 -1 层。德胜 10 月 34 套成交里顶层 9 套、一层 2 套、半地下 1 套，接近三分之一是「折价房」。",
+              "take": "顶层一层不是禁区，但必须想清楚为什么买它、将来卖给谁。",
+              "tags": [
+                "楼层折价"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：人定湖西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%BA%E5%AE%9A%E6%B9%96%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261203-house-2",
+              "title": "议价攻略：在德胜从 -7% 开始谈",
+              "desc": "10 月德胜 108 套成交里 99% 低于挂牌价，平均折价 7.2%、中位数 6.4%，平均每套让出约 67 万；高总价盘（阳光丽景均折 10.8%）让利空间更大。另有成交附带「免费住一年」等条件，租金也是钱。",
+              "take": "挂牌价只是起点不是答案；谈价同时把「免费住」这类隐性让利也算进去。",
+              "tags": [
+                "议价策略"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261203-house-3",
+              "title": "学位占用：成交记录里「三年级」「六年级」是什么意思",
+              "desc": "德胜成交明细中每套都标注「X 年级」，指原业主孩子的学位占用状态——西城小学六年一学位、初中三年一学位。占用中的房子，你家孩子上学时学位可能已被锁，买前必须与业主书面确认并到社区核实。",
+              "take": "这是学区房交易里最大的暗雷，宁可多花一周核实，也别赌口头承诺。",
+              "tags": [
+                "学位占用",
+                "避坑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：学区房 学位占用 核实",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AD%A6%E5%8C%BA%E6%88%BF%20%E5%AD%A6%E4%BD%8D%E5%8D%A0%E7%94%A8%20%E6%A0%B8%E5%AE%9E"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "weekday": "周三",
