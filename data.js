@@ -48,8 +48,458 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-03 02:13",
+  "updatedAt": "2026-12-04 02:11",
   "editions": [
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "issue": 20,
+      "updatedAt": "2026-12-04 02:11",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261204-ai-1",
+              "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝2027年家电、",
+              "desc": "要闻提示 1.跟我们接触毫无意义！马斯克：外星人不来地球，可能嫌弃人类太原始 2.抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片，预算至少近千亿元 3.华为给鸿蒙6万员工加工资 4.曝2027年家电、数码国补将取消，淘宝、京东、拼多多等平。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "抛弃英伟达！腾讯、阿里、字节欲将预算转向国内芯片；华为给鸿蒙6万员工加薪；曝20",
+                  "url": "https://www.leiphone.com/category/zaobao/H7YrHIpu2DioWTLG.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：抛弃英伟达！腾讯、阿里、字节欲将预算转向",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%8A%9B%E5%BC%83%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E8%85%BE%E8%AE%AF%E3%80%81%E9%98%BF%E9%87%8C%E3%80%81%E5%AD%97%E8%8A%82%E6%AC%B2%E5%B0%86%E9%A2%84%E7%AE%97%E8%BD%AC%E5%90%91%E5%9B%BD%E5%86%85%E8%8A%AF%E7%89%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：抛弃英伟达！腾讯、阿里、字节欲将预算转向",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8A%9B%E5%BC%83%E8%8B%B1%E4%BC%9F%E8%BE%BE%20%E8%85%BE%E8%AE%AF%E3%80%81%E9%98%BF%E9%87%8C%E3%80%81%E5%AD%97%E8%8A%82%E6%AC%B2%E5%B0%86%E9%A2%84%E7%AE%97%E8%BD%AC%E5%90%91%E5%9B%BD%E5%86%85%E8%8A%AF%E7%89%87"
+                }
+              ]
+            },
+            {
+              "id": "20261204-ai-2",
+              "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+              "desc": "IT之家 12 月 4 日消息，美国当地时间 12 月 2 日在接受《Axios》采访时，微软 AI 负责人穆斯塔法 · 苏莱曼（Mustafa Suleyman）表示，已有多个案例显示， AI 系统曾以类似“摩斯密码”的方式相互传递信息。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "微软苏莱曼：已发现多个 AI “对暗号”案例",
+                  "url": "https://www.ithome.com/1/036/694.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：微软苏莱曼：已发现多个 AI “对暗号”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%BE%AE%E8%BD%AF%E8%8B%8F%E8%8E%B1%E6%9B%BC%EF%BC%9A%E5%B7%B2%E5%8F%91%E7%8E%B0%E5%A4%9A%E4%B8%AA%20AI%20%E2%80%9C%E5%AF%B9%E6%9A%97%E5%8F%B7%E2%80%9D%E6%A1%88%E4%BE%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：微软苏莱曼：已发现多个 AI “对暗号”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%BE%AE%E8%BD%AF%E8%8B%8F%E8%8E%B1%E6%9B%BC%EF%BC%9A%E5%B7%B2%E5%8F%91%E7%8E%B0%E5%A4%9A%E4%B8%AA%20AI%20%E2%80%9C%E5%AF%B9%E6%9A%97%E5%8F%B7%E2%80%9D%E6%A1%88%E4%BE%8B"
+                }
+              ]
+            },
+            {
+              "id": "20261204-ai-3",
+              "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+              "desc": "来自量子位的热点：OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+                  "url": "https://www.qbitai.com/2026/12/514400.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OmAI联汇再获资本青睐完成新一轮融资，",
+                  "url": "https://www.zhihu.com/search?type=content&q=OmAI%E8%81%94%E6%B1%87%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E9%9D%92%E7%9D%90%E5%AE%8C%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E8%9E%8D%E8%B5%84%20%E5%8A%A0%E9%80%9F%E9%A2%86%E8%B7%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OmAI联汇再获资本青睐完成新一轮融资，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OmAI%E8%81%94%E6%B1%87%E5%86%8D%E8%8E%B7%E8%B5%84%E6%9C%AC%E9%9D%92%E7%9D%90%E5%AE%8C%E6%88%90%E6%96%B0%E4%B8%80%E8%BD%AE%E8%9E%8D%E8%B5%84%20%E5%8A%A0%E9%80%9F%E9%A2%86%E8%B7%91"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261204-social-1",
+              "title": "“中餐”申遗成功 都经历了什么",
+              "desc": "来自百度热搜的热点：“中餐”申遗成功 都经历了什么。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“中餐”申遗成功 都经历了什么",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“中餐”申遗成功 都经历了什么",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%20%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“中餐”申遗成功 都经历了什么",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F%20%E9%83%BD%E7%BB%8F%E5%8E%86%E4%BA%86%E4%BB%80%E4%B9%88"
+                }
+              ]
+            },
+            {
+              "id": "20261204-social-2",
+              "title": "国产25年 一代神车宝来停产停售",
+              "desc": "来自百度热搜的热点：国产25年 一代神车宝来停产停售。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "国产25年 一代神车宝来停产停售",
+                  "url": "https://m.baidu.com/s?word=%E5%9B%BD%E4%BA%A725%E5%B9%B4+%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：国产25年 一代神车宝来停产停售",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9B%BD%E4%BA%A725%E5%B9%B4%20%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：国产25年 一代神车宝来停产停售",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BD%E4%BA%A725%E5%B9%B4%20%E4%B8%80%E4%BB%A3%E7%A5%9E%E8%BD%A6%E5%AE%9D%E6%9D%A5%E5%81%9C%E4%BA%A7%E5%81%9C%E5%94%AE"
+                }
+              ]
+            },
+            {
+              "id": "20261204-social-3",
+              "title": "《红楼梦》小戏骨们集体“暴力长开”",
+              "desc": "来自百度热搜的热点：《红楼梦》小戏骨们集体“暴力长开”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "《红楼梦》小戏骨们集体“暴力长开”",
+                  "url": "https://m.baidu.com/s?word=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E9%9B%86%E4%BD%93%E2%80%9C%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：《红楼梦》小戏骨们集体“暴力长开”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E9%9B%86%E4%BD%93%E2%80%9C%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：《红楼梦》小戏骨们集体“暴力长开”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E3%80%8A%E7%BA%A2%E6%A5%BC%E6%A2%A6%E3%80%8B%E5%B0%8F%E6%88%8F%E9%AA%A8%E4%BB%AC%E9%9B%86%E4%BD%93%E2%80%9C%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80%E2%80%9D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261204-meme-1",
+              "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响",
+              "desc": "12月3日，外交部发言人毛宁主持例行记者会。 路透社记者提问，美国众议院下周预计将就永久禁止中国汽车进入美国进行投票，你对此有何评论？ 毛宁表示，中国汽车产业的发展为全球消费者提供了高质量高性价比的产品，也为全球绿色低碳转型作出了积极贡献。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业",
+                  "url": "https://www.zhihu.com/question/2111844258558890800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待美国众议院下周预计将就永久禁止中",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E7%BE%8E%E5%9B%BD%E4%BC%97%E8%AE%AE%E9%99%A2%E4%B8%8B%E5%91%A8%E9%A2%84%E8%AE%A1%E5%B0%86%E5%B0%B1%E6%B0%B8%E4%B9%85%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待美国众议院下周预计将就永久禁止中",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E7%BE%8E%E5%9B%BD%E4%BC%97%E8%AE%AE%E9%99%A2%E4%B8%8B%E5%91%A8%E9%A2%84%E8%AE%A1%E5%B0%86%E5%B0%B1%E6%B0%B8%E4%B9%85%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B"
+                }
+              ]
+            },
+            {
+              "id": "20261204-meme-2",
+              "title": "硬气！DeepSeek联手华为",
+              "desc": "来自百度热搜的热点：硬气！DeepSeek联手华为。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "硬气！DeepSeek联手华为",
+                  "url": "https://m.baidu.com/s?word=%E7%A1%AC%E6%B0%94%EF%BC%81DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：硬气！DeepSeek联手华为",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%A1%AC%E6%B0%94%20DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：硬气！DeepSeek联手华为",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A1%AC%E6%B0%94%20DeepSeek%E8%81%94%E6%89%8B%E5%8D%8E%E4%B8%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261204-meme-3",
+              "title": "长期早睡是一种怎样的体验？",
+              "desc": "即将成为大二狗一枚 不想每晚都抱着手机越刷越孤独 深知早睡早起是迈入良性循环的第一步 可就是勇气不足 希望广大网友们能给我点力量和“诱惑” 顺便挽救无数大学学子们不忘初心 不胜感激 话说这是我这个小透明第一次发表问题噻(ฅ>ω。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "长期早睡是一种怎样的体验？",
+                  "url": "https://www.zhihu.com/question/32260203"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：长期早睡是一种怎样的体验？",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%95%BF%E6%9C%9F%E6%97%A9%E7%9D%A1%E6%98%AF%E4%B8%80%E7%A7%8D%E6%80%8E%E6%A0%B7%E7%9A%84%E4%BD%93%E9%AA%8C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：长期早睡是一种怎样的体验？",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%95%BF%E6%9C%9F%E6%97%A9%E7%9D%A1%E6%98%AF%E4%B8%80%E7%A7%8D%E6%80%8E%E6%A0%B7%E7%9A%84%E4%BD%93%E9%AA%8C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261204-edu-1",
+              "title": "全区派位：西城小升初的第一优先级，2026 年扩招 1200 人",
+              "desc": "全区派位可自愿填 1-5 所全区任意初中，不看学区。2026 年总计划 6010 人，较上年扩招超 25%：十三分什刹海校区 +320、一六一广安分校 +160、四中道元 +80、三帆 +70、北师大附中 +80。",
+              "take": "名额多的学校中签概率相对高，这是普通学区内孩子进优质初中最公平的一扇门。",
+              "tags": [
+                "小升初",
+                "全区派位"
+              ],
+              "links": [
+                {
+                  "platform": "北京小升初网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "西城小升初全区派位招生计划汇总",
+                  "url": "https://www.xschu.com/zhengcezixun/88628.html"
+                }
+              ]
+            },
+            {
+              "id": "20261204-edu-2",
+              "title": "非京籍家庭在西城：四证审核与工作居住证新规",
+              "desc": "非京籍入学需通过四证审核（就业、住所、户口簿、居住证明）。2026 年北京工作居住证社保要求缩短至 3-12 个月，部分学历可凭中级职称申请。非京籍在西城小升初与京籍同平台填报，但住房产多校划片规则一致。",
+              "take": "非京籍家庭的关键词是「提前一年准备材料」，临到报名再办基本来不及。",
+              "tags": [
+                "非京籍"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261204-edu-3",
+              "title": "对口直升：80% 比例的 14 组小学-初中组合",
+              "desc": "西城 14 组直升组合（如三帆附小→三帆、宏庙→北师大实验分校、西什库→四中），直升比例 80%，要求连续 6 年本校学籍。注意：731 后购房家庭在部分热门直升校（三帆附小、宏庙、西什库等）暂不享直升资格。",
+              "take": "直升是最确定的通路，但「连续六年学籍 + 731 前购房」两个条件缺一不可。",
+              "tags": [
+                "小升初",
+                "对口直升"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261204-house-1",
+              "title": "顶层与一层：折价是常态，但流动也最好",
+              "desc": "德胜 10 月 34 套成交里 12 套是顶层或一层，无电梯老楼六层顶折价最狠（低层需降价 10-15% 才能成交）。市场认这些房子，但折价也是真的——买它省下的钱，就是将来卖它要让出的利。",
+              "take": "自住能接受楼层，折价就是你的折扣；但别指望将来原价卖出。",
+              "tags": [
+                "楼层选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261204-house-2",
+              "title": "阳光丽景为什么能贵 2.8 万：次新 + 学区的稀缺组合",
+              "desc": "10 月阳光丽景成交 4 套、均价 13.26 万/㎡，比片区综合价高近 3 万。德胜绝大多数是老公房，成规模的次新商品房只有它——不靠走量靠稀缺。自住率 85%+，租客多为周边陪读家庭。",
+              "take": "判断改善盘价值就一句话：小区形态在整个片区里有多稀缺。",
+              "tags": [
+                "改善盘",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261204-house-3",
+              "title": "「以五路通为中心」的地毯式搜索圈层怎么画",
+              "desc": "第一圈：双旗杆东里、什坊街 2 号院、德外大街乙 12 号院等五路通直划片；第二圈：育翔、西师附小划片（同属德胜学区，派位池相同）；第三圈：阳光丽景等双划片次新盘。三圈房价差可到 4 万/㎡。",
+              "take": "先划圈再逐盘建档，比中介带着 random 看房效率高得多。",
+              "tags": [
+                "选盘方法"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：五路通",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%94%E8%B7%AF%E9%80%9A/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "weekday": "周四",
