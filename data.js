@@ -48,8 +48,481 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-04 02:11",
+  "updatedAt": "2026-12-05 01:19",
   "editions": [
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "issue": 21,
+      "updatedAt": "2026-12-05 01:19",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261205-ai-1",
+              "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼顾提示缓存有",
+              "desc": "IT之家 12 月 4 日消息，谷歌宣布已在 Gemini Interactions API 中推出会话中途修改系统指令和工具列表的功能，目前暂处于预览阶段。 开发者可以在智能体运行过程中的任意一轮添加新的系统指令，或动态调整模型可调用的工。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "谷歌更新 Gemini Interactions API：会话中动态更新指令，兼",
+                  "url": "https://www.ithome.com/1/037/286.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：谷歌更新 Gemini Interact",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B0%B7%E6%AD%8C%E6%9B%B4%E6%96%B0%20Gemini%20Interactions"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：谷歌更新 Gemini Interact",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B0%B7%E6%AD%8C%E6%9B%B4%E6%96%B0%20Gemini%20Interactions"
+                }
+              ]
+            },
+            {
+              "id": "20261205-ai-2",
+              "title": "MiniMax M4模型上架百度词元所",
+              "desc": "12月4日，MiniMax新模型M4已正式上线百度词元所模型市场。据了解，百度词元所已与MiniMax开展深度合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。 据MiniMax官方介绍，M4是一个拥有 2.74 万亿参数、。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "MiniMax M4模型上架百度词元所",
+                  "url": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：MiniMax M4模型上架百度词元所",
+                  "url": "https://www.zhihu.com/search?type=content&q=MiniMax%20M4%E6%A8%A1%E5%9E%8B%E4%B8%8A%E6%9E%B6%E7%99%BE%E5%BA%A6%E8%AF%8D%E5%85%83%E6%89%80"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：MiniMax M4模型上架百度词元所",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=MiniMax%20M4%E6%A8%A1%E5%9E%8B%E4%B8%8A%E6%9E%B6%E7%99%BE%E5%BA%A6%E8%AF%8D%E5%85%83%E6%89%80"
+                }
+              ]
+            },
+            {
+              "id": "20261205-ai-3",
+              "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+              "desc": "来自量子位的热点：登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+                  "url": "https://www.qbitai.com/2026/12/514914.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：登顶Robocurve具身模型实测榜，来",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%99%BB%E9%A1%B6Robocurve%E5%85%B7%E8%BA%AB%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%B5%8B%E6%A6%9C%20%E6%9D%A5%E8%87%AA%E7%A0%B4%E5%A3%B3%E6%9C%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：登顶Robocurve具身模型实测榜，来",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%99%BB%E9%A1%B6Robocurve%E5%85%B7%E8%BA%AB%E6%A8%A1%E5%9E%8B%E5%AE%9E%E6%B5%8B%E6%A6%9C%20%E6%9D%A5%E8%87%AA%E7%A0%B4%E5%A3%B3%E6%9C%BA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261205-social-1",
+              "title": "山不再高 路不再长",
+              "desc": "来自百度热搜的热点：山不再高 路不再长。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "山不再高 路不再长",
+                  "url": "https://m.baidu.com/s?word=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98+%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：山不再高 路不再长",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98%20%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：山不再高 路不再长",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E4%B8%8D%E5%86%8D%E9%AB%98%20%E8%B7%AF%E4%B8%8D%E5%86%8D%E9%95%BF"
+                }
+              ]
+            },
+            {
+              "id": "20261205-social-2",
+              "title": "海军三型主战舰艇抵达珠海",
+              "desc": "来自百度热搜的热点：海军三型主战舰艇抵达珠海。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "海军三型主战舰艇抵达珠海",
+                  "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：海军三型主战舰艇抵达珠海",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：海军三型主战舰艇抵达珠海",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%86%9B%E4%B8%89%E5%9E%8B%E4%B8%BB%E6%88%98%E8%88%B0%E8%89%87%E6%8A%B5%E8%BE%BE%E7%8F%A0%E6%B5%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261205-social-3",
+              "title": "小林制药毒保健品已致数百人死亡",
+              "desc": "来自百度热搜的热点：小林制药毒保健品已致数百人死亡。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "小林制药毒保健品已致数百人死亡",
+                  "url": "https://m.baidu.com/s?word=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：小林制药毒保健品已致数百人死亡",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：小林制药毒保健品已致数百人死亡",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%8F%E6%9E%97%E5%88%B6%E8%8D%AF%E6%AF%92%E4%BF%9D%E5%81%A5%E5%93%81%E5%B7%B2%E8%87%B4%E6%95%B0%E7%99%BE%E4%BA%BA%E6%AD%BB%E4%BA%A1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261205-meme-1",
+              "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好看吗？",
+              "desc": "[3 张图片]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "VOGUE 编辑搭优衣库被网友嘲精致土，时尚编辑为什么也会被嘲土？你觉得这样搭好",
+                  "url": "https://www.zhihu.com/question/2111882333594968800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：VOGUE 编辑搭优衣库被网友嘲精致土，",
+                  "url": "https://www.zhihu.com/search?type=content&q=VOGUE%20%E7%BC%96%E8%BE%91%E6%90%AD%E4%BC%98%E8%A1%A3%E5%BA%93%E8%A2%AB%E7%BD%91%E5%8F%8B%E5%98%B2%E7%B2%BE%E8%87%B4%E5%9C%9F%20%E6%97%B6%E5%B0%9A%E7%BC%96%E8%BE%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：VOGUE 编辑搭优衣库被网友嘲精致土，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=VOGUE%20%E7%BC%96%E8%BE%91%E6%90%AD%E4%BC%98%E8%A1%A3%E5%BA%93%E8%A2%AB%E7%BD%91%E5%8F%8B%E5%98%B2%E7%B2%BE%E8%87%B4%E5%9C%9F%20%E6%97%B6%E5%B0%9A%E7%BC%96%E8%BE%91"
+                }
+              ]
+            },
+            {
+              "id": "20261205-meme-2",
+              "title": "美议员围猎黄仁勋 网友：他们像群文盲",
+              "desc": "来自百度热搜的热点：美议员围猎黄仁勋 网友：他们像群文盲。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "美议员围猎黄仁勋 网友：他们像群文盲",
+                  "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%AE%AE%E5%91%98%E5%9B%B4%E7%8C%8E%E9%BB%84%E4%BB%81%E5%8B%8B+%E7%BD%91%E5%8F%8B%EF%BC%9A%E4%BB%96%E4%BB%AC%E5%83%8F%E7%BE%A4%E6%96%87%E7%9B%B2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：美议员围猎黄仁勋 网友：他们像群文盲",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BE%8E%E8%AE%AE%E5%91%98%E5%9B%B4%E7%8C%8E%E9%BB%84%E4%BB%81%E5%8B%8B%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E4%BB%96%E4%BB%AC%E5%83%8F%E7%BE%A4%E6%96%87%E7%9B%B2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：美议员围猎黄仁勋 网友：他们像群文盲",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E8%AE%AE%E5%91%98%E5%9B%B4%E7%8C%8E%E9%BB%84%E4%BB%81%E5%8B%8B%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E4%BB%96%E4%BB%AC%E5%83%8F%E7%BE%A4%E6%96%87%E7%9B%B2"
+                }
+              ]
+            },
+            {
+              "id": "20261205-meme-3",
+              "title": "网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的吗？这是咋回",
+              "desc": "[3 张图片]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友发现 iOS 输入法在输入「学校」时会诡异默认联想出「贵阳市某中学」，是真的",
+                  "url": "https://www.zhihu.com/question/2111761832654528800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友发现 iOS 输入法在输入「学校」时",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E5%8F%91%E7%8E%B0%20iOS%20%E8%BE%93%E5%85%A5%E6%B3%95%E5%9C%A8%E8%BE%93%E5%85%A5%E3%80%8C%E5%AD%A6%E6%A0%A1%E3%80%8D%E6%97%B6%E4%BC%9A%E8%AF%A1%E5%BC%82%E9%BB%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友发现 iOS 输入法在输入「学校」时",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E5%8F%91%E7%8E%B0%20iOS%20%E8%BE%93%E5%85%A5%E6%B3%95%E5%9C%A8%E8%BE%93%E5%85%A5%E3%80%8C%E5%AD%A6%E6%A0%A1%E3%80%8D%E6%97%B6%E4%BC%9A%E8%AF%A1%E5%BC%82%E9%BB%98"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261205-edu-1",
+              "title": "2026 年西城小升初新增三所优质初中，全部面向全区派位",
+              "desc": "十三分德胜校区（本部直属，8 个班约 320 人）、北京第四实验学校（初中寄宿班约 80 人，保留西城学籍）、北师大实验中学广外校区（360 人）。三所新校 2026 年 9 月开学，全部纳入全区派位。",
+              "take": "新增学位集中投放，对德胜等热门学区的派位池是直接利好。",
+              "tags": [
+                "小升初",
+                "新校"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新增 3 所优质初中",
+                  "url": "https://www.xscxx.com/youshengxiao/zhuanti/2025032713587.html"
+                }
+              ]
+            },
+            {
+              "id": "20261205-edu-2",
+              "title": "西城学区三大梯队：德胜、月坛、金融街居首",
+              "desc": "家长圈通行分法：德胜（小学初中双顶配、无弱校）、月坛（初中实力超强）、金融街（直升名额多但有掉坑率）为第一梯队；什刹海、展览路、新街口、陶白为均衡的第二梯队。梯队决定了学区房的价差。",
+              "take": "梯队是房价的底层逻辑：德胜贵，贵在「哪所学校都不差」的确定性。",
+              "tags": [
+                "学区选择"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            },
+            {
+              "id": "20261205-edu-3",
+              "title": "德胜学区初中盘点：无弱校的「第一梯队」学区",
+              "desc": "德胜学区初中含四中、八中、十三中、十三分什刹海校区、三帆、三帆裕中、北师大二附中西城实验、西城外国语等。小学端有实验二小德胜校区、育翔、五路通、西师附小、三帆附小，是西城公认顶配学区。",
+              "take": "五路通小学所在的德胜学区，兜底校质量全区最高，这是它的底牌。",
+              "tags": [
+                "德胜学区",
+                "初中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261205-house-1",
+              "title": "德外大街乙 12 号院：五路通划片的价格洼地样本",
+              "desc": "五路通小学划片内价格较低的社区，2026 年单价约 9.9 万/㎡（高点跌约 43%）。楼龄老、临街户型多，但总价门槛在五路通划片里相对友好，适合预算有限、认准划片池的家庭。",
+              "take": "洼地=有理由的便宜，实地确认硬伤可接受，它就是性价比。",
+              "tags": [
+                "五路通划片",
+                "价格洼地"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德外大街乙12号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E5%A4%96%E5%A4%A7%E8%A1%97%E4%B9%9912%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261205-house-2",
+              "title": "阳光丽景：德胜少有的次新商品房，改善绕不开的小区",
+              "desc": "黄寺大街 23 号院，首创开发，2002-2008 年分期建成，7 栋 2063 户，容积率 2.8、绿化率 40%，车位比 1:0.8。主力三居 130-148㎡，另有二居 92-112㎡。育翔/西师附小双划片，10 月成交单价约 13.3 万/㎡。",
+              "take": "德胜老公房占绝对多数，想要「学区 + 居住品质」，它几乎没对手——稀缺就是溢价。",
+              "tags": [
+                "改善盘",
+                "次新房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "阳光丽景小区楼书档案",
+                  "url": "https://m.ke.com/news/bj/xiaoqu/1111027381668.html"
+                },
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：阳光丽景",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%98%B3%E5%85%89%E4%B8%BD%E6%99%AF/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261205-house-3",
+              "title": "新风街 1 号院：2000 年央产大三居，德胜的「能住的老房」",
+              "desc": "2000 年央产房社区，高楼层正规三居 112㎡ 成交约 12.5 万/㎡、总价 1400 万级，满五唯一。德胜不缺老破小，缺的是楼体、户型、采光都站得住的「能住的老房」，这类房源一年出不了几套。",
+              "take": "高总价老房能撑住单价，靠的不是学区而是稀缺的居住品质。",
+              "tags": [
+                "改善盘",
+                "大三居"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风街1号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E8%A1%971%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "weekday": "周五",
