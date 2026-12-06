@@ -48,8 +48,473 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-05 01:19",
+  "updatedAt": "2026-12-06 01:02",
   "editions": [
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "issue": 22,
+      "updatedAt": "2026-12-06 01:02",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261206-ai-1",
+              "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：190 天前还曾",
+              "desc": "IT之家 12 月 5 日消息，以破解初代 iPhone 闻名的传奇黑客乔治 · 霍兹（George Hotz，网名 geohot）公开承认，人工智能在多个编程领域已经超过自己。 当地时间 11 月 30 日，他在个人博客发表了题为《AI 。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "首位破解苹果 iPhone 的传奇黑客乔治 · 霍兹自认编程能力不如 AI：19",
+                  "url": "https://www.ithome.com/1/037/528.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：首位破解苹果 iPhone 的传奇黑客乔",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%A6%96%E4%BD%8D%E7%A0%B4%E8%A7%A3%E8%8B%B9%E6%9E%9C%20iPhone%20%E7%9A%84%E4%BC%A0%E5%A5%87%E9%BB%91%E5%AE%A2%E4%B9%94%E6%B2%BB%20%C2%B7%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：首位破解苹果 iPhone 的传奇黑客乔",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A6%96%E4%BD%8D%E7%A0%B4%E8%A7%A3%E8%8B%B9%E6%9E%9C%20iPhone%20%E7%9A%84%E4%BC%A0%E5%A5%87%E9%BB%91%E5%AE%A2%E4%B9%94%E6%B2%BB%20%C2%B7%20"
+                }
+              ]
+            },
+            {
+              "id": "20261206-ai-2",
+              "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
+              "desc": "2016 年的夏天，三百多人挤在一个会议厅里听 AI 方向的学者讲话。那一年，AlphaGo 刚刚击败李世石，整个行业都沉浸在“奇点要来了”的气氛里。 中国工程院院士、鹏城实验室主任高文站上台，提醒在座各位，学术界和产业界之间，沟通平台太少。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 202",
+                  "url": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：大湾区最大 AI 顶会十年回顾：大模型高",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%9C%80%E5%A4%A7%20AI%20%E9%A1%B6%E4%BC%9A%E5%8D%81%E5%B9%B4%E5%9B%9E%E9%A1%BE%EF%BC%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%AB%98%E6%AD%8C%E7%8C%9B%E8%BF%9B%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：大湾区最大 AI 顶会十年回顾：大模型高",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E6%B9%BE%E5%8C%BA%E6%9C%80%E5%A4%A7%20AI%20%E9%A1%B6%E4%BC%9A%E5%8D%81%E5%B9%B4%E5%9B%9E%E9%A1%BE%EF%BC%9A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E9%AB%98%E6%AD%8C%E7%8C%9B%E8%BF%9B%20"
+                }
+              ]
+            },
+            {
+              "id": "20261206-ai-3",
+              "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+              "desc": "来自量子位的热点：Claude预训练loss曲线公开！烧掉的算力远低预期。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+                  "url": "https://www.qbitai.com/2026/12/515539.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：Claude预训练loss曲线公开！烧掉",
+                  "url": "https://www.zhihu.com/search?type=content&q=Claude%E9%A2%84%E8%AE%AD%E7%BB%83loss%E6%9B%B2%E7%BA%BF%E5%85%AC%E5%BC%80%20%E7%83%A7%E6%8E%89%E7%9A%84%E7%AE%97%E5%8A%9B%E8%BF%9C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：Claude预训练loss曲线公开！烧掉",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=Claude%E9%A2%84%E8%AE%AD%E7%BB%83loss%E6%9B%B2%E7%BA%BF%E5%85%AC%E5%BC%80%20%E7%83%A7%E6%8E%89%E7%9A%84%E7%AE%97%E5%8A%9B%E8%BF%9C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261206-social-1",
+              "title": "1年吃掉1套房的药现在每月只要100多",
+              "desc": "来自百度热搜的热点：1年吃掉1套房的药现在每月只要100多。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "1年吃掉1套房的药现在每月只要100多",
+                  "url": "https://m.baidu.com/s?word=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：1年吃掉1套房的药现在每月只要100多",
+                  "url": "https://www.zhihu.com/search?type=content&q=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：1年吃掉1套房的药现在每月只要100多",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=1%E5%B9%B4%E5%90%83%E6%8E%891%E5%A5%97%E6%88%BF%E7%9A%84%E8%8D%AF%E7%8E%B0%E5%9C%A8%E6%AF%8F%E6%9C%88%E5%8F%AA%E8%A6%81100%E5%A4%9A"
+                }
+              ]
+            },
+            {
+              "id": "20261206-social-2",
+              "title": "吴宜泽首登斯诺克世界第一",
+              "desc": "来自百度热搜的热点：吴宜泽首登斯诺克世界第一。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "吴宜泽首登斯诺克世界第一",
+                  "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：吴宜泽首登斯诺克世界第一",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：吴宜泽首登斯诺克世界第一",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%90%B4%E5%AE%9C%E6%B3%BD%E9%A6%96%E7%99%BB%E6%96%AF%E8%AF%BA%E5%85%8B%E4%B8%96%E7%95%8C%E7%AC%AC%E4%B8%80"
+                }
+              ]
+            },
+            {
+              "id": "20261206-social-3",
+              "title": "世界最快高铁列车完成设计定型",
+              "desc": "来自百度热搜的热点：世界最快高铁列车完成设计定型。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "世界最快高铁列车完成设计定型",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：世界最快高铁列车完成设计定型",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：世界最快高铁列车完成设计定型",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%96%E7%95%8C%E6%9C%80%E5%BF%AB%E9%AB%98%E9%93%81%E5%88%97%E8%BD%A6%E5%AE%8C%E6%88%90%E8%AE%BE%E8%AE%A1%E5%AE%9A%E5%9E%8B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261206-meme-1",
+              "title": "“婆婆妈妈公司”火了",
+              "desc": "来自百度热搜的热点：“婆婆妈妈公司”火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“婆婆妈妈公司”火了",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“婆婆妈妈公司”火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“婆婆妈妈公司”火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E5%A9%86%E5%A9%86%E5%A6%88%E5%A6%88%E5%85%AC%E5%8F%B8%E2%80%9D%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261206-meme-2",
+              "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？",
+              "desc": "[3 张图片]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，",
+                  "url": "https://www.zhihu.com/question/2111837763486218200"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友主动退还公司错发工资，后被以绩效不达",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E4%B8%BB%E5%8A%A8%E9%80%80%E8%BF%98%E5%85%AC%E5%8F%B8%E9%94%99%E5%8F%91%E5%B7%A5%E8%B5%84%20%E5%90%8E%E8%A2%AB%E4%BB%A5%E7%BB%A9%E6%95%88%E4%B8%8D%E8%BE%BE%E6%A0%87%E4%B8%BA%E7%94%B1%E8%BE%9E"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友主动退还公司错发工资，后被以绩效不达",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E4%B8%BB%E5%8A%A8%E9%80%80%E8%BF%98%E5%85%AC%E5%8F%B8%E9%94%99%E5%8F%91%E5%B7%A5%E8%B5%84%20%E5%90%8E%E8%A2%AB%E4%BB%A5%E7%BB%A9%E6%95%88%E4%B8%8D%E8%BE%BE%E6%A0%87%E4%B8%BA%E7%94%B1%E8%BE%9E"
+                }
+              ]
+            },
+            {
+              "id": "20261206-meme-3",
+              "title": "从党性入手 抓住作风问题本质",
+              "desc": "来自百度热搜的热点：从党性入手 抓住作风问题本质。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "从党性入手 抓住作风问题本质",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B+%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：从党性入手 抓住作风问题本质",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B%20%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：从党性入手 抓住作风问题本质",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8E%E5%85%9A%E6%80%A7%E5%85%A5%E6%89%8B%20%E6%8A%93%E4%BD%8F%E4%BD%9C%E9%A3%8E%E9%97%AE%E9%A2%98%E6%9C%AC%E8%B4%A8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261206-edu-1",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261206-edu-2",
+              "title": "幼升小到小升初的完整时间线（西城）",
+              "desc": "4 月 30 日前完成毕业生信息核对；5 月 8-14 日受理外区/外省市回西城审核；5 月下旬直升资格认定；5 月 19-21 日一次性填报全部入学意向；6 月完成全区派位等批次；7 月 2 日学区派位录取，7 月上旬发通知书。",
+              "take": "西城升学是按月推进的流程战，5 月中下旬的填报窗口错过就只剩兜底。",
+              "tags": [
+                "时间线"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261206-edu-3",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261206-house-1",
+              "title": "什坊街 2 号院：跌幅最大的五路通划片盘，水分挤得最干",
+              "desc": "五路通小学划片，2021 年高点 17.86 万/㎡，2026 年回落至约 9.6 万/㎡，跌幅约 47%，是德胜跌得最狠的小区之一。老楼无电梯、户型旧，高点的溢价主要来自学位，如今已基本挤干。",
+              "take": "它标注了纯学位房的定价底线：学区溢价退潮后，房子本身值多少钱。",
+              "tags": [
+                "五路通划片",
+                "价格参考"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：什坊街2号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BB%80%E5%9D%8A%E8%A1%972%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261206-house-2",
+              "title": "改善看房的九项硬清单",
+              "desc": "德胜老房子情况复杂，实地看房逐项过：产权性质（商品房/央产/经适房）、抵押查封、学位占用、税费年限、楼层与电梯、户型改造空间、车位、物业与取暖费、腾房时间。成交快的房子都是条件干净的。",
+              "take": "九项里任何一项含糊，就先别交定金——条件说清楚比藏着值钱。",
+              "tags": [
+                "看房清单"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：二手房 看房 注意事项 清单",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%8C%E6%89%8B%E6%88%BF%20%E7%9C%8B%E6%88%BF%20%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9%20%E6%B8%85%E5%8D%95"
+                }
+              ]
+            },
+            {
+              "id": "20261206-house-3",
+              "title": "双旗杆东里：五路通划片的主力老公房社区",
+              "desc": "五路通小学划片内体量较大的社区，2021 年高点约 14.6 万/㎡，2026 年回落至 9.4 万/㎡左右（跌幅约 36%）。户型以一居、两居为主，楼龄老但位置紧贴五路通，是「以五路通为中心」搜索时的第一圈层。",
+              "take": "价格已从高点回落三成以上，同样是老公房，它比高点时便宜了三分之一。",
+              "tags": [
+                "五路通划片",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：双旗杆东里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%8F%8C%E6%97%97%E6%9D%86%E4%B8%9C%E9%87%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "weekday": "周六",
