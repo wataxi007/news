@@ -48,8 +48,474 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-06 01:02",
+  "updatedAt": "2026-12-07 01:05",
   "editions": [
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "issue": 23,
+      "updatedAt": "2026-12-07 01:05",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261207-ai-1",
+              "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-Previe",
+              "desc": "IT之家 12 月 7 日消息， 中国电信 12 月 4 日正式发布星辰大模型系列新成员 Xing4.1-Preview ，此前该模型已在各大平台开源。华为计算官方宣布， 千亿参数 MoE 大模型 Xing4.1-Preview 基于昇腾超。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "华为计算：中电信发布基于昇腾超节点训练千亿参数 MoE 大模型 Xing4.1-",
+                  "url": "https://www.ithome.com/1/037/804.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：华为计算：中电信发布基于昇腾超节点训练千",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8D%8E%E4%B8%BA%E8%AE%A1%E7%AE%97%EF%BC%9A%E4%B8%AD%E7%94%B5%E4%BF%A1%E5%8F%91%E5%B8%83%E5%9F%BA%E4%BA%8E%E6%98%87%E8%85%BE%E8%B6%85%E8%8A%82%E7%82%B9%E8%AE%AD%E7%BB%83%E5%8D%83%E4%BA%BF%E5%8F%82%E6%95%B0%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：华为计算：中电信发布基于昇腾超节点训练千",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%8E%E4%B8%BA%E8%AE%A1%E7%AE%97%EF%BC%9A%E4%B8%AD%E7%94%B5%E4%BF%A1%E5%8F%91%E5%B8%83%E5%9F%BA%E4%BA%8E%E6%98%87%E8%85%BE%E8%B6%85%E8%8A%82%E7%82%B9%E8%AE%AD%E7%BB%83%E5%8D%83%E4%BA%BF%E5%8F%82%E6%95%B0%20"
+                }
+              ]
+            },
+            {
+              "id": "20261207-ai-2",
+              "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；DeepSee",
+              "desc": "要闻提示 1.巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完 2.DeepSeek发布AI系统性风险管理政策 3.微信正式适配iPhone Duo！苹果折叠屏公摊大黑边消失 4.MiniMax、月之暗面开始招聘。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "巴菲特千亿美元遗产交给子女管理！73岁女儿：不知道怎么分，不确定生前能否分完；D",
+                  "url": "https://www.leiphone.com/category/zaobao/Z8Rail9XTv1SvjOA.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：巴菲特千亿美元遗产交给子女管理！73岁女",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8D%83%E4%BA%BF%E7%BE%8E%E5%85%83%E9%81%97%E4%BA%A7%E4%BA%A4%E7%BB%99%E5%AD%90%E5%A5%B3%E7%AE%A1%E7%90%86%2073%E5%B2%81%E5%A5%B3%E5%84%BF%EF%BC%9A%E4%B8%8D%E7%9F%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：巴菲特千亿美元遗产交给子女管理！73岁女",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8D%83%E4%BA%BF%E7%BE%8E%E5%85%83%E9%81%97%E4%BA%A7%E4%BA%A4%E7%BB%99%E5%AD%90%E5%A5%B3%E7%AE%A1%E7%90%86%2073%E5%B2%81%E5%A5%B3%E5%84%BF%EF%BC%9A%E4%B8%8D%E7%9F%A5"
+                }
+              ]
+            },
+            {
+              "id": "20261207-ai-3",
+              "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+              "desc": "来自量子位的热点：MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+                  "url": "https://www.qbitai.com/2026/12/515599.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：MSRA全新开源Agent框架，一个ba",
+                  "url": "https://www.zhihu.com/search?type=content&q=MSRA%E5%85%A8%E6%96%B0%E5%BC%80%E6%BA%90Agent%E6%A1%86%E6%9E%B6%20%E4%B8%80%E4%B8%AAbash%E8%B7%91%E8%B5%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：MSRA全新开源Agent框架，一个ba",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=MSRA%E5%85%A8%E6%96%B0%E5%BC%80%E6%BA%90Agent%E6%A1%86%E6%9E%B6%20%E4%B8%80%E4%B8%AAbash%E8%B7%91%E8%B5%A2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261207-social-1",
+              "title": "唐国强时隔32年再演诸葛亮",
+              "desc": "来自百度热搜的热点：唐国强时隔32年再演诸葛亮。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "唐国强时隔32年再演诸葛亮",
+                  "url": "https://m.baidu.com/s?word=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：唐国强时隔32年再演诸葛亮",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：唐国强时隔32年再演诸葛亮",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%94%90%E5%9B%BD%E5%BC%BA%E6%97%B6%E9%9A%9432%E5%B9%B4%E5%86%8D%E6%BC%94%E8%AF%B8%E8%91%9B%E4%BA%AE"
+                }
+              ]
+            },
+            {
+              "id": "20261207-social-2",
+              "title": "蓝天上的答卷",
+              "desc": "来自百度热搜的热点：蓝天上的答卷。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "蓝天上的答卷",
+                  "url": "https://m.baidu.com/s?word=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：蓝天上的答卷",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：蓝天上的答卷",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%93%9D%E5%A4%A9%E4%B8%8A%E7%9A%84%E7%AD%94%E5%8D%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261207-social-3",
+              "title": "被查的孟庆丰已卸任6年多",
+              "desc": "来自百度热搜的热点：被查的孟庆丰已卸任6年多。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "被查的孟庆丰已卸任6年多",
+                  "url": "https://m.baidu.com/s?word=%E8%A2%AB%E6%9F%A5%E7%9A%84%E5%AD%9F%E5%BA%86%E4%B8%B0%E5%B7%B2%E5%8D%B8%E4%BB%BB6%E5%B9%B4%E5%A4%9A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：被查的孟庆丰已卸任6年多",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A2%AB%E6%9F%A5%E7%9A%84%E5%AD%9F%E5%BA%86%E4%B8%B0%E5%B7%B2%E5%8D%B8%E4%BB%BB6%E5%B9%B4%E5%A4%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：被查的孟庆丰已卸任6年多",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%A2%AB%E6%9F%A5%E7%9A%84%E5%AD%9F%E5%BA%86%E4%B8%B0%E5%B7%B2%E5%8D%B8%E4%BB%BB6%E5%B9%B4%E5%A4%9A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261207-meme-1",
+              "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔600元，合理吗？暴露了背后哪些问题？被玻璃纤维扎伤后",
+              "desc": "[5 张图片]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友拆快递手脚脸被玻璃纤维扎伤，商家赔600元，合理吗？暴露了背后哪些问题？被玻",
+                  "url": "https://www.zhihu.com/question/2111855711206630100"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友拆快递手脚脸被玻璃纤维扎伤，商家赔6",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E6%8B%86%E5%BF%AB%E9%80%92%E6%89%8B%E8%84%9A%E8%84%B8%E8%A2%AB%E7%8E%BB%E7%92%83%E7%BA%A4%E7%BB%B4%E6%89%8E%E4%BC%A4%20%E5%95%86%E5%AE%B6%E8%B5%94600%E5%85%83%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友拆快递手脚脸被玻璃纤维扎伤，商家赔6",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E6%8B%86%E5%BF%AB%E9%80%92%E6%89%8B%E8%84%9A%E8%84%B8%E8%A2%AB%E7%8E%BB%E7%92%83%E7%BA%A4%E7%BB%B4%E6%89%8E%E4%BC%A4%20%E5%95%86%E5%AE%B6%E8%B5%94600%E5%85%83%20"
+                }
+              ]
+            },
+            {
+              "id": "20261207-meme-2",
+              "title": "深圳出生27天女婴肠梗阻夭折，候诊时两次求插队未果，婴儿肠梗阻病情发展有多快？这起悲剧留下哪",
+              "desc": "据羊城晚报近日报道，今年3月21日早晨六点多，深圳出生仅27天的双胞胎女婴萍萍(化名)被发现脸色不对，家人询问月嫂，对方称“可能是黄疸太高了”。早晨七八点到附近社区医院，医生见其腹部青筋暴起，怀疑败血症，要求立即转院。 家属9点28分携患儿。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "深圳出生27天女婴肠梗阻夭折，候诊时两次求插队未果，婴儿肠梗阻病情发展有多快？这",
+                  "url": "https://www.zhihu.com/question/2112960442519773400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：深圳出生27天女婴肠梗阻夭折，候诊时两次",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B7%B1%E5%9C%B3%E5%87%BA%E7%94%9F27%E5%A4%A9%E5%A5%B3%E5%A9%B4%E8%82%A0%E6%A2%97%E9%98%BB%E5%A4%AD%E6%8A%98%20%E5%80%99%E8%AF%8A%E6%97%B6%E4%B8%A4%E6%AC%A1%E6%B1%82%E6%8F%92%E9%98%9F%E6%9C%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：深圳出生27天女婴肠梗阻夭折，候诊时两次",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B7%B1%E5%9C%B3%E5%87%BA%E7%94%9F27%E5%A4%A9%E5%A5%B3%E5%A9%B4%E8%82%A0%E6%A2%97%E9%98%BB%E5%A4%AD%E6%8A%98%20%E5%80%99%E8%AF%8A%E6%97%B6%E4%B8%A4%E6%AC%A1%E6%B1%82%E6%8F%92%E9%98%9F%E6%9C%AA"
+                }
+              ]
+            },
+            {
+              "id": "20261207-meme-3",
+              "title": "花：我想开了 专家：你不想",
+              "desc": "来自百度热搜的热点：花：我想开了 专家：你不想。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "花：我想开了 专家：你不想",
+                  "url": "https://m.baidu.com/s?word=%E8%8A%B1%EF%BC%9A%E6%88%91%E6%83%B3%E5%BC%80%E4%BA%86+%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%BD%A0%E4%B8%8D%E6%83%B3&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：花：我想开了 专家：你不想",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%8A%B1%EF%BC%9A%E6%88%91%E6%83%B3%E5%BC%80%E4%BA%86%20%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%BD%A0%E4%B8%8D%E6%83%B3"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：花：我想开了 专家：你不想",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%8A%B1%EF%BC%9A%E6%88%91%E6%83%B3%E5%BC%80%E4%BA%86%20%E4%B8%93%E5%AE%B6%EF%BC%9A%E4%BD%A0%E4%B8%8D%E6%83%B3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261207-edu-1",
+              "title": "初中新增「三年一学位」：学位记录小学初中分开算",
+              "desc": "自 2026 年 5 月起，房产地址用于转学或回西城升初中后，登记当年至初中毕业原则上不再提供转学及回区初中学位。小学「六年一学位」与初中「三年一学位」独立记录、互不干扰。",
+              "take": "买二手学区房前要同时查小学和初中的学位占用记录，两个系统是分开的。",
+              "tags": [
+                "学位政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261207-edu-2",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261207-edu-3",
+              "title": "初中到高中的通路：西城中考公办普高录取率 93.55%",
+              "desc": "2026 年西城约 1.56 万人中考，公办普高录取率 93.55%。德胜学区初中（德胜中学、华夏女中）平均分领跑全区。四中、八中、北师大实验、北师大附中等为头部高中，校额到校比例持续提高。",
+              "take": "进了西城初中只是起点，中考才是第一次真正分层，校额到校让普通初中也有通道。",
+              "tags": [
+                "中考",
+                "高中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261207-house-1",
+              "title": "新明胡同：育翔/实验二小双划片的老社区",
+              "desc": "划片育翔小学与实验二小德胜校区，2021 年高点约 16 万/㎡，2026 年约 9.7 万/㎡（跌幅 40%）。社区老但紧邻人定湖公园，生活配套成熟，月成交稳定在 5 套上下，流通性不错。",
+              "take": "公园旁边的老社区，居住体验比数字上的「老」要好，适合实地验证。",
+              "tags": [
+                "改善盘",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新明胡同",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E6%98%8E%E8%83%A1%E5%90%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261207-house-2",
+              "title": "德胜里一区：1987 年楼龄，成交活跃的育翔划片盘",
+              "desc": "育翔小学划片，1987 年建成，18 层带电梯塔楼，10 月成交 48-60㎡ 户型单价 10.3-11.4 万/㎡。满五唯一房源为主，挂牌价与成交价差距不大，是德胜置换链条里的标准盘。",
+              "take": "带电梯的老塔楼比无电梯板楼抗跌，看房时先看楼体形态再谈价格。",
+              "tags": [
+                "育翔划片",
+                "成交活跃"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德胜里一区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E8%83%9C%E9%87%8C%E4%B8%80%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261207-house-3",
+              "title": "731 政策对购房的直接影响：买房 ≠ 锁定学校",
+              "desc": "2020 年 7 月 31 日后购房，幼升小走多校划片（在学区或相邻学区内派位），「买哪套房 = 上哪所学校」的公式在西城已不成立。房子决定的是划片池，摇号与调剂仍有变数，二孩顺位是唯一的强确定项。",
+              "take": "为「某所学校」付高溢价的逻辑已经变了，为「学区整体质量」付费更稳。",
+              "tags": [
+                "731政策",
+                "购房逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 多校划片 买房",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%20%E5%A4%9A%E6%A0%A1%E5%88%92%E7%89%87%20%E4%B9%B0%E6%88%BF"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "weekday": "周日",
