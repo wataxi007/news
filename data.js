@@ -48,8 +48,471 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-07 01:05",
+  "updatedAt": "2026-12-08 01:08",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "issue": 24,
+      "updatedAt": "2026-12-08 01:08",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261208-ai-1",
+              "title": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机器人全面开花",
+              "desc": "IT之家 12 月 8 日消息，当地时间 12 月 7~12 日在澳大利亚悉尼举办的 NeurIPS 2026 活动中，英伟达（NVIDIA）集中发布多项开放模型与研究工具，覆盖智能体、机器人、自动驾驶和气候模拟等领域，从而帮助研究人员更快。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "斩获全球顶会最佳论文：英伟达携 150+ 项 AI 成果惊艳亮相，医疗、气候、机",
+                  "url": "https://www.ithome.com/1/038/313.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：斩获全球顶会最佳论文：英伟达携 150+",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%96%A9%E8%8E%B7%E5%85%A8%E7%90%83%E9%A1%B6%E4%BC%9A%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%90%BA%20150%2B%20%E9%A1%B9%20A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：斩获全球顶会最佳论文：英伟达携 150+",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%A9%E8%8E%B7%E5%85%A8%E7%90%83%E9%A1%B6%E4%BC%9A%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%90%BA%20150%2B%20%E9%A1%B9%20A"
+                }
+              ]
+            },
+            {
+              "id": "20261208-ai-2",
+              "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐」，需注意哪",
+              "desc": "有时候，大模型比现实中的网络罪犯更懂心理操控。 作者丨 徐晓飞 编辑丨 张 驰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxia。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "伯克利 ICSI Pamela Wisniewski ：用 AI 防「青少年诱拐",
+                  "url": "https://www.leiphone.com/category/industrynews/aeE7uQxAxoSzTI5w.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：伯克利 ICSI Pamela Wisn",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BC%AF%E5%85%8B%E5%88%A9%20ICSI%20Pamela%20Wisniews"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：伯克利 ICSI Pamela Wisn",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BC%AF%E5%85%8B%E5%88%A9%20ICSI%20Pamela%20Wisniews"
+                }
+              ]
+            },
+            {
+              "id": "20261208-ai-3",
+              "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+              "desc": "来自量子位的热点：百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+                  "url": "https://www.qbitai.com/2026/12/515669.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：百万美金“掀翻”大模型牌桌！这家AI初创",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%99%BE%E4%B8%87%E7%BE%8E%E9%87%91%E2%80%9C%E6%8E%80%E7%BF%BB%E2%80%9D%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%89%8C%E6%A1%8C%20%E8%BF%99%E5%AE%B6AI%E5%88%9D%E5%88%9B%E8%AE%A9%E6%90%9E%E6%A8%A1%E5%9E%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：百万美金“掀翻”大模型牌桌！这家AI初创",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%99%BE%E4%B8%87%E7%BE%8E%E9%87%91%E2%80%9C%E6%8E%80%E7%BF%BB%E2%80%9D%E5%A4%A7%E6%A8%A1%E5%9E%8B%E7%89%8C%E6%A1%8C%20%E8%BF%99%E5%AE%B6AI%E5%88%9D%E5%88%9B%E8%AE%A9%E6%90%9E%E6%A8%A1%E5%9E%8B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261208-social-1",
+              "title": "多地迎“雪假” 学生怎么过",
+              "desc": "来自百度热搜的热点：多地迎“雪假” 学生怎么过。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "多地迎“雪假” 学生怎么过",
+                  "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D+%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：多地迎“雪假” 学生怎么过",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：多地迎“雪假” 学生怎么过",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E5%9C%B0%E8%BF%8E%E2%80%9C%E9%9B%AA%E5%81%87%E2%80%9D%20%E5%AD%A6%E7%94%9F%E6%80%8E%E4%B9%88%E8%BF%87"
+                }
+              ]
+            },
+            {
+              "id": "20261208-social-2",
+              "title": "近3000亿元“红包”落地近半",
+              "desc": "来自百度热搜的热点：近3000亿元“红包”落地近半。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "近3000亿元“红包”落地近半",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：近3000亿元“红包”落地近半",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：近3000亿元“红包”落地近半",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%913000%E4%BA%BF%E5%85%83%E2%80%9C%E7%BA%A2%E5%8C%85%E2%80%9D%E8%90%BD%E5%9C%B0%E8%BF%91%E5%8D%8A"
+                }
+              ]
+            },
+            {
+              "id": "20261208-social-3",
+              "title": "3.8万余份孕妇血样被非法走私出境",
+              "desc": "来自百度热搜的热点：3.8万余份孕妇血样被非法走私出境。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "3.8万余份孕妇血样被非法走私出境",
+                  "url": "https://m.baidu.com/s?word=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：3.8万余份孕妇血样被非法走私出境",
+                  "url": "https://www.zhihu.com/search?type=content&q=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：3.8万余份孕妇血样被非法走私出境",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=3.8%E4%B8%87%E4%BD%99%E4%BB%BD%E5%AD%95%E5%A6%87%E8%A1%80%E6%A0%B7%E8%A2%AB%E9%9D%9E%E6%B3%95%E8%B5%B0%E7%A7%81%E5%87%BA%E5%A2%83"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261208-meme-1",
+              "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪些问题？该如",
+              "desc": "3.33元。这是广东一位85岁老人银行卡里剩下的全部。半年时间，独居广东一乡村的他，收到107个顺丰货到付款快递，累计支付4万多元，多为羊奶粉、三七粉等保健品和食品。 商家多通过电话推销接触老人，全程不告知公司真实信息，而快递单上的地址又不。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "独居老人收到上百个到付包裹，被骗4万多，顺丰明知商家「坑老」仍承接业务，暴露了哪",
+                  "url": "https://www.zhihu.com/question/2113276539303487500"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：独居老人收到上百个到付包裹，被骗4万多，",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%8B%AC%E5%B1%85%E8%80%81%E4%BA%BA%E6%94%B6%E5%88%B0%E4%B8%8A%E7%99%BE%E4%B8%AA%E5%88%B0%E4%BB%98%E5%8C%85%E8%A3%B9%20%E8%A2%AB%E9%AA%974%E4%B8%87%E5%A4%9A%20%E9%A1%BA%E4%B8%B0%E6%98%8E%E7%9F%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：独居老人收到上百个到付包裹，被骗4万多，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%8B%AC%E5%B1%85%E8%80%81%E4%BA%BA%E6%94%B6%E5%88%B0%E4%B8%8A%E7%99%BE%E4%B8%AA%E5%88%B0%E4%BB%98%E5%8C%85%E8%A3%B9%20%E8%A2%AB%E9%AA%974%E4%B8%87%E5%A4%9A%20%E9%A1%BA%E4%B8%B0%E6%98%8E%E7%9F%A5"
+                }
+              ]
+            },
+            {
+              "id": "20261208-meme-2",
+              "title": "中央定调2027年经济 释放重要信号",
+              "desc": "来自百度热搜的热点：中央定调2027年经济 释放重要信号。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中央定调2027年经济 释放重要信号",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中央定调2027年经济 释放重要信号",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E%20%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中央定调2027年经济 释放重要信号",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E%20%E9%87%8A%E6%94%BE%E9%87%8D%E8%A6%81%E4%BF%A1%E5%8F%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261208-meme-3",
+              "title": "司机高速路上开智驾睡觉冲进施工区",
+              "desc": "来自百度热搜的热点：司机高速路上开智驾睡觉冲进施工区。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "司机高速路上开智驾睡觉冲进施工区",
+                  "url": "https://m.baidu.com/s?word=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：司机高速路上开智驾睡觉冲进施工区",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：司机高速路上开智驾睡觉冲进施工区",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%B8%E6%9C%BA%E9%AB%98%E9%80%9F%E8%B7%AF%E4%B8%8A%E5%BC%80%E6%99%BA%E9%A9%BE%E7%9D%A1%E8%A7%89%E5%86%B2%E8%BF%9B%E6%96%BD%E5%B7%A5%E5%8C%BA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261208-edu-1",
+              "title": "官方信息渠道清单：政策以谁发布为准",
+              "desc": "西城升学政策的唯一权威出口是西城区教育考试中心（每年 4-5 月发布义务教育入学政策）与北京市教委官网；北京市义务教育入学服务平台为统一报名入口。公众号解读文章仅作参考，冲突时以官方为准。",
+              "take": "所有升学决策前，先去官方渠道核对当年原文——每年政策都有微调。",
+              "tags": [
+                "官方渠道"
+              ],
+              "links": [
+                {
+                  "platform": "北京市教委",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "北京市教育委员会官网",
+                  "url": "https://jw.beijing.gov.cn/"
+                },
+                {
+                  "platform": "北京市义务教育入学服务平台",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "义务教育入学服务平台",
+                  "url": "https://yjcx.bjedu.cn/"
+                }
+              ]
+            },
+            {
+              "id": "20261208-edu-2",
+              "title": "从高中到大学：北京高考格局与西城的位置",
+              "desc": "西城高中第一梯队为四中、八中、北师大实验、北师大附中等，清北录取与 985 率常年全市领先。北京高考以「强基计划 + 综合评价 + 统招」三条路并行，头部高中在综评和强基报名资源上优势明显。",
+              "take": "升学规划拉长到 12 年看：小学学区的意义是「起点站位」，真正分层在初升高和高考。",
+              "tags": [
+                "高考",
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京高考升学路径",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%20%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%20%E7%BB%BC%E5%90%88%E8%AF%84%E4%BB%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261208-edu-3",
+              "title": "给小学家长的长期视角：比择校更稳的三件事",
+              "desc": "政策年年微调，能穿越周期的只有：稳定的家庭学习环境（习惯与阅读量）、身体素质与视力储备、亲子沟通质量。西城路径的意义在于托底与公平，孩子长期的竞争力不来自某一次派位结果。",
+              "take": "把「必须进某校」的焦虑换成「六年里每天可做的事」，性价比高得多。",
+              "tags": [
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城升学 规划",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20%E5%8D%87%E5%AD%A6%20%E8%A7%84%E5%88%92"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261208-house-1",
+              "title": "新风南里：同一小区同一周，单价能差 4.6 万",
+              "desc": "10 月同一周内：35.6㎡ 一居成交 486 万（13.65 万/㎡），62.8㎡ 两居成交 567 万（9.03 万/㎡）。小户型的价格按「最低上车门槛」定价，不看每平米值多少，看最少多少钱能进来。",
+              "take": "均价是小户型的记分牌——你买大户型，就别被小户型的高单价吓到。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风南里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E5%8D%97%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261208-house-2",
+              "title": "裕中西里 / 裕中东里：德胜的成交量发动机",
+              "desc": "三帆附小划片，两个小区 10 月各成交 11 套并列第一，单价多在 8-11 万、总价 500-700 万，挂牌量大、流通性最好。80% 直升三帆中学的通路在这两个老院子里兑现得最直接。",
+              "take": "预算 600 万上下求直升确定性，这两个盘是绕不开的第一站。",
+              "tags": [
+                "三帆附小",
+                "走量盘"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：裕中西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E8%A3%95%E4%B8%AD%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261208-house-3",
+              "title": "总价段分布：500-800 万是德胜的主战场",
+              "desc": "10 月成交中 500-800 万占 74%，这就是德胜刚改家庭的主力区间。低于 500 万的多为小面积或特殊房况，高于 900 万的塔尖房源买家池小、去化慢，议价空间反而更大。",
+              "take": "你的预算落在主力区间，选择最多、可以慢慢挑；越偏离主力，越要警惕流动性。",
+              "tags": [
+                "预算规划"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "weekday": "周一",
