@@ -48,8 +48,473 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-08 01:08",
+  "updatedAt": "2026-12-09 01:16",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "issue": 25,
+      "updatedAt": "2026-12-09 01:16",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261209-ai-1",
+              "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+              "desc": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座",
+                  "url": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：在个人终端上思考与行动｜MiniCPM5",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9C%A8%E4%B8%AA%E4%BA%BA%E7%BB%88%E7%AB%AF%E4%B8%8A%E6%80%9D%E8%80%83%E4%B8%8E%E8%A1%8C%E5%8A%A8%EF%BD%9CMiniCPM5-15B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：在个人终端上思考与行动｜MiniCPM5",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%A8%E4%B8%AA%E4%BA%BA%E7%BB%88%E7%AB%AF%E4%B8%8A%E6%80%9D%E8%80%83%E4%B8%8E%E8%A1%8C%E5%8A%A8%EF%BD%9CMiniCPM5-15B"
+                }
+              ]
+            },
+            {
+              "id": "20261209-ai-2",
+              "title": "Meta 发布 Muse Ember 1.1 模型：处理商业任务能力提升，成本降低 30%",
+              "desc": "IT之家 12 月 9 日消息，Meta 表示，其最小人工智能模型的新版本 Muse Ember 在处理基础商业任务方面表现更佳。 当地时间周二 Meta 推出了 Muse Ember 1.1，这是一款专为日常任务设计的 AI 模型，应用场。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "Meta 发布 Muse Ember 1.1 模型：处理商业任务能力提升，成本降",
+                  "url": "https://www.ithome.com/1/038/977.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：Meta 发布 Muse Ember 1",
+                  "url": "https://www.zhihu.com/search?type=content&q=Meta%20%E5%8F%91%E5%B8%83%20Muse%20Ember%201.1%20%E6%A8%A1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：Meta 发布 Muse Ember 1",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=Meta%20%E5%8F%91%E5%B8%83%20Muse%20Ember%201.1%20%E6%A8%A1"
+                }
+              ]
+            },
+            {
+              "id": "20261209-ai-3",
+              "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+              "desc": "来自量子位的热点：OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑",
+                  "url": "https://www.qbitai.com/2026/12/515914.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OmAI正式发布面向物理AI的VLX-D",
+                  "url": "https://www.zhihu.com/search?type=content&q=OmAI%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E9%9D%A2%E5%90%91%E7%89%A9%E7%90%86AI%E7%9A%84VLX-Decid"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OmAI正式发布面向物理AI的VLX-D",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OmAI%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E9%9D%A2%E5%90%91%E7%89%A9%E7%90%86AI%E7%9A%84VLX-Decid"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261209-social-1",
+              "title": "机票跌成“地板价”",
+              "desc": "来自百度热搜的热点：机票跌成“地板价”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "机票跌成“地板价”",
+                  "url": "https://m.baidu.com/s?word=%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E2%80%9C%E5%9C%B0%E6%9D%BF%E4%BB%B7%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：机票跌成“地板价”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E2%80%9C%E5%9C%B0%E6%9D%BF%E4%BB%B7%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：机票跌成“地板价”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%9C%BA%E7%A5%A8%E8%B7%8C%E6%88%90%E2%80%9C%E5%9C%B0%E6%9D%BF%E4%BB%B7%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261209-social-2",
+              "title": "6组数据 看懂2026中国经济新态势",
+              "desc": "来自百度热搜的热点：6组数据 看懂2026中国经济新态势。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "6组数据 看懂2026中国经济新态势",
+                  "url": "https://m.baidu.com/s?word=6%E7%BB%84%E6%95%B0%E6%8D%AE+%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：6组数据 看懂2026中国经济新态势",
+                  "url": "https://www.zhihu.com/search?type=content&q=6%E7%BB%84%E6%95%B0%E6%8D%AE%20%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：6组数据 看懂2026中国经济新态势",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=6%E7%BB%84%E6%95%B0%E6%8D%AE%20%E7%9C%8B%E6%87%822026%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E6%96%B0%E6%80%81%E5%8A%BF"
+                }
+              ]
+            },
+            {
+              "id": "20261209-social-3",
+              "title": "阿富汗和巴基斯坦相互空袭",
+              "desc": "来自百度热搜的热点：阿富汗和巴基斯坦相互空袭。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "阿富汗和巴基斯坦相互空袭",
+                  "url": "https://m.baidu.com/s?word=%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%9B%B8%E4%BA%92%E7%A9%BA%E8%A2%AD&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：阿富汗和巴基斯坦相互空袭",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%9B%B8%E4%BA%92%E7%A9%BA%E8%A2%AD"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：阿富汗和巴基斯坦相互空袭",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%98%BF%E5%AF%8C%E6%B1%97%E5%92%8C%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E7%9B%B8%E4%BA%92%E7%A9%BA%E8%A2%AD"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261209-meme-1",
+              "title": "国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证维权？",
+              "desc": "IT之家 12 月 6 日消息，据外媒 Tom’s Hardware 报道，一名 Reddit 用户 Zeddexs 近日发帖称，他于 11 月 11 日将自己的 2025 款华硕 ROG Zephyrus G16 游戏本送往百思买（Bes。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "国外网友送修华硕游戏本后 4TBSSD 被调包为 1TB，这类维修纠纷该如何举证",
+                  "url": "https://www.zhihu.com/question/2112820221274748200"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：国外网友送修华硕游戏本后 4TBSSD ",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9B%BD%E5%A4%96%E7%BD%91%E5%8F%8B%E9%80%81%E4%BF%AE%E5%8D%8E%E7%A1%95%E6%B8%B8%E6%88%8F%E6%9C%AC%E5%90%8E%204TBSSD%20%E8%A2%AB%E8%B0%83%E5%8C%85%E4%B8%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：国外网友送修华硕游戏本后 4TBSSD ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BD%E5%A4%96%E7%BD%91%E5%8F%8B%E9%80%81%E4%BF%AE%E5%8D%8E%E7%A1%95%E6%B8%B8%E6%88%8F%E6%9C%AC%E5%90%8E%204TBSSD%20%E8%A2%AB%E8%B0%83%E5%8C%85%E4%B8%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261209-meme-2",
+              "title": "中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？",
+              "desc": "据人民日报海客新闻，据当地媒体7日报道，在华裔厨师遇袭去世后，纽约再次发生针对华裔群体的暴力袭击事件。纽约下东区一名华裔美甲店店主Qin Loiang（英文名Angel）在自家店内遭到一名24岁黑人女性暴力袭击。 据报道，袭击者进店后大喊针。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？",
+                  "url": "https://www.zhihu.com/question/2113633130120795000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国厨师遇害后纽约再现袭击华人事件，在美",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E5%90%8E%E7%BA%BD%E7%BA%A6%E5%86%8D%E7%8E%B0%E8%A2%AD%E5%87%BB%E5%8D%8E%E4%BA%BA%E4%BA%8B%E4%BB%B6%20%E5%9C%A8%E7%BE%8E%E5%8D%8E%E4%BA%BA%E5%BA%94%E8%AF%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国厨师遇害后纽约再现袭击华人事件，在美",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E5%8E%A8%E5%B8%88%E9%81%87%E5%AE%B3%E5%90%8E%E7%BA%BD%E7%BA%A6%E5%86%8D%E7%8E%B0%E8%A2%AD%E5%87%BB%E5%8D%8E%E4%BA%BA%E4%BA%8B%E4%BB%B6%20%E5%9C%A8%E7%BE%8E%E5%8D%8E%E4%BA%BA%E5%BA%94%E8%AF%A5"
+                }
+              ]
+            },
+            {
+              "id": "20261209-meme-3",
+              "title": "人民日报就梁杰财遇袭身亡发文",
+              "desc": "来自百度热搜的热点：人民日报就梁杰财遇袭身亡发文。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "人民日报就梁杰财遇袭身亡发文",
+                  "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：人民日报就梁杰财遇袭身亡发文",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：人民日报就梁杰财遇袭身亡发文",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E5%B0%B1%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E8%A2%AD%E8%BA%AB%E4%BA%A1%E5%8F%91%E6%96%87"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261209-edu-1",
+              "title": "热门学区小升初的隐性门槛：六年级上学期成绩",
+              "desc": "2026 年热门学区（如德胜）部分学校录取中，六年级上学期 290 分以上成为坊间流传的参考硬门槛（非官方标准）。小升初名义免试，但热门校的实际筛选仍会参考过程性评价与校内排名。",
+              "take": "免试就近是规则，但校内成绩始终是隐性货币，六上这一学期别松。",
+              "tags": [
+                "小升初",
+                "校内成绩"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261209-edu-2",
+              "title": "特色校、寄宿班与民办校：第二优先级的三类选择",
+              "desc": "与全区派位同批填报：特色校 6 所（回民学校、徐悲鸿美术、月坛日语、西城外国语多语种等）、寄宿校 3 所、民办校可兼报多所。特色校之间不可兼报，被多校同时初录只能确认 1 所且不可更改。",
+              "take": "有明确特长方向（外语、美术）的孩子，这一批次值得用足。",
+              "tags": [
+                "小升初",
+                "特色校"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261209-edu-3",
+              "title": "「731 政策」：2020 年 7 月 31 日是西城幼升小的分水岭",
+              "desc": "731 后在西城购房或迁入户籍的，孩子幼升小不再对应单一划片学校，全部以多校划片方式在学区或相邻学区入学；731 前购房的仍可单校划片。这是西城学区房最核心的一条时间线。",
+              "take": "买房时间点直接决定入学方式，比选哪个小区更要紧。",
+              "tags": [
+                "幼升小",
+                "731政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 政策",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%E6%94%BF%E7%AD%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261209-house-1",
+              "title": "马甸南村：月成交 10 套的老盘，议价空间典型案例",
+              "desc": "10 月成交 10 套，76.6㎡ 三居从挂牌 795 万谈到 681 万（议价 14.3%）。1985-89 年楼龄，南北两居三居为主。议价率高的房子多半一开始就挂高了，谈价空间要按挂牌价的虚高程度算。",
+              "take": "在德胜没有「按挂牌价成交」的默认选项，平均折价 7-8% 是常态。",
+              "tags": [
+                "议价案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：马甸南村",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%A9%AC%E7%94%B8%E5%8D%97%E6%9D%91/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261209-house-2",
+              "title": "新外大街甲 8 号院：央产房集中，也是高折价警示区",
+              "desc": "1979-92 年央产房社区，62-87㎡ 南北户型 10.3-11.4 万/㎡。10 月曾出现 81.5㎡ 从 910 万砍到 603.6 万成交（折价 33.7%）的极端个案——反常低价背后往往有硬伤（楼层、学位、抵押、户型）。",
+              "take": "占坑心态捡漏之前，先把产权、抵押、学位占用三件事查透。",
+              "tags": [
+                "央产房",
+                "风险案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新外大街甲8号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E5%A4%96%E5%A4%A7%E8%A1%97%E7%94%B28%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261209-house-3",
+              "title": "户型结构：两居是德胜主力，三居改善行情开始回暖",
+              "desc": "10 月德胜成交：两居 59 套占近半（10.09 万/㎡），一居 28 套单价最硬（12.01 万/㎡），三居 33 套且单价环比上涨 0.2 万——改善客户入场，大三居行情回暖，四居成交极少、波动大。",
+              "take": "改善买三居正在变得有议价筹码：供应增多、行情刚抬头、卖家在让价。",
+              "tags": [
+                "户型选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "weekday": "周二",
