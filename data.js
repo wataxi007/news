@@ -48,8 +48,473 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-09 01:16",
+  "updatedAt": "2026-12-10 01:33",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "issue": 26,
+      "updatedAt": "2026-12-10 01:33",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261210-ai-1",
+              "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+              "desc": "IT之家 12 月 10 日消息，在最新财报电话会议上，博通（Broadcom）披露称正与 5 家前沿大模型开发商合作， 共同制定自研 XPU 芯片的发展路线图，相关产品计划于 2029 年及以后陆续部署，从而帮助其进一步降低对英伟达芯片的。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "不再只靠英伟达？5 家顶尖 AI 巨头携手博通秘密研发定制芯片",
+                  "url": "https://www.ithome.com/1/039/586.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：不再只靠英伟达？5 家顶尖 AI 巨头携",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%8D%E5%86%8D%E5%8F%AA%E9%9D%A0%E8%8B%B1%E4%BC%9F%E8%BE%BE%205%20%E5%AE%B6%E9%A1%B6%E5%B0%96%20AI%20%E5%B7%A8%E5%A4%B4%E6%90%BA%E6%89%8B%E5%8D%9A%E9%80%9A%E7%A7%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：不再只靠英伟达？5 家顶尖 AI 巨头携",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8D%E5%86%8D%E5%8F%AA%E9%9D%A0%E8%8B%B1%E4%BC%9F%E8%BE%BE%205%20%E5%AE%B6%E9%A1%B6%E5%B0%96%20AI%20%E5%B7%A8%E5%A4%B4%E6%90%BA%E6%89%8B%E5%8D%9A%E9%80%9A%E7%A7%98"
+                }
+              ]
+            },
+            {
+              "id": "20261210-ai-2",
+              "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+              "desc": "一具身头部公司基模重磅交卷 作者丨 齐铖湧 编辑丨岑 峰 雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+                  "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：外媒热议：只用 500 小时打赢 500",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%96%E5%AA%92%E7%83%AD%E8%AE%AE%EF%BC%9A%E5%8F%AA%E7%94%A8%20500%20%E5%B0%8F%E6%97%B6%E6%89%93%E8%B5%A2%205000%20%E5%B0%8F%E6%97%B6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：外媒热议：只用 500 小时打赢 500",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%96%E5%AA%92%E7%83%AD%E8%AE%AE%EF%BC%9A%E5%8F%AA%E7%94%A8%20500%20%E5%B0%8F%E6%97%B6%E6%89%93%E8%B5%A2%205000%20%E5%B0%8F%E6%97%B6"
+                }
+              ]
+            },
+            {
+              "id": "20261210-ai-3",
+              "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+              "desc": "来自量子位的热点：浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+                  "url": "https://www.qbitai.com/2026/12/516163.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：浙大校友三年2夺NeurIPS最佳论文！",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B5%99%E5%A4%A7%E6%A0%A1%E5%8F%8B%E4%B8%89%E5%B9%B42%E5%A4%BANeurIPS%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%BC%80"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：浙大校友三年2夺NeurIPS最佳论文！",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%99%E5%A4%A7%E6%A0%A1%E5%8F%8B%E4%B8%89%E5%B9%B42%E5%A4%BANeurIPS%E6%9C%80%E4%BD%B3%E8%AE%BA%E6%96%87%20%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%BC%80"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261210-social-1",
+              "title": "刘和平：中国已拿回钓鱼岛实际控制权",
+              "desc": "来自百度热搜的热点：刘和平：中国已拿回钓鱼岛实际控制权。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "刘和平：中国已拿回钓鱼岛实际控制权",
+                  "url": "https://m.baidu.com/s?word=%E5%88%98%E5%92%8C%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：刘和平：中国已拿回钓鱼岛实际控制权",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%88%98%E5%92%8C%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：刘和平：中国已拿回钓鱼岛实际控制权",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%88%98%E5%92%8C%E5%B9%B3%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83"
+                }
+              ]
+            },
+            {
+              "id": "20261210-social-2",
+              "title": "“青春小店”如何激发城市活力",
+              "desc": "来自百度热搜的热点：“青春小店”如何激发城市活力。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“青春小店”如何激发城市活力",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“青春小店”如何激发城市活力",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“青春小店”如何激发城市活力",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E9%9D%92%E6%98%A5%E5%B0%8F%E5%BA%97%E2%80%9D%E5%A6%82%E4%BD%95%E6%BF%80%E5%8F%91%E5%9F%8E%E5%B8%82%E6%B4%BB%E5%8A%9B"
+                }
+              ]
+            },
+            {
+              "id": "20261210-social-3",
+              "title": "漠河-40℃ 原来这就是冻冒烟了",
+              "desc": "来自百度热搜的热点：漠河-40℃ 原来这就是冻冒烟了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "漠河-40℃ 原来这就是冻冒烟了",
+                  "url": "https://m.baidu.com/s?word=%E6%BC%A0%E6%B2%B3-40%E2%84%83+%E5%8E%9F%E6%9D%A5%E8%BF%99%E5%B0%B1%E6%98%AF%E5%86%BB%E5%86%92%E7%83%9F%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：漠河-40℃ 原来这就是冻冒烟了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%BC%A0%E6%B2%B3-40%E2%84%83%20%E5%8E%9F%E6%9D%A5%E8%BF%99%E5%B0%B1%E6%98%AF%E5%86%BB%E5%86%92%E7%83%9F%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：漠河-40℃ 原来这就是冻冒烟了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%BC%A0%E6%B2%B3-40%E2%84%83%20%E5%8E%9F%E6%9D%A5%E8%BF%99%E5%B0%B1%E6%98%AF%E5%86%BB%E5%86%92%E7%83%9F%E4%BA%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261210-meme-1",
+              "title": "全球爆单！又一中国“神器”暖出圈",
+              "desc": "来自百度热搜的热点：全球爆单！又一中国“神器”暖出圈。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "全球爆单！又一中国“神器”暖出圈",
+                  "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95%EF%BC%81%E5%8F%88%E4%B8%80%E4%B8%AD%E5%9B%BD%E2%80%9C%E7%A5%9E%E5%99%A8%E2%80%9D%E6%9A%96%E5%87%BA%E5%9C%88&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：全球爆单！又一中国“神器”暖出圈",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95%20%E5%8F%88%E4%B8%80%E4%B8%AD%E5%9B%BD%E2%80%9C%E7%A5%9E%E5%99%A8%E2%80%9D%E6%9A%96%E5%87%BA%E5%9C%88"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：全球爆单！又一中国“神器”暖出圈",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%85%A8%E7%90%83%E7%88%86%E5%8D%95%20%E5%8F%88%E4%B8%80%E4%B8%AD%E5%9B%BD%E2%80%9C%E7%A5%9E%E5%99%A8%E2%80%9D%E6%9A%96%E5%87%BA%E5%9C%88"
+                }
+              ]
+            },
+            {
+              "id": "20261210-meme-2",
+              "title": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如何看待此次处",
+              "desc": "情况通报 近日，网络平台出现滑县第四高级中学教师进修学校校区学生食堂就餐被批评的相关报道，引发社会广泛关注。县教育局迅速成立调查组，进驻学校开展全面核查。现将有关情况通报如下： 经查，该校食堂日常管理规定学生应有序文明取餐，领饭时每人每次先。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "河南滑县学生多盛一碗饭被指重大违纪，教育局通报系教师表述不当，涉事教师已调离，如",
+                  "url": "https://www.zhihu.com/question/2113782904920740000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：河南滑县学生多盛一碗饭被指重大违纪，教育",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B2%B3%E5%8D%97%E6%BB%91%E5%8E%BF%E5%AD%A6%E7%94%9F%E5%A4%9A%E7%9B%9B%E4%B8%80%E7%A2%97%E9%A5%AD%E8%A2%AB%E6%8C%87%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%20%E6%95%99%E8%82%B2%E5%B1%80%E9%80%9A%E6%8A%A5%E7%B3%BB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：河南滑县学生多盛一碗饭被指重大违纪，教育",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B2%B3%E5%8D%97%E6%BB%91%E5%8E%BF%E5%AD%A6%E7%94%9F%E5%A4%9A%E7%9B%9B%E4%B8%80%E7%A2%97%E9%A5%AD%E8%A2%AB%E6%8C%87%E9%87%8D%E5%A4%A7%E8%BF%9D%E7%BA%AA%20%E6%95%99%E8%82%B2%E5%B1%80%E9%80%9A%E6%8A%A5%E7%B3%BB"
+                }
+              ]
+            },
+            {
+              "id": "20261210-meme-3",
+              "title": "美联储宣布加息25个基点",
+              "desc": "来自百度热搜的热点：美联储宣布加息25个基点。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "美联储宣布加息25个基点",
+                  "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：美联储宣布加息25个基点",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：美联储宣布加息25个基点",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E8%81%94%E5%82%A8%E5%AE%A3%E5%B8%83%E5%8A%A0%E6%81%AF25%E4%B8%AA%E5%9F%BA%E7%82%B9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261210-edu-1",
+              "title": "多校划片的「三优先」：二孩顺位、房本早、父母房",
+              "desc": "731 后多校划片录取顺序：同一家庭二孩可直接顺位继承老大就读的学校；同类房产中房本取得时间越早越有优势；父母房优先于四老房（祖辈房）。2027 年起父母新购房可重新超越 731 前的四老房本。",
+              "take": "多校划片不是纯摇号，家庭房产结构本身就有先后手。",
+              "tags": [
+                "幼升小",
+                "多校划片"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261210-edu-2",
+              "title": "西城小升初六大途径的录取顺序，一次填报全部生效",
+              "desc": "所有入学意向 5 月下旬一次性同时填报，按顺序录取：全区派位 → 特色/寄宿/民办 → 对口直升 → 学区登记 → 学区派位。前一批次录取后，后面批次自动作废。理解顺序是填志愿的前提。",
+              "take": "全区派位是「冲高」机会，一旦命中后面志愿全部作废，顺序要按真实意愿排。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            },
+            {
+              "id": "20261210-edu-3",
+              "title": "全区派位：西城小升初的第一优先级，2026 年扩招 1200 人",
+              "desc": "全区派位可自愿填 1-5 所全区任意初中，不看学区。2026 年总计划 6010 人，较上年扩招超 25%：十三分什刹海校区 +320、一六一广安分校 +160、四中道元 +80、三帆 +70、北师大附中 +80。",
+              "take": "名额多的学校中签概率相对高，这是普通学区内孩子进优质初中最公平的一扇门。",
+              "tags": [
+                "小升初",
+                "全区派位"
+              ],
+              "links": [
+                {
+                  "platform": "北京小升初网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "西城小升初全区派位招生计划汇总",
+                  "url": "https://www.xschu.com/zhengcezixun/88628.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261210-house-1",
+              "title": "黄寺大街 24 号院：挂实价的房子谈不动，也最抢手",
+              "desc": "60㎡ 挂 539 万成交 528 万，议价仅 2%。10 月成交 4 套。这印证了当前买家的心态：不怕贵，怕不明码标价——虚高挂盘的房子要多挂两三个月再降价，实价房反而成交最快。",
+              "take": "反过来用它：挂盘价接近实价的房源，遇到合适的就该果断。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：黄寺大街24号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%BB%84%E5%AF%BA%E5%A4%A7%E8%A1%9724%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261210-house-2",
+              "title": "六铺炕一区 / 二区：西师附小划片，「上车票」逻辑的极致",
+              "desc": "26.4㎡ 一居成交 425 万、单价 16.1 万/㎡，是当月单价最高——它的逻辑不是每平米值多少，而是 425 万是当周最便宜的上车票。西师附小划片房源本来就少，超小户型是稀有物种。",
+              "take": "单价的房价≠房价的贵贱，小户型市场自成一套定价体系。",
+              "tags": [
+                "西师附小",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：六铺炕二区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%85%AD%E9%93%BA%E7%82%95%E4%BA%8C%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261210-house-3",
+              "title": "税费速查：满五唯一、满二、不满二差多少钱",
+              "desc": "德胜成交以满五唯一为主（免增值税与个税）；满二免增值税但有个税（或按原值差额）；不满二增值税+个税都要交，成本可差几十万。央产房还需办上市手续，二类经适房补交土地出让金。",
+              "take": "同样总价的两套房，税费差出来的钱够装一整个房子，签前先算税。",
+              "tags": [
+                "税费"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京 二手房 满五唯一 税费",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%20%E4%BA%8C%E6%89%8B%E6%88%BF%20%E6%BB%A1%E4%BA%94%E5%94%AF%E4%B8%80%20%E7%A8%8E%E8%B4%B9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "weekday": "周三",
