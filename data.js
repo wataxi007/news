@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-10 01:33",
+  "updatedAt": "2026-12-11 01:30",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "issue": 27,
+      "updatedAt": "2026-12-11 01:30",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261211-ai-1",
+              "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
+              "desc": "IT之家 12 月 11 日消息，谷歌昨日（12 月 10 日）发布博文， 宣布推出 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两款语音转文字模型， 目前已经通过 Gemini API、G。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添",
+                  "url": "https://www.ithome.com/1/040/207.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：谷歌发布 2 款 Gemini AI 转",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%202%20%E6%AC%BE%20Gemini%20AI%20%E8%BD%AC%E5%BD%95%E6%A8%A1%E5%9E%8B%EF%BC%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：谷歌发布 2 款 Gemini AI 转",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%202%20%E6%AC%BE%20Gemini%20AI%20%E8%BD%AC%E5%BD%95%E6%A8%A1%E5%9E%8B%EF%BC%9A"
+                }
+              ]
+            },
+            {
+              "id": "20261211-ai-2",
+              "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+              "desc": "来自量子位的热点：四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fabl",
+                  "url": "https://www.qbitai.com/2026/12/516393.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：四大榜单登顶！国产触觉灵巧操作模型全栈开",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9B%9B%E5%A4%A7%E6%A6%9C%E5%8D%95%E7%99%BB%E9%A1%B6%20%E5%9B%BD%E4%BA%A7%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%A8%A1%E5%9E%8B%E5%85%A8%E6%A0%88%E5%BC%80%E6%BA%90%20%E8%B6%85%E8%B6%8A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：四大榜单登顶！国产触觉灵巧操作模型全栈开",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%9B%E5%A4%A7%E6%A6%9C%E5%8D%95%E7%99%BB%E9%A1%B6%20%E5%9B%BD%E4%BA%A7%E8%A7%A6%E8%A7%89%E7%81%B5%E5%B7%A7%E6%93%8D%E4%BD%9C%E6%A8%A1%E5%9E%8B%E5%85%A8%E6%A0%88%E5%BC%80%E6%BA%90%20%E8%B6%85%E8%B6%8A"
+                }
+              ]
+            },
+            {
+              "id": "20261211-ai-3",
+              "title": "中央经济工作会议在北京举行",
+              "desc": "来自百度热搜的热点：中央经济工作会议在北京举行。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中央经济工作会议在北京举行",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中央经济工作会议在北京举行",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中央经济工作会议在北京举行",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261211-social-1",
+              "title": "中国加入世贸组织25周年",
+              "desc": "来自百度热搜的热点：中国加入世贸组织25周年。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国加入世贸组织25周年",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国加入世贸组织25周年",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国加入世贸组织25周年",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E5%8A%A0%E5%85%A5%E4%B8%96%E8%B4%B8%E7%BB%84%E7%BB%8725%E5%91%A8%E5%B9%B4"
+                }
+              ]
+            },
+            {
+              "id": "20261211-social-2",
+              "title": "离职时手机突然被公司远程“格式化”",
+              "desc": "来自百度热搜的热点：离职时手机突然被公司远程“格式化”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "离职时手机突然被公司远程“格式化”",
+                  "url": "https://m.baidu.com/s?word=%E7%A6%BB%E8%81%8C%E6%97%B6%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E8%A2%AB%E5%85%AC%E5%8F%B8%E8%BF%9C%E7%A8%8B%E2%80%9C%E6%A0%BC%E5%BC%8F%E5%8C%96%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：离职时手机突然被公司远程“格式化”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%A6%BB%E8%81%8C%E6%97%B6%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E8%A2%AB%E5%85%AC%E5%8F%B8%E8%BF%9C%E7%A8%8B%E2%80%9C%E6%A0%BC%E5%BC%8F%E5%8C%96%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：离职时手机突然被公司远程“格式化”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A6%BB%E8%81%8C%E6%97%B6%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E8%A2%AB%E5%85%AC%E5%8F%B8%E8%BF%9C%E7%A8%8B%E2%80%9C%E6%A0%BC%E5%BC%8F%E5%8C%96%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261211-social-3",
+              "title": "海军陆战队为什么要戴面罩墨镜",
+              "desc": "来自百度热搜的热点：海军陆战队为什么要戴面罩墨镜。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "海军陆战队为什么要戴面罩墨镜",
+                  "url": "https://m.baidu.com/s?word=%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%88%B4%E9%9D%A2%E7%BD%A9%E5%A2%A8%E9%95%9C&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：海军陆战队为什么要戴面罩墨镜",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%88%B4%E9%9D%A2%E7%BD%A9%E5%A2%A8%E9%95%9C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：海军陆战队为什么要戴面罩墨镜",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B5%B7%E5%86%9B%E9%99%86%E6%88%98%E9%98%9F%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E6%88%B4%E9%9D%A2%E7%BD%A9%E5%A2%A8%E9%95%9C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261211-meme-1",
+              "title": "如何评价高市早苗被《福布斯》评为「全球最具影响力女性」榜首，却被日媒和日本网友群嘲？",
+              "desc": "https://baijiahao.baidu.com/s?id=1884165877000151034&wfr=spider&for=pc&searchword=%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何评价高市早苗被《福布斯》评为「全球最具影响力女性」榜首，却被日媒和日本网友群",
+                  "url": "https://www.zhihu.com/question/2114360448929764400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何评价高市早苗被《福布斯》评为「全球最",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB%E3%80%8A%E7%A6%8F%E5%B8%83%E6%96%AF%E3%80%8B%E8%AF%84%E4%B8%BA%E3%80%8C%E5%85%A8%E7%90%83%E6%9C%80%E5%85%B7%E5%BD%B1%E5%93%8D%E5%8A%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何评价高市早苗被《福布斯》评为「全球最",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%A2%AB%E3%80%8A%E7%A6%8F%E5%B8%83%E6%96%AF%E3%80%8B%E8%AF%84%E4%B8%BA%E3%80%8C%E5%85%A8%E7%90%83%E6%9C%80%E5%85%B7%E5%BD%B1%E5%93%8D%E5%8A%9B"
+                }
+              ]
+            },
+            {
+              "id": "20261211-meme-2",
+              "title": "中央定调2027年经济 大量钱流向这里",
+              "desc": "来自百度热搜的热点：中央定调2027年经济 大量钱流向这里。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中央定调2027年经济 大量钱流向这里",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E+%E5%A4%A7%E9%87%8F%E9%92%B1%E6%B5%81%E5%90%91%E8%BF%99%E9%87%8C&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中央定调2027年经济 大量钱流向这里",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E%20%E5%A4%A7%E9%87%8F%E9%92%B1%E6%B5%81%E5%90%91%E8%BF%99%E9%87%8C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中央定调2027年经济 大量钱流向这里",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%A4%AE%E5%AE%9A%E8%B0%832027%E5%B9%B4%E7%BB%8F%E6%B5%8E%20%E5%A4%A7%E9%87%8F%E9%92%B1%E6%B5%81%E5%90%91%E8%BF%99%E9%87%8C"
+                }
+              ]
+            },
+            {
+              "id": "20261211-meme-3",
+              "title": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
+              "desc": "中央经济工作会议12月9日至10日在北京举行。中共中央总书记、国家主席、中央军委主席习近平出席会议并发表重要讲话。中共中央政治局常委李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希出席会议。 习近平在重要讲话中总结2026年经济工作，分析当前经济形。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中央经济工作会议在北京举行，部署2027年经济工作，有哪些重要信息值得关注？",
+                  "url": "https://www.zhihu.com/question/2114424308470641700"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中央经济工作会议在北京举行，部署2027",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C%20%E9%83%A8%E7%BD%B22027%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中央经济工作会议在北京举行，部署2027",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E5%9C%A8%E5%8C%97%E4%BA%AC%E4%B8%BE%E8%A1%8C%20%E9%83%A8%E7%BD%B22027%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%B7%A5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261211-edu-1",
+              "title": "非京籍家庭在西城：四证审核与工作居住证新规",
+              "desc": "非京籍入学需通过四证审核（就业、住所、户口簿、居住证明）。2026 年北京工作居住证社保要求缩短至 3-12 个月，部分学历可凭中级职称申请。非京籍在西城小升初与京籍同平台填报，但住房产多校划片规则一致。",
+              "take": "非京籍家庭的关键词是「提前一年准备材料」，临到报名再办基本来不及。",
+              "tags": [
+                "非京籍"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261211-edu-2",
+              "title": "对口直升：80% 比例的 14 组小学-初中组合",
+              "desc": "西城 14 组直升组合（如三帆附小→三帆、宏庙→北师大实验分校、西什库→四中），直升比例 80%，要求连续 6 年本校学籍。注意：731 后购房家庭在部分热门直升校（三帆附小、宏庙、西什库等）暂不享直升资格。",
+              "take": "直升是最确定的通路，但「连续六年学籍 + 731 前购房」两个条件缺一不可。",
+              "tags": [
+                "小升初",
+                "对口直升"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261211-edu-3",
+              "title": "2026 年西城小升初新增三所优质初中，全部面向全区派位",
+              "desc": "十三分德胜校区（本部直属，8 个班约 320 人）、北京第四实验学校（初中寄宿班约 80 人，保留西城学籍）、北师大实验中学广外校区（360 人）。三所新校 2026 年 9 月开学，全部纳入全区派位。",
+              "take": "新增学位集中投放，对德胜等热门学区的派位池是直接利好。",
+              "tags": [
+                "小升初",
+                "新校"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新增 3 所优质初中",
+                  "url": "https://www.xscxx.com/youshengxiao/zhuanti/2025032713587.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261211-house-1",
+              "title": "人定湖西里：半地下 5.95 万/㎡，便宜都是有理由的",
+              "desc": "63.68㎡ 两居成交 378.8 万、单价 5.95 万，是当周全片区最低——因为它是 -1 层。德胜 10 月 34 套成交里顶层 9 套、一层 2 套、半地下 1 套，接近三分之一是「折价房」。",
+              "take": "顶层一层不是禁区，但必须想清楚为什么买它、将来卖给谁。",
+              "tags": [
+                "楼层折价"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：人定湖西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%BA%E5%AE%9A%E6%B9%96%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261211-house-2",
+              "title": "议价攻略：在德胜从 -7% 开始谈",
+              "desc": "10 月德胜 108 套成交里 99% 低于挂牌价，平均折价 7.2%、中位数 6.4%，平均每套让出约 67 万；高总价盘（阳光丽景均折 10.8%）让利空间更大。另有成交附带「免费住一年」等条件，租金也是钱。",
+              "take": "挂牌价只是起点不是答案；谈价同时把「免费住」这类隐性让利也算进去。",
+              "tags": [
+                "议价策略"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261211-house-3",
+              "title": "学位占用：成交记录里「三年级」「六年级」是什么意思",
+              "desc": "德胜成交明细中每套都标注「X 年级」，指原业主孩子的学位占用状态——西城小学六年一学位、初中三年一学位。占用中的房子，你家孩子上学时学位可能已被锁，买前必须与业主书面确认并到社区核实。",
+              "take": "这是学区房交易里最大的暗雷，宁可多花一周核实，也别赌口头承诺。",
+              "tags": [
+                "学位占用",
+                "避坑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：学区房 学位占用 核实",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AD%A6%E5%8C%BA%E6%88%BF%20%E5%AD%A6%E4%BD%8D%E5%8D%A0%E7%94%A8%20%E6%A0%B8%E5%AE%9E"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "weekday": "周四",
