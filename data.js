@@ -48,8 +48,457 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-11 01:30",
+  "updatedAt": "2026-12-12 01:28",
   "editions": [
+    {
+      "date": "2026-12-12",
+      "weekday": "周六",
+      "issue": 28,
+      "updatedAt": "2026-12-12 01:28",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261212-ai-1",
+              "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO申请，估值或",
+              "desc": "要闻提示 1.美国拟切断中国企业获取美国境内 AI 算力的渠道 2.曝DeepSeek拟春节前提交IPO申请，最新估值或达1.67万亿元 3.法拉第未来面临退市压力：贾跃亭主动降薪只拿最低工资 4.百度宣布首次现金分红，派息总额约1.5亿美。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "美国拟切断中国企业获取美国境内AI算力的渠道；DeepSeek拟春节前提交IPO",
+                  "url": "https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：美国拟切断中国企业获取美国境内AI算力的",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BE%8E%E5%9B%BD%E6%8B%9F%E5%88%87%E6%96%AD%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E8%8E%B7%E5%8F%96%E7%BE%8E%E5%9B%BD%E5%A2%83%E5%86%85AI%E7%AE%97%E5%8A%9B%E7%9A%84%E6%B8%A0%E9%81%93%EF%BC%9BD"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：美国拟切断中国企业获取美国境内AI算力的",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E5%9B%BD%E6%8B%9F%E5%88%87%E6%96%AD%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E8%8E%B7%E5%8F%96%E7%BE%8E%E5%9B%BD%E5%A2%83%E5%86%85AI%E7%AE%97%E5%8A%9B%E7%9A%84%E6%B8%A0%E9%81%93%EF%BC%9BD"
+                }
+              ]
+            },
+            {
+              "id": "20261212-ai-2",
+              "title": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大模型账号与 ",
+              "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 12 日星期六，今天的重要科技资讯有： 1. OpenAI 最强 AI 模型：GPT-6.3 Astra 速度飙升 25%，首次解锁原生音视频理解 OpenAI 发布新一代旗舰大模型。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "IT早报 1212：OpenAI 发布 GPT-6.3Astra；闲鱼禁止境外大",
+                  "url": "https://www.ithome.com/1/040/798.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：IT早报 1212：OpenAI 发布 ",
+                  "url": "https://www.zhihu.com/search?type=content&q=IT%E6%97%A9%E6%8A%A5%201212%EF%BC%9AOpenAI%20%E5%8F%91%E5%B8%83%20GPT-"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：IT早报 1212：OpenAI 发布 ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=IT%E6%97%A9%E6%8A%A5%201212%EF%BC%9AOpenAI%20%E5%8F%91%E5%B8%83%20GPT-"
+                }
+              ]
+            },
+            {
+              "id": "20261212-ai-3",
+              "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+              "desc": "来自量子位的热点：谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+                  "url": "https://www.qbitai.com/2026/12/516661.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：谷歌新版AlphaFold模型发布，但和",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B0%B7%E6%AD%8C%E6%96%B0%E7%89%88AlphaFold%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%20%E4%BD%86%E5%92%8CDeep"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：谷歌新版AlphaFold模型发布，但和",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B0%B7%E6%AD%8C%E6%96%B0%E7%89%88AlphaFold%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%20%E4%BD%86%E5%92%8CDeep"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261212-social-1",
+              "title": "马来西亚总理拒绝配合美国卡中国脖子",
+              "desc": "来自百度热搜的热点：马来西亚总理拒绝配合美国卡中国脖子。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "马来西亚总理拒绝配合美国卡中国脖子",
+                  "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%80%BB%E7%90%86%E6%8B%92%E7%BB%9D%E9%85%8D%E5%90%88%E7%BE%8E%E5%9B%BD%E5%8D%A1%E4%B8%AD%E5%9B%BD%E8%84%96%E5%AD%90&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：马来西亚总理拒绝配合美国卡中国脖子",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%80%BB%E7%90%86%E6%8B%92%E7%BB%9D%E9%85%8D%E5%90%88%E7%BE%8E%E5%9B%BD%E5%8D%A1%E4%B8%AD%E5%9B%BD%E8%84%96%E5%AD%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：马来西亚总理拒绝配合美国卡中国脖子",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%80%BB%E7%90%86%E6%8B%92%E7%BB%9D%E9%85%8D%E5%90%88%E7%BE%8E%E5%9B%BD%E5%8D%A1%E4%B8%AD%E5%9B%BD%E8%84%96%E5%AD%90"
+                }
+              ]
+            },
+            {
+              "id": "20261212-social-2",
+              "title": "大国粮仓是如何交出高分答卷的",
+              "desc": "来自百度热搜的热点：大国粮仓是如何交出高分答卷的。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "大国粮仓是如何交出高分答卷的",
+                  "url": "https://m.baidu.com/s?word=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：大国粮仓是如何交出高分答卷的",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：大国粮仓是如何交出高分答卷的",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E5%9B%BD%E7%B2%AE%E4%BB%93%E6%98%AF%E5%A6%82%E4%BD%95%E4%BA%A4%E5%87%BA%E9%AB%98%E5%88%86%E7%AD%94%E5%8D%B7%E7%9A%84"
+                }
+              ]
+            },
+            {
+              "id": "20261212-social-3",
+              "title": "当地回应农村白事办席需提前5天报备",
+              "desc": "来自百度热搜的热点：当地回应农村白事办席需提前5天报备。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "当地回应农村白事办席需提前5天报备",
+                  "url": "https://m.baidu.com/s?word=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：当地回应农村白事办席需提前5天报备",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：当地回应农村白事办席需提前5天报备",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%BD%93%E5%9C%B0%E5%9B%9E%E5%BA%94%E5%86%9C%E6%9D%91%E7%99%BD%E4%BA%8B%E5%8A%9E%E5%B8%AD%E9%9C%80%E6%8F%90%E5%89%8D5%E5%A4%A9%E6%8A%A5%E5%A4%87"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261212-meme-1",
+              "title": "网友喊话奶茶店下架苹果糖",
+              "desc": "来自百度热搜的热点：网友喊话奶茶店下架苹果糖。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友喊话奶茶店下架苹果糖",
+                  "url": "https://m.baidu.com/s?word=%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E5%A5%B6%E8%8C%B6%E5%BA%97%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友喊话奶茶店下架苹果糖",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E5%A5%B6%E8%8C%B6%E5%BA%97%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友喊话奶茶店下架苹果糖",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E5%96%8A%E8%AF%9D%E5%A5%B6%E8%8C%B6%E5%BA%97%E4%B8%8B%E6%9E%B6%E8%8B%B9%E6%9E%9C%E7%B3%96"
+                }
+              ]
+            },
+            {
+              "id": "20261212-meme-2",
+              "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+              "desc": "面向 ChatGPT Plus、Pro 和 Business 用户，我们将GPT-6.3 Astra的使用量提升至GPT-6.2 Astra 的3倍，让更多人能在更多工作中使用我们的前沿模型。在API中，我们将标准模式和快速模式的服务速度均。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何评价OpenAI 发布的 GPT-6.3 Astra？",
+                  "url": "https://www.zhihu.com/question/2114922307508495000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何评价OpenAI 发布的 GPT-6",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7OpenAI%20%E5%8F%91%E5%B8%83%E7%9A%84%20GPT-6.3%20A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何评价OpenAI 发布的 GPT-6",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7OpenAI%20%E5%8F%91%E5%B8%83%E7%9A%84%20GPT-6.3%20A"
+                }
+              ]
+            },
+            {
+              "id": "20261212-meme-3",
+              "title": "机票预订量暴涨超500%！价格低至1折",
+              "desc": "来自百度热搜的热点：机票预订量暴涨超500%！价格低至1折。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "机票预订量暴涨超500%！价格低至1折",
+                  "url": "https://m.baidu.com/s?word=%E6%9C%BA%E7%A5%A8%E9%A2%84%E8%AE%A2%E9%87%8F%E6%9A%B4%E6%B6%A8%E8%B6%85500%25%EF%BC%81%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B31%E6%8A%98&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：机票预订量暴涨超500%！价格低至1折",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%9C%BA%E7%A5%A8%E9%A2%84%E8%AE%A2%E9%87%8F%E6%9A%B4%E6%B6%A8%E8%B6%85500%25%20%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B31%E6%8A%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：机票预订量暴涨超500%！价格低至1折",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%9C%BA%E7%A5%A8%E9%A2%84%E8%AE%A2%E9%87%8F%E6%9A%B4%E6%B6%A8%E8%B6%85500%25%20%E4%BB%B7%E6%A0%BC%E4%BD%8E%E8%87%B31%E6%8A%98"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261212-edu-1",
+              "title": "德胜学区初中盘点：无弱校的「第一梯队」学区",
+              "desc": "德胜学区初中含四中、八中、十三中、十三分什刹海校区、三帆、三帆裕中、北师大二附中西城实验、西城外国语等。小学端有实验二小德胜校区、育翔、五路通、西师附小、三帆附小，是西城公认顶配学区。",
+              "take": "五路通小学所在的德胜学区，兜底校质量全区最高，这是它的底牌。",
+              "tags": [
+                "德胜学区",
+                "初中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261212-edu-2",
+              "title": "西城学区三大梯队：德胜、月坛、金融街居首",
+              "desc": "家长圈通行分法：德胜（小学初中双顶配、无弱校）、月坛（初中实力超强）、金融街（直升名额多但有掉坑率）为第一梯队；什刹海、展览路、新街口、陶白为均衡的第二梯队。梯队决定了学区房的价差。",
+              "take": "梯队是房价的底层逻辑：德胜贵，贵在「哪所学校都不差」的确定性。",
+              "tags": [
+                "学区选择"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            },
+            {
+              "id": "20261212-edu-3",
+              "title": "幼升小到小升初的完整时间线（西城）",
+              "desc": "4 月 30 日前完成毕业生信息核对；5 月 8-14 日受理外区/外省市回西城审核；5 月下旬直升资格认定；5 月 19-21 日一次性填报全部入学意向；6 月完成全区派位等批次；7 月 2 日学区派位录取，7 月上旬发通知书。",
+              "take": "西城升学是按月推进的流程战，5 月中下旬的填报窗口错过就只剩兜底。",
+              "tags": [
+                "时间线"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261212-house-1",
+              "title": "阳光丽景为什么能贵 2.8 万：次新 + 学区的稀缺组合",
+              "desc": "10 月阳光丽景成交 4 套、均价 13.26 万/㎡，比片区综合价高近 3 万。德胜绝大多数是老公房，成规模的次新商品房只有它——不靠走量靠稀缺。自住率 85%+，租客多为周边陪读家庭。",
+              "take": "判断改善盘价值就一句话：小区形态在整个片区里有多稀缺。",
+              "tags": [
+                "改善盘",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261212-house-2",
+              "title": "「以五路通为中心」的地毯式搜索圈层怎么画",
+              "desc": "第一圈：双旗杆东里、什坊街 2 号院、德外大街乙 12 号院等五路通直划片；第二圈：育翔、西师附小划片（同属德胜学区，派位池相同）；第三圈：阳光丽景等双划片次新盘。三圈房价差可到 4 万/㎡。",
+              "take": "先划圈再逐盘建档，比中介带着 random 看房效率高得多。",
+              "tags": [
+                "选盘方法"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：五路通",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%94%E8%B7%AF%E9%80%9A/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261212-house-3",
+              "title": "顶层与一层：折价是常态，但流动也最好",
+              "desc": "德胜 10 月 34 套成交里 12 套是顶层或一层，无电梯老楼六层顶折价最狠（低层需降价 10-15% 才能成交）。市场认这些房子，但折价也是真的——买它省下的钱，就是将来卖它要让出的利。",
+              "take": "自住能接受楼层，折价就是你的折扣；但别指望将来原价卖出。",
+              "tags": [
+                "楼层选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "weekday": "周五",
