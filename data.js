@@ -48,8 +48,482 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-12 01:28",
+  "updatedAt": "2026-12-13 01:37",
   "editions": [
+    {
+      "date": "2026-12-13",
+      "weekday": "周日",
+      "issue": 29,
+      "updatedAt": "2026-12-13 01:37",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261213-ai-1",
+              "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+              "desc": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+                  "url": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：扩散智能创始人孔令鹏：扩散模型的价值不止",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%89%A9%E6%95%A3%E6%99%BA%E8%83%BD%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%AD%94%E4%BB%A4%E9%B9%8F%EF%BC%9A%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%BB%B7%E5%80%BC%E4%B8%8D%E6%AD%A2%E4%BA%8E%E6%8F%90%E9%80%9F%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：扩散智能创始人孔令鹏：扩散模型的价值不止",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%89%A9%E6%95%A3%E6%99%BA%E8%83%BD%E5%88%9B%E5%A7%8B%E4%BA%BA%E5%AD%94%E4%BB%A4%E9%B9%8F%EF%BC%9A%E6%89%A9%E6%95%A3%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%BB%B7%E5%80%BC%E4%B8%8D%E6%AD%A2%E4%BA%8E%E6%8F%90%E9%80%9F%20"
+                }
+              ]
+            },
+            {
+              "id": "20261213-ai-2",
+              "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用性、支撑下一",
+              "desc": "IT之家 12 月 12 日现场消息，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，今日在北京中关村国际创新中心举办。 大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。他表示，AI 产业的发展充满想象和机遇，向上的高。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "华为张熙伟：明年国内大模型加速迈向 10T 级规模，昇腾会进一步提升软件生态易用",
+                  "url": "https://www.ithome.com/1/041/040.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：华为张熙伟：明年国内大模型加速迈向 10",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8D%8E%E4%B8%BA%E5%BC%A0%E7%86%99%E4%BC%9F%EF%BC%9A%E6%98%8E%E5%B9%B4%E5%9B%BD%E5%86%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E8%BF%88%E5%90%91%2010T%20%E7%BA%A7%E8%A7%84"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：华为张熙伟：明年国内大模型加速迈向 10",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%8E%E4%B8%BA%E5%BC%A0%E7%86%99%E4%BC%9F%EF%BC%9A%E6%98%8E%E5%B9%B4%E5%9B%BD%E5%86%85%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8A%A0%E9%80%9F%E8%BF%88%E5%90%91%2010T%20%E7%BA%A7%E8%A7%84"
+                }
+              ]
+            },
+            {
+              "id": "20261213-ai-3",
+              "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+              "desc": "来自量子位的热点：通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+                  "url": "https://www.qbitai.com/2026/12/516713.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：通用大模型之外，机器人还需“养成”物理直",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%80%9A%E7%94%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%A4%96%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%98%E9%9C%80%E2%80%9C%E5%85%BB%E6%88%90%E2%80%9D%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E4%B8%A8%E9%85%B7%E5%93%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：通用大模型之外，机器人还需“养成”物理直",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%80%9A%E7%94%A8%E5%A4%A7%E6%A8%A1%E5%9E%8B%E4%B9%8B%E5%A4%96%20%E6%9C%BA%E5%99%A8%E4%BA%BA%E8%BF%98%E9%9C%80%E2%80%9C%E5%85%BB%E6%88%90%E2%80%9D%E7%89%A9%E7%90%86%E7%9B%B4%E8%A7%89%E4%B8%A8%E9%85%B7%E5%93%87"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261213-social-1",
+              "title": "19371213 一刻也不敢忘",
+              "desc": "来自百度热搜的热点：19371213 一刻也不敢忘。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "19371213 一刻也不敢忘",
+                  "url": "https://m.baidu.com/s?word=19371213+%E4%B8%80%E5%88%BB%E4%B9%9F%E4%B8%8D%E6%95%A2%E5%BF%98&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：19371213 一刻也不敢忘",
+                  "url": "https://www.zhihu.com/search?type=content&q=19371213%20%E4%B8%80%E5%88%BB%E4%B9%9F%E4%B8%8D%E6%95%A2%E5%BF%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：19371213 一刻也不敢忘",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=19371213%20%E4%B8%80%E5%88%BB%E4%B9%9F%E4%B8%8D%E6%95%A2%E5%BF%98"
+                }
+              ]
+            },
+            {
+              "id": "20261213-social-2",
+              "title": "白岩松谈“22亿巨贪”被执行死刑",
+              "desc": "来自百度热搜的热点：白岩松谈“22亿巨贪”被执行死刑。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "白岩松谈“22亿巨贪”被执行死刑",
+                  "url": "https://m.baidu.com/s?word=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：白岩松谈“22亿巨贪”被执行死刑",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：白岩松谈“22亿巨贪”被执行死刑",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%99%BD%E5%B2%A9%E6%9D%BE%E8%B0%88%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91"
+                }
+              ]
+            },
+            {
+              "id": "20261213-social-3",
+              "title": "想买千元机先别急 手机店老板提醒",
+              "desc": "来自百度热搜的热点：想买千元机先别急 手机店老板提醒。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "想买千元机先别急 手机店老板提醒",
+                  "url": "https://m.baidu.com/s?word=%E6%83%B3%E4%B9%B0%E5%8D%83%E5%85%83%E6%9C%BA%E5%85%88%E5%88%AB%E6%80%A5+%E6%89%8B%E6%9C%BA%E5%BA%97%E8%80%81%E6%9D%BF%E6%8F%90%E9%86%92&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：想买千元机先别急 手机店老板提醒",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%83%B3%E4%B9%B0%E5%8D%83%E5%85%83%E6%9C%BA%E5%85%88%E5%88%AB%E6%80%A5%20%E6%89%8B%E6%9C%BA%E5%BA%97%E8%80%81%E6%9D%BF%E6%8F%90%E9%86%92"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：想买千元机先别急 手机店老板提醒",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%83%B3%E4%B9%B0%E5%8D%83%E5%85%83%E6%9C%BA%E5%85%88%E5%88%AB%E6%80%A5%20%E6%89%8B%E6%9C%BA%E5%BA%97%E8%80%81%E6%9D%BF%E6%8F%90%E9%86%92"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261213-meme-1",
+              "title": "追雪航线火了",
+              "desc": "来自百度热搜的热点：追雪航线火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "追雪航线火了",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：追雪航线火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：追雪航线火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%BD%E9%9B%AA%E8%88%AA%E7%BA%BF%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261213-meme-2",
+              "title": "聚焦发展 “G20时间”的中国声音",
+              "desc": "来自百度热搜的热点：聚焦发展 “G20时间”的中国声音。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "聚焦发展 “G20时间”的中国声音",
+                  "url": "https://m.baidu.com/s?word=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95+%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：聚焦发展 “G20时间”的中国声音",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95%20%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：聚焦发展 “G20时间”的中国声音",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%81%9A%E7%84%A6%E5%8F%91%E5%B1%95%20%E2%80%9CG20%E6%97%B6%E9%97%B4%E2%80%9D%E7%9A%84%E4%B8%AD%E5%9B%BD%E5%A3%B0%E9%9F%B3"
+                }
+              ]
+            },
+            {
+              "id": "20261213-meme-3",
+              "title": "塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息",
+              "desc": "更新：武契奇称军工厂爆炸事件存疑 CCTV国际时讯消息，当地时间12月12日，塞尔维亚前总统武契奇就巴里奇军工厂爆炸事件发表讲话，表示此次爆炸给塞尔维亚国家及国防工业造成沉重打击，事件存在诸多疑点，必须查明责任人。 武契奇就军工厂爆炸事件发。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打",
+                  "url": "https://www.zhihu.com/question/2115113467040617200"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：塞尔维亚军工厂爆炸致超1000人受伤，武",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B4%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4%20%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E7%88%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：塞尔维亚军工厂爆炸致超1000人受伤，武",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%86%9B%E5%B7%A5%E5%8E%82%E7%88%86%E7%82%B8%E8%87%B4%E8%B6%851000%E4%BA%BA%E5%8F%97%E4%BC%A4%20%E6%AD%A6%E5%A5%91%E5%A5%87%E7%A7%B0%E7%88%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261213-edu-1",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261213-edu-2",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261213-edu-3",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261213-house-1",
+              "title": "德外大街乙 12 号院：五路通划片的价格洼地样本",
+              "desc": "五路通小学划片内价格较低的社区，2026 年单价约 9.9 万/㎡（高点跌约 43%）。楼龄老、临街户型多，但总价门槛在五路通划片里相对友好，适合预算有限、认准划片池的家庭。",
+              "take": "洼地=有理由的便宜，实地确认硬伤可接受，它就是性价比。",
+              "tags": [
+                "五路通划片",
+                "价格洼地"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德外大街乙12号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E5%A4%96%E5%A4%A7%E8%A1%97%E4%B9%9912%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261213-house-2",
+              "title": "阳光丽景：德胜少有的次新商品房，改善绕不开的小区",
+              "desc": "黄寺大街 23 号院，首创开发，2002-2008 年分期建成，7 栋 2063 户，容积率 2.8、绿化率 40%，车位比 1:0.8。主力三居 130-148㎡，另有二居 92-112㎡。育翔/西师附小双划片，10 月成交单价约 13.3 万/㎡。",
+              "take": "德胜老公房占绝对多数，想要「学区 + 居住品质」，它几乎没对手——稀缺就是溢价。",
+              "tags": [
+                "改善盘",
+                "次新房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "阳光丽景小区楼书档案",
+                  "url": "https://m.ke.com/news/bj/xiaoqu/1111027381668.html"
+                },
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：阳光丽景",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%98%B3%E5%85%89%E4%B8%BD%E6%99%AF/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261213-house-3",
+              "title": "新风街 1 号院：2000 年央产大三居，德胜的「能住的老房」",
+              "desc": "2000 年央产房社区，高楼层正规三居 112㎡ 成交约 12.5 万/㎡、总价 1400 万级，满五唯一。德胜不缺老破小，缺的是楼体、户型、采光都站得住的「能住的老房」，这类房源一年出不了几套。",
+              "take": "高总价老房能撑住单价，靠的不是学区而是稀缺的居住品质。",
+              "tags": [
+                "改善盘",
+                "大三居"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风街1号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E8%A1%971%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "weekday": "周六",
