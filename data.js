@@ -48,8 +48,473 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-13 01:37",
+  "updatedAt": "2026-12-14 01:32",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "issue": 30,
+      "updatedAt": "2026-12-14 01:32",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261214-ai-1",
+              "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量",
+              "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有： 1. DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作 12 月 12 日，以“AI 新时代共建新生态”为主题的。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国",
+                  "url": "https://www.ithome.com/1/041/277.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：IT早报 1214：DeepSeek 等",
+                  "url": "https://www.zhihu.com/search?type=content&q=IT%E6%97%A9%E6%8A%A5%201214%EF%BC%9ADeepSeek%20%E7%AD%89%E5%A4%9A%E5%AE%B6%E5%A4%A7%E6%A8%A1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：IT早报 1214：DeepSeek 等",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=IT%E6%97%A9%E6%8A%A5%201214%EF%BC%9ADeepSeek%20%E7%AD%89%E5%A4%9A%E5%AE%B6%E5%A4%A7%E6%A8%A1"
+                }
+              ]
+            },
+            {
+              "id": "20261214-ai-2",
+              "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GL",
+              "desc": "RSI 的关键，在于找到模型与 Harness 最优配对 作者丨 高允毅 编辑丨岑 峰 大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。 比如，模型习惯调用工具时，输。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepS",
+                  "url": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：颜水成新作：当模型匹配最完美的 Harn",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%A2%9C%E6%B0%B4%E6%88%90%E6%96%B0%E4%BD%9C%EF%BC%9A%E5%BD%93%E6%A8%A1%E5%9E%8B%E5%8C%B9%E9%85%8D%E6%9C%80%E5%AE%8C%E7%BE%8E%E7%9A%84%20Harness%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：颜水成新作：当模型匹配最完美的 Harn",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A2%9C%E6%B0%B4%E6%88%90%E6%96%B0%E4%BD%9C%EF%BC%9A%E5%BD%93%E6%A8%A1%E5%9E%8B%E5%8C%B9%E9%85%8D%E6%9C%80%E5%AE%8C%E7%BE%8E%E7%9A%84%20Harness%20"
+                }
+              ]
+            },
+            {
+              "id": "20261214-ai-3",
+              "title": "OpenAI证明π与e代数独立，只用21页",
+              "desc": "来自量子位的热点：OpenAI证明π与e代数独立，只用21页。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI证明π与e代数独立，只用21页",
+                  "url": "https://www.qbitai.com/2026/12/516837.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI证明π与e代数独立，只用21",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%E8%AF%81%E6%98%8E%CF%80%E4%B8%8Ee%E4%BB%A3%E6%95%B0%E7%8B%AC%E7%AB%8B%20%E5%8F%AA%E7%94%A821%E9%A1%B5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI证明π与e代数独立，只用21",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%E8%AF%81%E6%98%8E%CF%80%E4%B8%8Ee%E4%BB%A3%E6%95%B0%E7%8B%AC%E7%AB%8B%20%E5%8F%AA%E7%94%A821%E9%A1%B5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261214-social-1",
+              "title": "从APEC到G20 中国方案汇聚发展合力",
+              "desc": "来自百度热搜的热点：从APEC到G20 中国方案汇聚发展合力。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "从APEC到G20 中国方案汇聚发展合力",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8EAPEC%E5%88%B0G20+%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：从APEC到G20 中国方案汇聚发展合力",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8EAPEC%E5%88%B0G20%20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：从APEC到G20 中国方案汇聚发展合力",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8EAPEC%E5%88%B0G20%20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%E6%B1%87%E8%81%9A%E5%8F%91%E5%B1%95%E5%90%88%E5%8A%9B"
+                }
+              ]
+            },
+            {
+              "id": "20261214-social-2",
+              "title": "甘肃会宁5.8级地震",
+              "desc": "来自百度热搜的热点：甘肃会宁5.8级地震。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "甘肃会宁5.8级地震",
+                  "url": "https://m.baidu.com/s?word=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：甘肃会宁5.8级地震",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：甘肃会宁5.8级地震",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%815.8%E7%BA%A7%E5%9C%B0%E9%9C%87"
+                }
+              ]
+            },
+            {
+              "id": "20261214-social-3",
+              "title": "G20为什么叫“20”却有21个成员",
+              "desc": "来自百度热搜的热点：G20为什么叫“20”却有21个成员。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "G20为什么叫“20”却有21个成员",
+                  "url": "https://m.baidu.com/s?word=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：G20为什么叫“20”却有21个成员",
+                  "url": "https://www.zhihu.com/search?type=content&q=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：G20为什么叫“20”却有21个成员",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=G20%E4%B8%BA%E4%BB%80%E4%B9%88%E5%8F%AB%E2%80%9C20%E2%80%9D%E5%8D%B4%E6%9C%8921%E4%B8%AA%E6%88%90%E5%91%98"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261214-meme-1",
+              "title": "胡先煦接沈腾的梗像喝水一样简单",
+              "desc": "来自百度热搜的热点：胡先煦接沈腾的梗像喝水一样简单。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "胡先煦接沈腾的梗像喝水一样简单",
+                  "url": "https://m.baidu.com/s?word=%E8%83%A1%E5%85%88%E7%85%A6%E6%8E%A5%E6%B2%88%E8%85%BE%E7%9A%84%E6%A2%97%E5%83%8F%E5%96%9D%E6%B0%B4%E4%B8%80%E6%A0%B7%E7%AE%80%E5%8D%95&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：胡先煦接沈腾的梗像喝水一样简单",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%83%A1%E5%85%88%E7%85%A6%E6%8E%A5%E6%B2%88%E8%85%BE%E7%9A%84%E6%A2%97%E5%83%8F%E5%96%9D%E6%B0%B4%E4%B8%80%E6%A0%B7%E7%AE%80%E5%8D%95"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：胡先煦接沈腾的梗像喝水一样简单",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%83%A1%E5%85%88%E7%85%A6%E6%8E%A5%E6%B2%88%E8%85%BE%E7%9A%84%E6%A2%97%E5%83%8F%E5%96%9D%E6%B0%B4%E4%B8%80%E6%A0%B7%E7%AE%80%E5%8D%95"
+                }
+              ]
+            },
+            {
+              "id": "20261214-meme-2",
+              "title": "如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿六千元？",
+              "desc": "[4 张图片]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待高中生买“i9级处理器”电脑，发现问题并起诉到法院，法院判商家退一并赔偿",
+                  "url": "https://www.zhihu.com/question/2114981466127996000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待高中生买“i9级处理器”电脑，发",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E4%B8%AD%E7%94%9F%E4%B9%B0%E2%80%9Ci9%E7%BA%A7%E5%A4%84%E7%90%86%E5%99%A8%E2%80%9D%E7%94%B5%E8%84%91%20%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98%E5%B9%B6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待高中生买“i9级处理器”电脑，发",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E4%B8%AD%E7%94%9F%E4%B9%B0%E2%80%9Ci9%E7%BA%A7%E5%A4%84%E7%90%86%E5%99%A8%E2%80%9D%E7%94%B5%E8%84%91%20%E5%8F%91%E7%8E%B0%E9%97%AE%E9%A2%98%E5%B9%B6"
+                }
+              ]
+            },
+            {
+              "id": "20261214-meme-3",
+              "title": "地震已致甘肃14人遇难",
+              "desc": "来自百度热搜的热点：地震已致甘肃14人遇难。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "地震已致甘肃14人遇难",
+                  "url": "https://m.baidu.com/s?word=%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：地震已致甘肃14人遇难",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：地震已致甘肃14人遇难",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%B0%E9%9C%87%E5%B7%B2%E8%87%B4%E7%94%98%E8%82%8314%E4%BA%BA%E9%81%87%E9%9A%BE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261214-edu-1",
+              "title": "初中到高中的通路：西城中考公办普高录取率 93.55%",
+              "desc": "2026 年西城约 1.56 万人中考，公办普高录取率 93.55%。德胜学区初中（德胜中学、华夏女中）平均分领跑全区。四中、八中、北师大实验、北师大附中等为头部高中，校额到校比例持续提高。",
+              "take": "进了西城初中只是起点，中考才是第一次真正分层，校额到校让普通初中也有通道。",
+              "tags": [
+                "中考",
+                "高中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261214-edu-2",
+              "title": "初中新增「三年一学位」：学位记录小学初中分开算",
+              "desc": "自 2026 年 5 月起，房产地址用于转学或回西城升初中后，登记当年至初中毕业原则上不再提供转学及回区初中学位。小学「六年一学位」与初中「三年一学位」独立记录、互不干扰。",
+              "take": "买二手学区房前要同时查小学和初中的学位占用记录，两个系统是分开的。",
+              "tags": [
+                "学位政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261214-edu-3",
+              "title": "从高中到大学：北京高考格局与西城的位置",
+              "desc": "西城高中第一梯队为四中、八中、北师大实验、北师大附中等，清北录取与 985 率常年全市领先。北京高考以「强基计划 + 综合评价 + 统招」三条路并行，头部高中在综评和强基报名资源上优势明显。",
+              "take": "升学规划拉长到 12 年看：小学学区的意义是「起点站位」，真正分层在初升高和高考。",
+              "tags": [
+                "高考",
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京高考升学路径",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%20%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%20%E7%BB%BC%E5%90%88%E8%AF%84%E4%BB%B7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261214-house-1",
+              "title": "改善看房的九项硬清单",
+              "desc": "德胜老房子情况复杂，实地看房逐项过：产权性质（商品房/央产/经适房）、抵押查封、学位占用、税费年限、楼层与电梯、户型改造空间、车位、物业与取暖费、腾房时间。成交快的房子都是条件干净的。",
+              "take": "九项里任何一项含糊，就先别交定金——条件说清楚比藏着值钱。",
+              "tags": [
+                "看房清单"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：二手房 看房 注意事项 清单",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%8C%E6%89%8B%E6%88%BF%20%E7%9C%8B%E6%88%BF%20%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9%20%E6%B8%85%E5%8D%95"
+                }
+              ]
+            },
+            {
+              "id": "20261214-house-2",
+              "title": "双旗杆东里：五路通划片的主力老公房社区",
+              "desc": "五路通小学划片内体量较大的社区，2021 年高点约 14.6 万/㎡，2026 年回落至 9.4 万/㎡左右（跌幅约 36%）。户型以一居、两居为主，楼龄老但位置紧贴五路通，是「以五路通为中心」搜索时的第一圈层。",
+              "take": "价格已从高点回落三成以上，同样是老公房，它比高点时便宜了三分之一。",
+              "tags": [
+                "五路通划片",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：双旗杆东里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%8F%8C%E6%97%97%E6%9D%86%E4%B8%9C%E9%87%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261214-house-3",
+              "title": "什坊街 2 号院：跌幅最大的五路通划片盘，水分挤得最干",
+              "desc": "五路通小学划片，2021 年高点 17.86 万/㎡，2026 年回落至约 9.6 万/㎡，跌幅约 47%，是德胜跌得最狠的小区之一。老楼无电梯、户型旧，高点的溢价主要来自学位，如今已基本挤干。",
+              "take": "它标注了纯学位房的定价底线：学区溢价退潮后，房子本身值多少钱。",
+              "tags": [
+                "五路通划片",
+                "价格参考"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：什坊街2号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BB%80%E5%9D%8A%E8%A1%972%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "weekday": "周日",
