@@ -48,8 +48,480 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-14 01:32",
+  "updatedAt": "2026-12-15 19:21",
   "editions": [
+    {
+      "date": "2026-12-15",
+      "weekday": "周二",
+      "issue": 31,
+      "updatedAt": "2026-12-15 19:21",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261215-ai-1",
+              "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+              "desc": "AI理解物理世界，摸到是第一步。 作者丨 齐铖湧 编辑丨岑 峰 2026 年末，随着通用大模型在理解、推理和任务规划上的能力不断提升，把数字世界的智能延伸到真实物理世界，正在成为 AI 行业关注的新命题。 有具身团队放弃具身基模，转头做场景。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+                  "url": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：独家对话破晓智能杨朔：国内最年轻的 AI",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%8B%AC%E5%AE%B6%E5%AF%B9%E8%AF%9D%E7%A0%B4%E6%99%93%E6%99%BA%E8%83%BD%E6%9D%A8%E6%9C%94%EF%BC%9A%E5%9B%BD%E5%86%85%E6%9C%80%E5%B9%B4%E8%BD%BB%E7%9A%84%20AI%20%E6%95%99%E6%8E%88%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：独家对话破晓智能杨朔：国内最年轻的 AI",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%8B%AC%E5%AE%B6%E5%AF%B9%E8%AF%9D%E7%A0%B4%E6%99%93%E6%99%BA%E8%83%BD%E6%9D%A8%E6%9C%94%EF%BC%9A%E5%9B%BD%E5%86%85%E6%9C%80%E5%B9%B4%E8%BD%BB%E7%9A%84%20AI%20%E6%95%99%E6%8E%88%20"
+                }
+              ]
+            },
+            {
+              "id": "20261215-ai-2",
+              "title": "OpenAI：2027 年将成为智能体企业元年",
+              "desc": "IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。 IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI：2027 年将成为智能体企业元年",
+                  "url": "https://www.ithome.com/1/042/501.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI：2027 年将成为智能体企",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%EF%BC%9A2027%20%E5%B9%B4%E5%B0%86%E6%88%90%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E4%BC%81%E4%B8%9A%E5%85%83%E5%B9%B4"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI：2027 年将成为智能体企",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%EF%BC%9A2027%20%E5%B9%B4%E5%B0%86%E6%88%90%E4%B8%BA%E6%99%BA%E8%83%BD%E4%BD%93%E4%BC%81%E4%B8%9A%E5%85%83%E5%B9%B4"
+                }
+              ]
+            },
+            {
+              "id": "20261215-ai-3",
+              "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+              "desc": "来自量子位的热点：国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+                  "url": "https://www.qbitai.com/2026/12/517454.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：国产AI用代码重建了整个卢浮宫，居然还是",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9B%BD%E4%BA%A7AI%E7%94%A8%E4%BB%A3%E7%A0%81%E9%87%8D%E5%BB%BA%E4%BA%86%E6%95%B4%E4%B8%AA%E5%8D%A2%E6%B5%AE%E5%AE%AB%20%E5%B1%85%E7%84%B6%E8%BF%98%E6%98%AF%E4%B8%AAFla"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：国产AI用代码重建了整个卢浮宫，居然还是",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%BD%E4%BA%A7AI%E7%94%A8%E4%BB%A3%E7%A0%81%E9%87%8D%E5%BB%BA%E4%BA%86%E6%95%B4%E4%B8%AA%E5%8D%A2%E6%B5%AE%E5%AE%AB%20%E5%B1%85%E7%84%B6%E8%BF%98%E6%98%AF%E4%B8%AAFla"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261215-social-1",
+              "title": "宇树科技：拟用35亿闲置资金理财",
+              "desc": "来自百度热搜的热点：宇树科技：拟用35亿闲置资金理财。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "宇树科技：拟用35亿闲置资金理财",
+                  "url": "https://m.baidu.com/s?word=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：宇树科技：拟用35亿闲置资金理财",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：宇树科技：拟用35亿闲置资金理财",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%87%E6%A0%91%E7%A7%91%E6%8A%80%EF%BC%9A%E6%8B%9F%E7%94%A835%E4%BA%BF%E9%97%B2%E7%BD%AE%E8%B5%84%E9%87%91%E7%90%86%E8%B4%A2"
+                }
+              ]
+            },
+            {
+              "id": "20261215-social-2",
+              "title": "消费税新政落地带来哪些变化",
+              "desc": "来自百度热搜的热点：消费税新政落地带来哪些变化。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "消费税新政落地带来哪些变化",
+                  "url": "https://m.baidu.com/s?word=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：消费税新政落地带来哪些变化",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：消费税新政落地带来哪些变化",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E8%90%BD%E5%9C%B0%E5%B8%A6%E6%9D%A5%E5%93%AA%E4%BA%9B%E5%8F%98%E5%8C%96"
+                }
+              ]
+            },
+            {
+              "id": "20261215-social-3",
+              "title": "新疆塔克拉玛干沙漠下雪了",
+              "desc": "来自百度热搜的热点：新疆塔克拉玛干沙漠下雪了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "新疆塔克拉玛干沙漠下雪了",
+                  "url": "https://m.baidu.com/s?word=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：新疆塔克拉玛干沙漠下雪了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：新疆塔克拉玛干沙漠下雪了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261215-meme-1",
+              "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
+              "desc": "高市早苗抵达美国迈阿密，现场冷清，无美方高级官员迎接，也没有红毯_凤凰网高市早苗抵达美国迈阿密，现场冷清，无美方高级官员迎接，也没有红毯 据中国新闻社，12月13日晚，日本首相高市早苗抵达美国迈阿密。 首相官邸发布的视频显示，高市早苗抵达后。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？",
+                  "url": "https://www.zhihu.com/question/2115844135286601000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待高市早苗抵达迈阿密后现场冷清没有",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E5%90%8E%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%B2%A1%E6%9C%89%E7%BA%A2%E6%AF%AF%20%E9%81%AD"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待高市早苗抵达迈阿密后现场冷清没有",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%8A%B5%E8%BE%BE%E8%BF%88%E9%98%BF%E5%AF%86%E5%90%8E%E7%8E%B0%E5%9C%BA%E5%86%B7%E6%B8%85%E6%B2%A1%E6%9C%89%E7%BA%A2%E6%AF%AF%20%E9%81%AD"
+                }
+              ]
+            },
+            {
+              "id": "20261215-meme-2",
+              "title": "为什么现在宅斗剧这么火，反而宫斗剧不火了？",
+              "desc": "来自知乎热榜的热点：为什么现在宅斗剧这么火，反而宫斗剧不火了？",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "为什么现在宅斗剧这么火，反而宫斗剧不火了？",
+                  "url": "https://www.zhihu.com/question/2102676055945433900"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：为什么现在宅斗剧这么火，反而宫斗剧不火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8E%B0%E5%9C%A8%E5%AE%85%E6%96%97%E5%89%A7%E8%BF%99%E4%B9%88%E7%81%AB%20%E5%8F%8D%E8%80%8C%E5%AE%AB%E6%96%97%E5%89%A7%E4%B8%8D%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：为什么现在宅斗剧这么火，反而宫斗剧不火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8E%B0%E5%9C%A8%E5%AE%85%E6%96%97%E5%89%A7%E8%BF%99%E4%B9%88%E7%81%AB%20%E5%8F%8D%E8%80%8C%E5%AE%AB%E6%96%97%E5%89%A7%E4%B8%8D%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261215-meme-3",
+              "title": "从深圳到迈阿密",
+              "desc": "来自百度热搜的热点：从深圳到迈阿密。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "从深圳到迈阿密",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：从深圳到迈阿密",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：从深圳到迈阿密",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8E%E6%B7%B1%E5%9C%B3%E5%88%B0%E8%BF%88%E9%98%BF%E5%AF%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261215-edu-1",
+              "title": "官方信息渠道清单：政策以谁发布为准",
+              "desc": "西城升学政策的唯一权威出口是西城区教育考试中心（每年 4-5 月发布义务教育入学政策）与北京市教委官网；北京市义务教育入学服务平台为统一报名入口。公众号解读文章仅作参考，冲突时以官方为准。",
+              "take": "所有升学决策前，先去官方渠道核对当年原文——每年政策都有微调。",
+              "tags": [
+                "官方渠道"
+              ],
+              "links": [
+                {
+                  "platform": "北京市教委",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "北京市教育委员会官网",
+                  "url": "https://jw.beijing.gov.cn/"
+                },
+                {
+                  "platform": "北京市义务教育入学服务平台",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "义务教育入学服务平台",
+                  "url": "https://yjcx.bjedu.cn/"
+                }
+              ]
+            },
+            {
+              "id": "20261215-edu-2",
+              "title": "给小学家长的长期视角：比择校更稳的三件事",
+              "desc": "政策年年微调，能穿越周期的只有：稳定的家庭学习环境（习惯与阅读量）、身体素质与视力储备、亲子沟通质量。西城路径的意义在于托底与公平，孩子长期的竞争力不来自某一次派位结果。",
+              "take": "把「必须进某校」的焦虑换成「六年里每天可做的事」，性价比高得多。",
+              "tags": [
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城升学 规划",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20%E5%8D%87%E5%AD%A6%20%E8%A7%84%E5%88%92"
+                }
+              ]
+            },
+            {
+              "id": "20261215-edu-3",
+              "title": "特色校、寄宿班与民办校：第二优先级的三类选择",
+              "desc": "与全区派位同批填报：特色校 6 所（回民学校、徐悲鸿美术、月坛日语、西城外国语多语种等）、寄宿校 3 所、民办校可兼报多所。特色校之间不可兼报，被多校同时初录只能确认 1 所且不可更改。",
+              "take": "有明确特长方向（外语、美术）的孩子，这一批次值得用足。",
+              "tags": [
+                "小升初",
+                "特色校"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261215-house-1",
+              "title": "731 政策对购房的直接影响：买房 ≠ 锁定学校",
+              "desc": "2020 年 7 月 31 日后购房，幼升小走多校划片（在学区或相邻学区内派位），「买哪套房 = 上哪所学校」的公式在西城已不成立。房子决定的是划片池，摇号与调剂仍有变数，二孩顺位是唯一的强确定项。",
+              "take": "为「某所学校」付高溢价的逻辑已经变了，为「学区整体质量」付费更稳。",
+              "tags": [
+                "731政策",
+                "购房逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 多校划片 买房",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%20%E5%A4%9A%E6%A0%A1%E5%88%92%E7%89%87%20%E4%B9%B0%E6%88%BF"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261215-house-2",
+              "title": "新明胡同：育翔/实验二小双划片的老社区",
+              "desc": "划片育翔小学与实验二小德胜校区，2021 年高点约 16 万/㎡，2026 年约 9.7 万/㎡（跌幅 40%）。社区老但紧邻人定湖公园，生活配套成熟，月成交稳定在 5 套上下，流通性不错。",
+              "take": "公园旁边的老社区，居住体验比数字上的「老」要好，适合实地验证。",
+              "tags": [
+                "改善盘",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新明胡同",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E6%98%8E%E8%83%A1%E5%90%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261215-house-3",
+              "title": "德胜里一区：1987 年楼龄，成交活跃的育翔划片盘",
+              "desc": "育翔小学划片，1987 年建成，18 层带电梯塔楼，10 月成交 48-60㎡ 户型单价 10.3-11.4 万/㎡。满五唯一房源为主，挂牌价与成交价差距不大，是德胜置换链条里的标准盘。",
+              "take": "带电梯的老塔楼比无电梯板楼抗跌，看房时先看楼体形态再谈价格。",
+              "tags": [
+                "育翔划片",
+                "成交活跃"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德胜里一区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E8%83%9C%E9%87%8C%E4%B8%80%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "weekday": "周一",
