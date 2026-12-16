@@ -48,8 +48,473 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-15 19:21",
+  "updatedAt": "2026-12-16 11:38",
   "editions": [
+    {
+      "date": "2026-12-16",
+      "weekday": "周三",
+      "issue": 32,
+      "updatedAt": "2026-12-16 11:38",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261216-ai-1",
+              "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+              "desc": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界",
+                  "url": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：碳硅道统｜2026具身智能的现实考题：为",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%A2%B3%E7%A1%85%E9%81%93%E7%BB%9F%EF%BD%9C2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E7%8E%B0%E5%AE%9E%E8%80%83%E9%A2%98%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A0%86%E5%86%8D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：碳硅道统｜2026具身智能的现实考题：为",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%A2%B3%E7%A1%85%E9%81%93%E7%BB%9F%EF%BD%9C2026%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD%E7%9A%84%E7%8E%B0%E5%AE%9E%E8%80%83%E9%A2%98%EF%BC%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A0%86%E5%86%8D"
+                }
+              ]
+            },
+            {
+              "id": "20261216-ai-2",
+              "title": "业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产交付",
+              "desc": "IT之家 12 月 16 日消息，瑞声科技昨日宣布，瑞声科技旗下远地科技 ATAHORAN 系列 3.2MW / 4.5MW 超高功率集中式液冷 CDU（IT之家注：冷却液分配装置，Coolant Distribution Unit）正式实。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "业内首个，瑞声科技 3.2 MW、4.5 MW 超高功率液冷 CDU 全球化量产",
+                  "url": "https://www.ithome.com/1/042/956.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：业内首个，瑞声科技 3.2 MW、4.5",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%9A%E5%86%85%E9%A6%96%E4%B8%AA%20%E7%91%9E%E5%A3%B0%E7%A7%91%E6%8A%80%203.2%20MW%E3%80%814.5%20MW%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：业内首个，瑞声科技 3.2 MW、4.5",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%9A%E5%86%85%E9%A6%96%E4%B8%AA%20%E7%91%9E%E5%A3%B0%E7%A7%91%E6%8A%80%203.2%20MW%E3%80%814.5%20MW%20"
+                }
+              ]
+            },
+            {
+              "id": "20261216-ai-3",
+              "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+              "desc": "来自量子位的热点：阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响",
+                  "url": "https://www.qbitai.com/2026/12/517377.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：阿里发布世界模型HappyOyster ",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8BHappyOyster%201.5%EF%BC%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：阿里发布世界模型HappyOyster ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%98%BF%E9%87%8C%E5%8F%91%E5%B8%83%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8BHappyOyster%201.5%EF%BC%9A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261216-social-1",
+              "title": "经济全球化仍是时代大势",
+              "desc": "来自百度热搜的热点：经济全球化仍是时代大势。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "经济全球化仍是时代大势",
+                  "url": "https://m.baidu.com/s?word=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：经济全球化仍是时代大势",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：经济全球化仍是时代大势",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BB%8F%E6%B5%8E%E5%85%A8%E7%90%83%E5%8C%96%E4%BB%8D%E6%98%AF%E6%97%B6%E4%BB%A3%E5%A4%A7%E5%8A%BF"
+                }
+              ]
+            },
+            {
+              "id": "20261216-social-2",
+              "title": "世界那么大我想去看看辞职老师现状",
+              "desc": "来自百度热搜的热点：世界那么大我想去看看辞职老师现状。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "世界那么大我想去看看辞职老师现状",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：世界那么大我想去看看辞职老师现状",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：世界那么大我想去看看辞职老师现状",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%96%E7%95%8C%E9%82%A3%E4%B9%88%E5%A4%A7%E6%88%91%E6%83%B3%E5%8E%BB%E7%9C%8B%E7%9C%8B%E8%BE%9E%E8%81%8C%E8%80%81%E5%B8%88%E7%8E%B0%E7%8A%B6"
+                }
+              ]
+            },
+            {
+              "id": "20261216-social-3",
+              "title": "说好的冬季气温偏高 怎么最近那么冷",
+              "desc": "来自百度热搜的热点：说好的冬季气温偏高 怎么最近那么冷。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "说好的冬季气温偏高 怎么最近那么冷",
+                  "url": "https://m.baidu.com/s?word=%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%86%AC%E5%AD%A3%E6%B0%94%E6%B8%A9%E5%81%8F%E9%AB%98+%E6%80%8E%E4%B9%88%E6%9C%80%E8%BF%91%E9%82%A3%E4%B9%88%E5%86%B7&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：说好的冬季气温偏高 怎么最近那么冷",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%86%AC%E5%AD%A3%E6%B0%94%E6%B8%A9%E5%81%8F%E9%AB%98%20%E6%80%8E%E4%B9%88%E6%9C%80%E8%BF%91%E9%82%A3%E4%B9%88%E5%86%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：说好的冬季气温偏高 怎么最近那么冷",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%AF%B4%E5%A5%BD%E7%9A%84%E5%86%AC%E5%AD%A3%E6%B0%94%E6%B8%A9%E5%81%8F%E9%AB%98%20%E6%80%8E%E4%B9%88%E6%9C%80%E8%BF%91%E9%82%A3%E4%B9%88%E5%86%B7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261216-meme-1",
+              "title": "腾讯NBA新签女主播在NBA官方直播中穿短裙高跟疯狂抽象尬舞，对此你怎么看，现在专业直播间也",
+              "desc": "[视频]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "腾讯NBA新签女主播在NBA官方直播中穿短裙高跟疯狂抽象尬舞，对此你怎么看，现在",
+                  "url": "https://www.zhihu.com/question/2115424644710912800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：腾讯NBA新签女主播在NBA官方直播中穿",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%85%BE%E8%AE%AFNBA%E6%96%B0%E7%AD%BE%E5%A5%B3%E4%B8%BB%E6%92%AD%E5%9C%A8NBA%E5%AE%98%E6%96%B9%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%A9%BF%E7%9F%AD%E8%A3%99%E9%AB%98%E8%B7%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：腾讯NBA新签女主播在NBA官方直播中穿",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%85%BE%E8%AE%AFNBA%E6%96%B0%E7%AD%BE%E5%A5%B3%E4%B8%BB%E6%92%AD%E5%9C%A8NBA%E5%AE%98%E6%96%B9%E7%9B%B4%E6%92%AD%E4%B8%AD%E7%A9%BF%E7%9F%AD%E8%A3%99%E9%AB%98%E8%B7%9F"
+                }
+              ]
+            },
+            {
+              "id": "20261216-meme-2",
+              "title": "高市被提醒想想蘑菇云下曾发生什么",
+              "desc": "来自百度热搜的热点：高市被提醒想想蘑菇云下曾发生什么。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "高市被提醒想想蘑菇云下曾发生什么",
+                  "url": "https://m.baidu.com/s?word=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：高市被提醒想想蘑菇云下曾发生什么",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：高市被提醒想想蘑菇云下曾发生什么",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%AB%98%E5%B8%82%E8%A2%AB%E6%8F%90%E9%86%92%E6%83%B3%E6%83%B3%E8%98%91%E8%8F%87%E4%BA%91%E4%B8%8B%E6%9B%BE%E5%8F%91%E7%94%9F%E4%BB%80%E4%B9%88"
+                }
+              ]
+            },
+            {
+              "id": "20261216-meme-3",
+              "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台，这个收费你",
+              "desc": "近期，红果短剧因试推“1.9元免广告1天”选项引发讨论。12月15日，话题“红果付费免广告”冲上热搜。 红果短剧 App 内 “免广告畅看短剧” 付费页面显示，“1 天内所有剧免广告”，当前价格为 1.90 元。不少网友表示，1.9元1天，。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "红果短剧试推「1.9 元免广告 1 天」，折算每月花费近 60 元，远高其他平台",
+                  "url": "https://www.zhihu.com/question/2116234623311206100"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：红果短剧试推「1.9 元免广告 1 天」",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%AF%95%E6%8E%A8%E3%80%8C1.9%20%E5%85%83%E5%85%8D%E5%B9%BF%E5%91%8A%201%20%E5%A4%A9%E3%80%8D%20%E6%8A%98%E7%AE%97%E6%AF%8F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：红果短剧试推「1.9 元免广告 1 天」",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7%E8%AF%95%E6%8E%A8%E3%80%8C1.9%20%E5%85%83%E5%85%8D%E5%B9%BF%E5%91%8A%201%20%E5%A4%A9%E3%80%8D%20%E6%8A%98%E7%AE%97%E6%AF%8F"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261216-edu-1",
+              "title": "热门学区小升初的隐性门槛：六年级上学期成绩",
+              "desc": "2026 年热门学区（如德胜）部分学校录取中，六年级上学期 290 分以上成为坊间流传的参考硬门槛（非官方标准）。小升初名义免试，但热门校的实际筛选仍会参考过程性评价与校内排名。",
+              "take": "免试就近是规则，但校内成绩始终是隐性货币，六上这一学期别松。",
+              "tags": [
+                "小升初",
+                "校内成绩"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261216-edu-2",
+              "title": "「731 政策」：2020 年 7 月 31 日是西城幼升小的分水岭",
+              "desc": "731 后在西城购房或迁入户籍的，孩子幼升小不再对应单一划片学校，全部以多校划片方式在学区或相邻学区入学；731 前购房的仍可单校划片。这是西城学区房最核心的一条时间线。",
+              "take": "买房时间点直接决定入学方式，比选哪个小区更要紧。",
+              "tags": [
+                "幼升小",
+                "731政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 政策",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%E6%94%BF%E7%AD%96"
+                }
+              ]
+            },
+            {
+              "id": "20261216-edu-3",
+              "title": "多校划片的「三优先」：二孩顺位、房本早、父母房",
+              "desc": "731 后多校划片录取顺序：同一家庭二孩可直接顺位继承老大就读的学校；同类房产中房本取得时间越早越有优势；父母房优先于四老房（祖辈房）。2027 年起父母新购房可重新超越 731 前的四老房本。",
+              "take": "多校划片不是纯摇号，家庭房产结构本身就有先后手。",
+              "tags": [
+                "幼升小",
+                "多校划片"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261216-house-1",
+              "title": "总价段分布：500-800 万是德胜的主战场",
+              "desc": "10 月成交中 500-800 万占 74%，这就是德胜刚改家庭的主力区间。低于 500 万的多为小面积或特殊房况，高于 900 万的塔尖房源买家池小、去化慢，议价空间反而更大。",
+              "take": "你的预算落在主力区间，选择最多、可以慢慢挑；越偏离主力，越要警惕流动性。",
+              "tags": [
+                "预算规划"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261216-house-2",
+              "title": "新风南里：同一小区同一周，单价能差 4.6 万",
+              "desc": "10 月同一周内：35.6㎡ 一居成交 486 万（13.65 万/㎡），62.8㎡ 两居成交 567 万（9.03 万/㎡）。小户型的价格按「最低上车门槛」定价，不看每平米值多少，看最少多少钱能进来。",
+              "take": "均价是小户型的记分牌——你买大户型，就别被小户型的高单价吓到。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风南里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E5%8D%97%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261216-house-3",
+              "title": "裕中西里 / 裕中东里：德胜的成交量发动机",
+              "desc": "三帆附小划片，两个小区 10 月各成交 11 套并列第一，单价多在 8-11 万、总价 500-700 万，挂牌量大、流通性最好。80% 直升三帆中学的通路在这两个老院子里兑现得最直接。",
+              "take": "预算 600 万上下求直升确定性，这两个盘是绕不开的第一站。",
+              "tags": [
+                "三帆附小",
+                "走量盘"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：裕中西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E8%A3%95%E4%B8%AD%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "weekday": "周二",
