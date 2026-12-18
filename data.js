@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-17 05:34",
+  "updatedAt": "2026-12-18 04:58",
   "editions": [
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "issue": 34,
+      "updatedAt": "2026-12-18 04:58",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261218-ai-1",
+              "title": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能模型，仅需 ",
+              "desc": "IT之家 12 月 18 日消息，法国人工智能企业 Mistral AI 当地时间 17 日发布了其最新高效开源模型 Mistral 5 Nano / Flash 的预览版。 这两款模型也被称为 \"NemoChonks\"，是 NVIDIA（。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "Mistral 预览 DeepSeek V4.1 Flash 1214 同档性能",
+                  "url": "https://www.ithome.com/1/043/930.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：Mistral 预览 DeepSeek ",
+                  "url": "https://www.zhihu.com/search?type=content&q=Mistral%20%E9%A2%84%E8%A7%88%20DeepSeek%20V4.1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：Mistral 预览 DeepSeek ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=Mistral%20%E9%A2%84%E8%A7%88%20DeepSeek%20V4.1"
+                }
+              ]
+            },
+            {
+              "id": "20261218-ai-2",
+              "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+              "desc": "来自量子位的热点：DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+                  "url": "https://www.qbitai.com/2026/12/517805.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：DeepSeek开源昇腾推理代码之后，轮",
+                  "url": "https://www.zhihu.com/search?type=content&q=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81%E4%B9%8B%E5%90%8E%20%E8%BD%AE%E5%88%B0%E7%94%A8%E5%9B%BD%E4%BA%A7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：DeepSeek开源昇腾推理代码之后，轮",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=DeepSeek%E5%BC%80%E6%BA%90%E6%98%87%E8%85%BE%E6%8E%A8%E7%90%86%E4%BB%A3%E7%A0%81%E4%B9%8B%E5%90%8E%20%E8%BD%AE%E5%88%B0%E7%94%A8%E5%9B%BD%E4%BA%A7"
+                }
+              ]
+            },
+            {
+              "id": "20261218-ai-3",
+              "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+              "desc": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+                  "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI Skydive 引爆具身圈",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%20Skydive%20%E5%BC%95%E7%88%86%E5%85%B7%E8%BA%AB%E5%9C%88%20VLA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI Skydive 引爆具身圈",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%20Skydive%20%E5%BC%95%E7%88%86%E5%85%B7%E8%BA%AB%E5%9C%88%20VLA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261218-social-1",
+              "title": "今冬首个暴雪橙色预警来了",
+              "desc": "来自百度热搜的热点：今冬首个暴雪橙色预警来了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "今冬首个暴雪橙色预警来了",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8A%E5%86%AC%E9%A6%96%E4%B8%AA%E6%9A%B4%E9%9B%AA%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6%E6%9D%A5%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：今冬首个暴雪橙色预警来了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8A%E5%86%AC%E9%A6%96%E4%B8%AA%E6%9A%B4%E9%9B%AA%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6%E6%9D%A5%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：今冬首个暴雪橙色预警来了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8A%E5%86%AC%E9%A6%96%E4%B8%AA%E6%9A%B4%E9%9B%AA%E6%A9%99%E8%89%B2%E9%A2%84%E8%AD%A6%E6%9D%A5%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261218-social-2",
+              "title": "高校女生向服务员泼咖啡 店长回应",
+              "desc": "来自百度热搜的热点：高校女生向服务员泼咖啡 店长回应。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "高校女生向服务员泼咖啡 店长回应",
+                  "url": "https://m.baidu.com/s?word=%E9%AB%98%E6%A0%A1%E5%A5%B3%E7%94%9F%E5%90%91%E6%9C%8D%E5%8A%A1%E5%91%98%E6%B3%BC%E5%92%96%E5%95%A1+%E5%BA%97%E9%95%BF%E5%9B%9E%E5%BA%94&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：高校女生向服务员泼咖啡 店长回应",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%AB%98%E6%A0%A1%E5%A5%B3%E7%94%9F%E5%90%91%E6%9C%8D%E5%8A%A1%E5%91%98%E6%B3%BC%E5%92%96%E5%95%A1%20%E5%BA%97%E9%95%BF%E5%9B%9E%E5%BA%94"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：高校女生向服务员泼咖啡 店长回应",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%AB%98%E6%A0%A1%E5%A5%B3%E7%94%9F%E5%90%91%E6%9C%8D%E5%8A%A1%E5%91%98%E6%B3%BC%E5%92%96%E5%95%A1%20%E5%BA%97%E9%95%BF%E5%9B%9E%E5%BA%94"
+                }
+              ]
+            },
+            {
+              "id": "20261218-social-3",
+              "title": "“看不见的技术”如何赋能多领域",
+              "desc": "来自百度热搜的热点：“看不见的技术”如何赋能多领域。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“看不见的技术”如何赋能多领域",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%8A%80%E6%9C%AF%E2%80%9D%E5%A6%82%E4%BD%95%E8%B5%8B%E8%83%BD%E5%A4%9A%E9%A2%86%E5%9F%9F&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“看不见的技术”如何赋能多领域",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%8A%80%E6%9C%AF%E2%80%9D%E5%A6%82%E4%BD%95%E8%B5%8B%E8%83%BD%E5%A4%9A%E9%A2%86%E5%9F%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“看不见的技术”如何赋能多领域",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E7%9C%8B%E4%B8%8D%E8%A7%81%E7%9A%84%E6%8A%80%E6%9C%AF%E2%80%9D%E5%A6%82%E4%BD%95%E8%B5%8B%E8%83%BD%E5%A4%9A%E9%A2%86%E5%9F%9F"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261218-meme-1",
+              "title": "徐州整条街打雪仗 网友：兵家必争之地",
+              "desc": "来自百度热搜的热点：徐州整条街打雪仗 网友：兵家必争之地。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "徐州整条街打雪仗 网友：兵家必争之地",
+                  "url": "https://m.baidu.com/s?word=%E5%BE%90%E5%B7%9E%E6%95%B4%E6%9D%A1%E8%A1%97%E6%89%93%E9%9B%AA%E4%BB%97+%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%85%B5%E5%AE%B6%E5%BF%85%E4%BA%89%E4%B9%8B%E5%9C%B0&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：徐州整条街打雪仗 网友：兵家必争之地",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%BE%90%E5%B7%9E%E6%95%B4%E6%9D%A1%E8%A1%97%E6%89%93%E9%9B%AA%E4%BB%97%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%85%B5%E5%AE%B6%E5%BF%85%E4%BA%89%E4%B9%8B%E5%9C%B0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：徐州整条街打雪仗 网友：兵家必争之地",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%BE%90%E5%B7%9E%E6%95%B4%E6%9D%A1%E8%A1%97%E6%89%93%E9%9B%AA%E4%BB%97%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%85%B5%E5%AE%B6%E5%BF%85%E4%BA%89%E4%B9%8B%E5%9C%B0"
+                }
+              ]
+            },
+            {
+              "id": "20261218-meme-2",
+              "title": "几十元手搓“保暖房”火了 太危险",
+              "desc": "来自百度热搜的热点：几十元手搓“保暖房”火了 太危险。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "几十元手搓“保暖房”火了 太危险",
+                  "url": "https://m.baidu.com/s?word=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86+%E5%A4%AA%E5%8D%B1%E9%99%A9&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：几十元手搓“保暖房”火了 太危险",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86%20%E5%A4%AA%E5%8D%B1%E9%99%A9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：几十元手搓“保暖房”火了 太危险",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%87%A0%E5%8D%81%E5%85%83%E6%89%8B%E6%90%93%E2%80%9C%E4%BF%9D%E6%9A%96%E6%88%BF%E2%80%9D%E7%81%AB%E4%BA%86%20%E5%A4%AA%E5%8D%B1%E9%99%A9"
+                }
+              ]
+            },
+            {
+              "id": "20261218-meme-3",
+              "title": "00后交大「本质哥」全网求见梁文锋，声称让周受资当CFO，如何看待其创业构想？为何引发创投圈",
+              "desc": "速览： （槽点太多了，哈哈哈哈哈哈，已经不知道该从何说起。。） 要注意，他不是自己一个人在发癫，他确实是拉了好多机构的人进去。有些我也认识，身边也有一些朋友和他有过交往，问了下事儿确实是真实的。 更好笑的是，拉了一堆人一通输出之后，群里含他。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "00后交大「本质哥」全网求见梁文锋，声称让周受资当CFO，如何看待其创业构想？为",
+                  "url": "https://www.zhihu.com/question/2116658830516017000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：00后交大「本质哥」全网求见梁文锋，声称",
+                  "url": "https://www.zhihu.com/search?type=content&q=00%E5%90%8E%E4%BA%A4%E5%A4%A7%E3%80%8C%E6%9C%AC%E8%B4%A8%E5%93%A5%E3%80%8D%E5%85%A8%E7%BD%91%E6%B1%82%E8%A7%81%E6%A2%81%E6%96%87%E9%94%8B%20%E5%A3%B0%E7%A7%B0%E8%AE%A9%E5%91%A8%E5%8F%97%E8%B5%84"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：00后交大「本质哥」全网求见梁文锋，声称",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=00%E5%90%8E%E4%BA%A4%E5%A4%A7%E3%80%8C%E6%9C%AC%E8%B4%A8%E5%93%A5%E3%80%8D%E5%85%A8%E7%BD%91%E6%B1%82%E8%A7%81%E6%A2%81%E6%96%87%E9%94%8B%20%E5%A3%B0%E7%A7%B0%E8%AE%A9%E5%91%A8%E5%8F%97%E8%B5%84"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261218-edu-1",
+              "title": "对口直升：80% 比例的 14 组小学-初中组合",
+              "desc": "西城 14 组直升组合（如三帆附小→三帆、宏庙→北师大实验分校、西什库→四中），直升比例 80%，要求连续 6 年本校学籍。注意：731 后购房家庭在部分热门直升校（三帆附小、宏庙、西什库等）暂不享直升资格。",
+              "take": "直升是最确定的通路，但「连续六年学籍 + 731 前购房」两个条件缺一不可。",
+              "tags": [
+                "小升初",
+                "对口直升"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261218-edu-2",
+              "title": "2026 年西城小升初新增三所优质初中，全部面向全区派位",
+              "desc": "十三分德胜校区（本部直属，8 个班约 320 人）、北京第四实验学校（初中寄宿班约 80 人，保留西城学籍）、北师大实验中学广外校区（360 人）。三所新校 2026 年 9 月开学，全部纳入全区派位。",
+              "take": "新增学位集中投放，对德胜等热门学区的派位池是直接利好。",
+              "tags": [
+                "小升初",
+                "新校"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新增 3 所优质初中",
+                  "url": "https://www.xscxx.com/youshengxiao/zhuanti/2025032713587.html"
+                }
+              ]
+            },
+            {
+              "id": "20261218-edu-3",
+              "title": "西城学区三大梯队：德胜、月坛、金融街居首",
+              "desc": "家长圈通行分法：德胜（小学初中双顶配、无弱校）、月坛（初中实力超强）、金融街（直升名额多但有掉坑率）为第一梯队；什刹海、展览路、新街口、陶白为均衡的第二梯队。梯队决定了学区房的价差。",
+              "take": "梯队是房价的底层逻辑：德胜贵，贵在「哪所学校都不差」的确定性。",
+              "tags": [
+                "学区选择"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261218-house-1",
+              "title": "税费速查：满五唯一、满二、不满二差多少钱",
+              "desc": "德胜成交以满五唯一为主（免增值税与个税）；满二免增值税但有个税（或按原值差额）；不满二增值税+个税都要交，成本可差几十万。央产房还需办上市手续，二类经适房补交土地出让金。",
+              "take": "同样总价的两套房，税费差出来的钱够装一整个房子，签前先算税。",
+              "tags": [
+                "税费"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京 二手房 满五唯一 税费",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%20%E4%BA%8C%E6%89%8B%E6%88%BF%20%E6%BB%A1%E4%BA%94%E5%94%AF%E4%B8%80%20%E7%A8%8E%E8%B4%B9"
+                }
+              ]
+            },
+            {
+              "id": "20261218-house-2",
+              "title": "黄寺大街 24 号院：挂实价的房子谈不动，也最抢手",
+              "desc": "60㎡ 挂 539 万成交 528 万，议价仅 2%。10 月成交 4 套。这印证了当前买家的心态：不怕贵，怕不明码标价——虚高挂盘的房子要多挂两三个月再降价，实价房反而成交最快。",
+              "take": "反过来用它：挂盘价接近实价的房源，遇到合适的就该果断。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：黄寺大街24号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%BB%84%E5%AF%BA%E5%A4%A7%E8%A1%9724%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261218-house-3",
+              "title": "六铺炕一区 / 二区：西师附小划片，「上车票」逻辑的极致",
+              "desc": "26.4㎡ 一居成交 425 万、单价 16.1 万/㎡，是当月单价最高——它的逻辑不是每平米值多少，而是 425 万是当周最便宜的上车票。西师附小划片房源本来就少，超小户型是稀有物种。",
+              "take": "单价的房价≠房价的贵贱，小户型市场自成一套定价体系。",
+              "tags": [
+                "西师附小",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：六铺炕二区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%85%AD%E9%93%BA%E7%82%95%E4%BA%8C%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "weekday": "周四",
