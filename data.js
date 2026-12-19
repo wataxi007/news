@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-18 04:58",
+  "updatedAt": "2026-12-19 04:52",
   "editions": [
+    {
+      "date": "2026-12-19",
+      "weekday": "周六",
+      "issue": 35,
+      "updatedAt": "2026-12-19 04:52",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261219-ai-1",
+              "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开",
+              "desc": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面",
+                  "url": "https://www.ithome.com/1/044/423.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：腾讯 WorkBuddy 接入阿里最新一",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%85%BE%E8%AE%AF%20WorkBuddy%20%E6%8E%A5%E5%85%A5%E9%98%BF%E9%87%8C%E6%9C%80%E6%96%B0%E4%B8%80%E4%BB%A3%E5%8D%83%E9%97%AE%E5%A4%A7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：腾讯 WorkBuddy 接入阿里最新一",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%85%BE%E8%AE%AF%20WorkBuddy%20%E6%8E%A5%E5%85%A5%E9%98%BF%E9%87%8C%E6%9C%80%E6%96%B0%E4%B8%80%E4%BB%A3%E5%8D%83%E9%97%AE%E5%A4%A7"
+                }
+              ]
+            },
+            {
+              "id": "20261219-ai-2",
+              "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+              "desc": "从高德到腾讯，一位深耕地图行业十余年的亲历者，如何用AI重绘世界地图。 作者丨 李秋悦 编辑丨 吴 彤 地图行业，早已越过了创业的黄金时代。 谷歌、高德、腾讯等地图厂商用十几年乃至几十年积累的地理数据，对一家创业公司而言，如果继续沿用传统路。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "云图知行张凡：放弃地面采集，押注 AI 生成地图 | 世界模型 50 人",
+                  "url": "https://www.leiphone.com/category/ai/S2zHeyvKvlk4lrFc.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：云图知行张凡：放弃地面采集，押注 AI ",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%91%E5%9B%BE%E7%9F%A5%E8%A1%8C%E5%BC%A0%E5%87%A1%EF%BC%9A%E6%94%BE%E5%BC%83%E5%9C%B0%E9%9D%A2%E9%87%87%E9%9B%86%20%E6%8A%BC%E6%B3%A8%20AI%20%E7%94%9F%E6%88%90%E5%9C%B0%E5%9B%BE"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：云图知行张凡：放弃地面采集，押注 AI ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%91%E5%9B%BE%E7%9F%A5%E8%A1%8C%E5%BC%A0%E5%87%A1%EF%BC%9A%E6%94%BE%E5%BC%83%E5%9C%B0%E9%9D%A2%E9%87%87%E9%9B%86%20%E6%8A%BC%E6%B3%A8%20AI%20%E7%94%9F%E6%88%90%E5%9C%B0%E5%9B%BE"
+                }
+              ]
+            },
+            {
+              "id": "20261219-ai-3",
+              "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+              "desc": "来自量子位的热点：推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+                  "url": "https://www.qbitai.com/2026/12/517829.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：推理成本不到7分钱！36B国产具身模型刷",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E4%B8%8D%E5%88%B07%E5%88%86%E9%92%B1%2036B%E5%9B%BD%E4%BA%A7%E5%85%B7%E8%BA%AB%E6%A8%A1%E5%9E%8B%E5%88%B7%E6%96%B0%E6%A6%9C%E5%8D%95%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：推理成本不到7分钱！36B国产具身模型刷",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%8E%A8%E7%90%86%E6%88%90%E6%9C%AC%E4%B8%8D%E5%88%B07%E5%88%86%E9%92%B1%2036B%E5%9B%BD%E4%BA%A7%E5%85%B7%E8%BA%AB%E6%A8%A1%E5%9E%8B%E5%88%B7%E6%96%B0%E6%A6%9C%E5%8D%95%20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261219-social-1",
+              "title": "“尊界V800事件”调查结果发布",
+              "desc": "来自百度热搜的热点：“尊界V800事件”调查结果发布。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“尊界V800事件”调查结果发布",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“尊界V800事件”调查结果发布",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“尊界V800事件”调查结果发布",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E2%80%9D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C%E5%8F%91%E5%B8%83"
+                }
+              ]
+            },
+            {
+              "id": "20261219-social-2",
+              "title": "四部门约谈哈尔滨市政府主要负责人",
+              "desc": "来自百度热搜的热点：四部门约谈哈尔滨市政府主要负责人。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "四部门约谈哈尔滨市政府主要负责人",
+                  "url": "https://m.baidu.com/s?word=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：四部门约谈哈尔滨市政府主要负责人",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：四部门约谈哈尔滨市政府主要负责人",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9B%9B%E9%83%A8%E9%97%A8%E7%BA%A6%E8%B0%88%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E6%94%BF%E5%BA%9C%E4%B8%BB%E8%A6%81%E8%B4%9F%E8%B4%A3%E4%BA%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261219-social-3",
+              "title": "端稳中国饭碗 我们有底气",
+              "desc": "来自百度热搜的热点：端稳中国饭碗 我们有底气。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "端稳中国饭碗 我们有底气",
+                  "url": "https://m.baidu.com/s?word=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97+%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：端稳中国饭碗 我们有底气",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97%20%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：端稳中国饭碗 我们有底气",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%AB%AF%E7%A8%B3%E4%B8%AD%E5%9B%BD%E9%A5%AD%E7%A2%97%20%E6%88%91%E4%BB%AC%E6%9C%89%E5%BA%95%E6%B0%94"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261219-meme-1",
+              "title": "65岁刘德华再现滑跪名场面",
+              "desc": "来自百度热搜的热点：65岁刘德华再现滑跪名场面。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "65岁刘德华再现滑跪名场面",
+                  "url": "https://m.baidu.com/s?word=65%E5%B2%81%E5%88%98%E5%BE%B7%E5%8D%8E%E5%86%8D%E7%8E%B0%E6%BB%91%E8%B7%AA%E5%90%8D%E5%9C%BA%E9%9D%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：65岁刘德华再现滑跪名场面",
+                  "url": "https://www.zhihu.com/search?type=content&q=65%E5%B2%81%E5%88%98%E5%BE%B7%E5%8D%8E%E5%86%8D%E7%8E%B0%E6%BB%91%E8%B7%AA%E5%90%8D%E5%9C%BA%E9%9D%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：65岁刘德华再现滑跪名场面",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=65%E5%B2%81%E5%88%98%E5%BE%B7%E5%8D%8E%E5%86%8D%E7%8E%B0%E6%BB%91%E8%B7%AA%E5%90%8D%E5%9C%BA%E9%9D%A2"
+                }
+              ]
+            },
+            {
+              "id": "20261219-meme-2",
+              "title": "千里沃野 向“新”而生",
+              "desc": "来自百度热搜的热点：千里沃野 向“新”而生。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "千里沃野 向“新”而生",
+                  "url": "https://m.baidu.com/s?word=%E5%8D%83%E9%87%8C%E6%B2%83%E9%87%8E+%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%80%8C%E7%94%9F&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：千里沃野 向“新”而生",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8D%83%E9%87%8C%E6%B2%83%E9%87%8E%20%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%80%8C%E7%94%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：千里沃野 向“新”而生",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%83%E9%87%8C%E6%B2%83%E9%87%8E%20%E5%90%91%E2%80%9C%E6%96%B0%E2%80%9D%E8%80%8C%E7%94%9F"
+                }
+              ]
+            },
+            {
+              "id": "20261219-meme-3",
+              "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？",
+              "desc": "今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了“尊界V800事件”的调查结果。 调查组赴涉事企业开展现场核查，封存抽取有关样车和制动踏板总成样件，问询相关人员，调取并审查有关文档、视频、数据和模型等资料；委托具备资质的。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信",
+                  "url": "https://www.zhihu.com/question/2117545128818766000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：三部门联合调查组发布「尊界V800事件」",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%89%E9%83%A8%E9%97%A8%E8%81%94%E5%90%88%E8%B0%83%E6%9F%A5%E7%BB%84%E5%8F%91%E5%B8%83%E3%80%8C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E3%80%8D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：三部门联合调查组发布「尊界V800事件」",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%89%E9%83%A8%E9%97%A8%E8%81%94%E5%90%88%E8%B0%83%E6%9F%A5%E7%BB%84%E5%8F%91%E5%B8%83%E3%80%8C%E5%B0%8A%E7%95%8CV800%E4%BA%8B%E4%BB%B6%E3%80%8D%E8%B0%83%E6%9F%A5%E7%BB%93%E6%9E%9C"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261219-edu-1",
+              "title": "德胜学区初中盘点：无弱校的「第一梯队」学区",
+              "desc": "德胜学区初中含四中、八中、十三中、十三分什刹海校区、三帆、三帆裕中、北师大二附中西城实验、西城外国语等。小学端有实验二小德胜校区、育翔、五路通、西师附小、三帆附小，是西城公认顶配学区。",
+              "take": "五路通小学所在的德胜学区，兜底校质量全区最高，这是它的底牌。",
+              "tags": [
+                "德胜学区",
+                "初中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261219-edu-2",
+              "title": "幼升小到小升初的完整时间线（西城）",
+              "desc": "4 月 30 日前完成毕业生信息核对；5 月 8-14 日受理外区/外省市回西城审核；5 月下旬直升资格认定；5 月 19-21 日一次性填报全部入学意向；6 月完成全区派位等批次；7 月 2 日学区派位录取，7 月上旬发通知书。",
+              "take": "西城升学是按月推进的流程战，5 月中下旬的填报窗口错过就只剩兜底。",
+              "tags": [
+                "时间线"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261219-edu-3",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261219-house-1",
+              "title": "学位占用：成交记录里「三年级」「六年级」是什么意思",
+              "desc": "德胜成交明细中每套都标注「X 年级」，指原业主孩子的学位占用状态——西城小学六年一学位、初中三年一学位。占用中的房子，你家孩子上学时学位可能已被锁，买前必须与业主书面确认并到社区核实。",
+              "take": "这是学区房交易里最大的暗雷，宁可多花一周核实，也别赌口头承诺。",
+              "tags": [
+                "学位占用",
+                "避坑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：学区房 学位占用 核实",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AD%A6%E5%8C%BA%E6%88%BF%20%E5%AD%A6%E4%BD%8D%E5%8D%A0%E7%94%A8%20%E6%A0%B8%E5%AE%9E"
+                }
+              ]
+            },
+            {
+              "id": "20261219-house-2",
+              "title": "人定湖西里：半地下 5.95 万/㎡，便宜都是有理由的",
+              "desc": "63.68㎡ 两居成交 378.8 万、单价 5.95 万，是当周全片区最低——因为它是 -1 层。德胜 10 月 34 套成交里顶层 9 套、一层 2 套、半地下 1 套，接近三分之一是「折价房」。",
+              "take": "顶层一层不是禁区，但必须想清楚为什么买它、将来卖给谁。",
+              "tags": [
+                "楼层折价"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：人定湖西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%BA%E5%AE%9A%E6%B9%96%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261219-house-3",
+              "title": "议价攻略：在德胜从 -7% 开始谈",
+              "desc": "10 月德胜 108 套成交里 99% 低于挂牌价，平均折价 7.2%、中位数 6.4%，平均每套让出约 67 万；高总价盘（阳光丽景均折 10.8%）让利空间更大。另有成交附带「免费住一年」等条件，租金也是钱。",
+              "take": "挂牌价只是起点不是答案；谈价同时把「免费住」这类隐性让利也算进去。",
+              "tags": [
+                "议价策略"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "weekday": "周五",
