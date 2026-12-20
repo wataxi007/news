@@ -48,8 +48,458 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-19 04:52",
+  "updatedAt": "2026-12-20 04:41",
   "editions": [
+    {
+      "date": "2026-12-20",
+      "weekday": "周日",
+      "issue": 36,
+      "updatedAt": "2026-12-20 04:41",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261220-ai-1",
+              "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文",
+              "desc": "IT之家 12 月 20 日消息，OpenAI 迄今为止能力最强的 AI 模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3 Astra 大幅提升的视觉推理。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其",
+                  "url": "https://www.ithome.com/1/044/649.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI 承认 GPT-6.3 As",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%20%E6%89%BF%E8%AE%A4%20GPT-6.3%20Astra%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI 承认 GPT-6.3 As",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%20%E6%89%BF%E8%AE%A4%20GPT-6.3%20Astra%20"
+                }
+              ]
+            },
+            {
+              "id": "20261220-ai-2",
+              "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下",
+              "desc": "12 月 18 至 19 日，第九届 GAIR 全球人工智能与机器人大会将在深圳前海华侨城 JW 万豪酒店举行。主论坛之外，大会开设五个分论坛， “空间智能与多模态”是其中之一。 雷峰网雷峰网 2026 年，让 AI 从数字世界走进物理世界。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先",
+                  "url": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：GAIR 2026 空间智能与多模态分论",
+                  "url": "https://www.zhihu.com/search?type=content&q=GAIR%202026%20%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81%E5%88%86%E8%AE%BA%E5%9D%9B%EF%BC%9AMM"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：GAIR 2026 空间智能与多模态分论",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=GAIR%202026%20%E7%A9%BA%E9%97%B4%E6%99%BA%E8%83%BD%E4%B8%8E%E5%A4%9A%E6%A8%A1%E6%80%81%E5%88%86%E8%AE%BA%E5%9D%9B%EF%BC%9AMM"
+                }
+              ]
+            },
+            {
+              "id": "20261220-ai-3",
+              "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+              "desc": "来自量子位的热点：刚刚，谷歌发布新一代Gemini：为并行开发而生。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+                  "url": "https://www.qbitai.com/2026/12/517989.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：刚刚，谷歌发布新一代Gemini：为并行",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%88%9A%E5%88%9A%20%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3Gemini%EF%BC%9A%E4%B8%BA%E5%B9%B6%E8%A1%8C%E5%BC%80%E5%8F%91%E8%80%8C%E7%94%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：刚刚，谷歌发布新一代Gemini：为并行",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%88%9A%E5%88%9A%20%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%80%E4%BB%A3Gemini%EF%BC%9A%E4%B8%BA%E5%B9%B6%E8%A1%8C%E5%BC%80%E5%8F%91%E8%80%8C%E7%94%9F"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261220-social-1",
+              "title": "勇立潮头共扬帆",
+              "desc": "来自百度热搜的热点：勇立潮头共扬帆。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "勇立潮头共扬帆",
+                  "url": "https://m.baidu.com/s?word=%E5%8B%87%E7%AB%8B%E6%BD%AE%E5%A4%B4%E5%85%B1%E6%89%AC%E5%B8%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：勇立潮头共扬帆",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8B%87%E7%AB%8B%E6%BD%AE%E5%A4%B4%E5%85%B1%E6%89%AC%E5%B8%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：勇立潮头共扬帆",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8B%87%E7%AB%8B%E6%BD%AE%E5%A4%B4%E5%85%B1%E6%89%AC%E5%B8%86"
+                }
+              ]
+            },
+            {
+              "id": "20261220-social-2",
+              "title": "广东室友第一次见到大雪不愿进屋",
+              "desc": "来自百度热搜的热点：广东室友第一次见到大雪不愿进屋。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "广东室友第一次见到大雪不愿进屋",
+                  "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：广东室友第一次见到大雪不愿进屋",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：广东室友第一次见到大雪不愿进屋",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B9%BF%E4%B8%9C%E5%AE%A4%E5%8F%8B%E7%AC%AC%E4%B8%80%E6%AC%A1%E8%A7%81%E5%88%B0%E5%A4%A7%E9%9B%AA%E4%B8%8D%E6%84%BF%E8%BF%9B%E5%B1%8B"
+                }
+              ]
+            },
+            {
+              "id": "20261220-social-3",
+              "title": "考研数学",
+              "desc": "来自百度热搜的热点：考研数学。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "考研数学",
+                  "url": "https://m.baidu.com/s?word=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：考研数学",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：考研数学",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261220-meme-1",
+              "title": "傅园慧又火了",
+              "desc": "来自百度热搜的热点：傅园慧又火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "傅园慧又火了",
+                  "url": "https://m.baidu.com/s?word=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：傅园慧又火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：傅园慧又火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%82%85%E5%9B%AD%E6%85%A7%E5%8F%88%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261220-meme-2",
+              "title": "这种病冬季高发 比心梗还凶险",
+              "desc": "来自百度热搜的热点：这种病冬季高发 比心梗还凶险。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "这种病冬季高发 比心梗还凶险",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%99%E7%A7%8D%E7%97%85%E5%86%AC%E5%AD%A3%E9%AB%98%E5%8F%91+%E6%AF%94%E5%BF%83%E6%A2%97%E8%BF%98%E5%87%B6%E9%99%A9&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：这种病冬季高发 比心梗还凶险",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%99%E7%A7%8D%E7%97%85%E5%86%AC%E5%AD%A3%E9%AB%98%E5%8F%91%20%E6%AF%94%E5%BF%83%E6%A2%97%E8%BF%98%E5%87%B6%E9%99%A9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：这种病冬季高发 比心梗还凶险",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E7%A7%8D%E7%97%85%E5%86%AC%E5%AD%A3%E9%AB%98%E5%8F%91%20%E6%AF%94%E5%BF%83%E6%A2%97%E8%BF%98%E5%87%B6%E9%99%A9"
+                }
+              ]
+            },
+            {
+              "id": "20261220-meme-3",
+              "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+              "desc": "[视频]。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友拍到哈尔滨极地公园的企鹅抖个不停，是因为冷吗？为啥企鹅也会被冻得发抖？",
+                  "url": "https://www.zhihu.com/question/2116295283046999600"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友拍到哈尔滨极地公园的企鹅抖个不停，是",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E6%8B%8D%E5%88%B0%E5%93%88%E5%B0%94%E6%BB%A8%E6%9E%81%E5%9C%B0%E5%85%AC%E5%9B%AD%E7%9A%84%E4%BC%81%E9%B9%85%E6%8A%96%E4%B8%AA%E4%B8%8D%E5%81%9C%20%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%86%B7%E5%90%97"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友拍到哈尔滨极地公园的企鹅抖个不停，是",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E6%8B%8D%E5%88%B0%E5%93%88%E5%B0%94%E6%BB%A8%E6%9E%81%E5%9C%B0%E5%85%AC%E5%9B%AD%E7%9A%84%E4%BC%81%E9%B9%85%E6%8A%96%E4%B8%AA%E4%B8%8D%E5%81%9C%20%E6%98%AF%E5%9B%A0%E4%B8%BA%E5%86%B7%E5%90%97"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261220-edu-1",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261220-edu-2",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261220-edu-3",
+              "title": "初中新增「三年一学位」：学位记录小学初中分开算",
+              "desc": "自 2026 年 5 月起，房产地址用于转学或回西城升初中后，登记当年至初中毕业原则上不再提供转学及回区初中学位。小学「六年一学位」与初中「三年一学位」独立记录、互不干扰。",
+              "take": "买二手学区房前要同时查小学和初中的学位占用记录，两个系统是分开的。",
+              "tags": [
+                "学位政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261220-house-1",
+              "title": "顶层与一层：折价是常态，但流动也最好",
+              "desc": "德胜 10 月 34 套成交里 12 套是顶层或一层，无电梯老楼六层顶折价最狠（低层需降价 10-15% 才能成交）。市场认这些房子，但折价也是真的——买它省下的钱，就是将来卖它要让出的利。",
+              "take": "自住能接受楼层，折价就是你的折扣；但别指望将来原价卖出。",
+              "tags": [
+                "楼层选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261220-house-2",
+              "title": "阳光丽景为什么能贵 2.8 万：次新 + 学区的稀缺组合",
+              "desc": "10 月阳光丽景成交 4 套、均价 13.26 万/㎡，比片区综合价高近 3 万。德胜绝大多数是老公房，成规模的次新商品房只有它——不靠走量靠稀缺。自住率 85%+，租客多为周边陪读家庭。",
+              "take": "判断改善盘价值就一句话：小区形态在整个片区里有多稀缺。",
+              "tags": [
+                "改善盘",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261220-house-3",
+              "title": "「以五路通为中心」的地毯式搜索圈层怎么画",
+              "desc": "第一圈：双旗杆东里、什坊街 2 号院、德外大街乙 12 号院等五路通直划片；第二圈：育翔、西师附小划片（同属德胜学区，派位池相同）；第三圈：阳光丽景等双划片次新盘。三圈房价差可到 4 万/㎡。",
+              "take": "先划圈再逐盘建档，比中介带着 random 看房效率高得多。",
+              "tags": [
+                "选盘方法"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：五路通",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%94%E8%B7%AF%E9%80%9A/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "weekday": "周六",
