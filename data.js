@@ -48,8 +48,482 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-20 04:41",
+  "updatedAt": "2026-12-21 05:10",
   "editions": [
+    {
+      "date": "2026-12-21",
+      "weekday": "周一",
+      "issue": 37,
+      "updatedAt": "2026-12-21 05:10",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261221-ai-1",
+              "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+              "desc": "IT之家 12 月 21 日消息，尽管 AI 推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低 AI 服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。 就连英伟达也在考虑将 100 多座老旧电信设施改造成微型数据。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+                  "url": "https://www.ithome.com/1/044/876.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：大模型摆脱矩阵乘法，研究人员借助英特尔类",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%91%86%E8%84%B1%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%20%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E5%80%9F%E5%8A%A9%E8%8B%B1%E7%89%B9%E5%B0%94%E7%B1%BB%E8%84%91%E8%8A%AF%E7%89%87%E5%B0%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：大模型摆脱矩阵乘法，研究人员借助英特尔类",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%91%86%E8%84%B1%E7%9F%A9%E9%98%B5%E4%B9%98%E6%B3%95%20%E7%A0%94%E7%A9%B6%E4%BA%BA%E5%91%98%E5%80%9F%E5%8A%A9%E8%8B%B1%E7%89%B9%E5%B0%94%E7%B1%BB%E8%84%91%E8%8A%AF%E7%89%87%E5%B0%86"
+                }
+              ]
+            },
+            {
+              "id": "20261221-ai-2",
+              "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑",
+              "desc": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。 作者丨 卢纪锴 编辑丨 齐铖湧 就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具",
+                  "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：大模型越逼越紧，PI 越涨越高：π₁ 爆",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%B6%8A%E9%80%BC%E8%B6%8A%E7%B4%A7%20PI%20%E8%B6%8A%E6%B6%A8%E8%B6%8A%E9%AB%98%EF%BC%9A%CF%80%E2%82%81%20%E7%88%86%E6%94%B9%20VL"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：大模型越逼越紧，PI 越涨越高：π₁ 爆",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%B6%8A%E9%80%BC%E8%B6%8A%E7%B4%A7%20PI%20%E8%B6%8A%E6%B6%A8%E8%B6%8A%E9%AB%98%EF%BC%9A%CF%80%E2%82%81%20%E7%88%86%E6%94%B9%20VL"
+                }
+              ]
+            },
+            {
+              "id": "20261221-ai-3",
+              "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+              "desc": "来自量子位的热点：多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+                  "url": "https://www.qbitai.com/2026/12/518027.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：多模态大模型如何重塑科学研究？紫东太初给",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%A6%82%E4%BD%95%E9%87%8D%E5%A1%91%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%20%E7%B4%AB%E4%B8%9C%E5%A4%AA%E5%88%9D%E7%BB%99%E5%87%BAAI4"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：多模态大模型如何重塑科学研究？紫东太初给",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E6%A8%A1%E6%80%81%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%A6%82%E4%BD%95%E9%87%8D%E5%A1%91%E7%A7%91%E5%AD%A6%E7%A0%94%E7%A9%B6%20%E7%B4%AB%E4%B8%9C%E5%A4%AA%E5%88%9D%E7%BB%99%E5%87%BAAI4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261221-social-1",
+              "title": "上海网约车司机称不加5块钱不接",
+              "desc": "来自百度热搜的热点：上海网约车司机称不加5块钱不接。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "上海网约车司机称不加5块钱不接",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E4%B8%8D%E5%8A%A05%E5%9D%97%E9%92%B1%E4%B8%8D%E6%8E%A5&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：上海网约车司机称不加5块钱不接",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E4%B8%8D%E5%8A%A05%E5%9D%97%E9%92%B1%E4%B8%8D%E6%8E%A5"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：上海网约车司机称不加5块钱不接",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%E7%A7%B0%E4%B8%8D%E5%8A%A05%E5%9D%97%E9%92%B1%E4%B8%8D%E6%8E%A5"
+                }
+              ]
+            },
+            {
+              "id": "20261221-social-2",
+              "title": "既是“超级卖家”也是“超级买家”",
+              "desc": "来自百度热搜的热点：既是“超级卖家”也是“超级买家”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "既是“超级卖家”也是“超级买家”",
+                  "url": "https://m.baidu.com/s?word=%E6%97%A2%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E5%8D%96%E5%AE%B6%E2%80%9D%E4%B9%9F%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：既是“超级卖家”也是“超级买家”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%97%A2%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E5%8D%96%E5%AE%B6%E2%80%9D%E4%B9%9F%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：既是“超级卖家”也是“超级买家”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%97%A2%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E5%8D%96%E5%AE%B6%E2%80%9D%E4%B9%9F%E6%98%AF%E2%80%9C%E8%B6%85%E7%BA%A7%E4%B9%B0%E5%AE%B6%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261221-social-3",
+              "title": "中国不打第一枪也绝不让日本打第二枪",
+              "desc": "来自百度热搜的热点：中国不打第一枪也绝不让日本打第二枪。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "中国不打第一枪也绝不让日本打第二枪",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：中国不打第一枪也绝不让日本打第二枪",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：中国不打第一枪也绝不让日本打第二枪",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%AD%E5%9B%BD%E4%B8%8D%E6%89%93%E7%AC%AC%E4%B8%80%E6%9E%AA%E4%B9%9F%E7%BB%9D%E4%B8%8D%E8%AE%A9%E6%97%A5%E6%9C%AC%E6%89%93%E7%AC%AC%E4%BA%8C%E6%9E%AA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261221-meme-1",
+              "title": "一个负责任大国自信站在世界舞台中央",
+              "desc": "来自百度热搜的热点：一个负责任大国自信站在世界舞台中央。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "一个负责任大国自信站在世界舞台中央",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：一个负责任大国自信站在世界舞台中央",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：一个负责任大国自信站在世界舞台中央",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%80%E4%B8%AA%E8%B4%9F%E8%B4%A3%E4%BB%BB%E5%A4%A7%E5%9B%BD%E8%87%AA%E4%BF%A1%E7%AB%99%E5%9C%A8%E4%B8%96%E7%95%8C%E8%88%9E%E5%8F%B0%E4%B8%AD%E5%A4%AE"
+                }
+              ]
+            },
+            {
+              "id": "20261221-meme-2",
+              "title": "上海市交通委：清退8万人、8万辆车不实",
+              "desc": "来自百度热搜的热点：上海市交通委：清退8万人、8万辆车不实。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "上海市交通委：清退8万人、8万辆车不实",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：上海市交通委：清退8万人、8万辆车不实",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：上海市交通委：清退8万人、8万辆车不实",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%8A%E6%B5%B7%E5%B8%82%E4%BA%A4%E9%80%9A%E5%A7%94%EF%BC%9A%E6%B8%85%E9%80%808%E4%B8%87%E4%BA%BA%E3%80%818%E4%B8%87%E8%BE%86%E8%BD%A6%E4%B8%8D%E5%AE%9E"
+                }
+              ]
+            },
+            {
+              "id": "20261221-meme-3",
+              "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗？",
+              "desc": "哈尔滨一家 2026 年 3 月列入农业产业化重点龙头企业名单的定点屠宰企业，被曝收购宰销濒死病猪。既然屠宰环节的检疫和品质检验都设在企业里，这套制度是怎样被绕开的？",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "为什么哈尔滨会出现龙头企业收购濒死病猪的丑闻？他们不怕出事吗？",
+                  "url": "https://www.zhihu.com/question/2116066045672870100"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：为什么哈尔滨会出现龙头企业收购濒死病猪的",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%93%88%E5%B0%94%E6%BB%A8%E4%BC%9A%E5%87%BA%E7%8E%B0%E9%BE%99%E5%A4%B4%E4%BC%81%E4%B8%9A%E6%94%B6%E8%B4%AD%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E7%9A%84%E4%B8%91%E9%97%BB%20%E4%BB%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：为什么哈尔滨会出现龙头企业收购濒死病猪的",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E5%93%88%E5%B0%94%E6%BB%A8%E4%BC%9A%E5%87%BA%E7%8E%B0%E9%BE%99%E5%A4%B4%E4%BC%81%E4%B8%9A%E6%94%B6%E8%B4%AD%E6%BF%92%E6%AD%BB%E7%97%85%E7%8C%AA%E7%9A%84%E4%B8%91%E9%97%BB%20%E4%BB%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261221-edu-1",
+              "title": "初中到高中的通路：西城中考公办普高录取率 93.55%",
+              "desc": "2026 年西城约 1.56 万人中考，公办普高录取率 93.55%。德胜学区初中（德胜中学、华夏女中）平均分领跑全区。四中、八中、北师大实验、北师大附中等为头部高中，校额到校比例持续提高。",
+              "take": "进了西城初中只是起点，中考才是第一次真正分层，校额到校让普通初中也有通道。",
+              "tags": [
+                "中考",
+                "高中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261221-edu-2",
+              "title": "从高中到大学：北京高考格局与西城的位置",
+              "desc": "西城高中第一梯队为四中、八中、北师大实验、北师大附中等，清北录取与 985 率常年全市领先。北京高考以「强基计划 + 综合评价 + 统招」三条路并行，头部高中在综评和强基报名资源上优势明显。",
+              "take": "升学规划拉长到 12 年看：小学学区的意义是「起点站位」，真正分层在初升高和高考。",
+              "tags": [
+                "高考",
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京高考升学路径",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%20%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%20%E7%BB%BC%E5%90%88%E8%AF%84%E4%BB%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261221-edu-3",
+              "title": "特色校、寄宿班与民办校：第二优先级的三类选择",
+              "desc": "与全区派位同批填报：特色校 6 所（回民学校、徐悲鸿美术、月坛日语、西城外国语多语种等）、寄宿校 3 所、民办校可兼报多所。特色校之间不可兼报，被多校同时初录只能确认 1 所且不可更改。",
+              "take": "有明确特长方向（外语、美术）的孩子，这一批次值得用足。",
+              "tags": [
+                "小升初",
+                "特色校"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261221-house-1",
+              "title": "德外大街乙 12 号院：五路通划片的价格洼地样本",
+              "desc": "五路通小学划片内价格较低的社区，2026 年单价约 9.9 万/㎡（高点跌约 43%）。楼龄老、临街户型多，但总价门槛在五路通划片里相对友好，适合预算有限、认准划片池的家庭。",
+              "take": "洼地=有理由的便宜，实地确认硬伤可接受，它就是性价比。",
+              "tags": [
+                "五路通划片",
+                "价格洼地"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德外大街乙12号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E5%A4%96%E5%A4%A7%E8%A1%97%E4%B9%9912%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261221-house-2",
+              "title": "阳光丽景：德胜少有的次新商品房，改善绕不开的小区",
+              "desc": "黄寺大街 23 号院，首创开发，2002-2008 年分期建成，7 栋 2063 户，容积率 2.8、绿化率 40%，车位比 1:0.8。主力三居 130-148㎡，另有二居 92-112㎡。育翔/西师附小双划片，10 月成交单价约 13.3 万/㎡。",
+              "take": "德胜老公房占绝对多数，想要「学区 + 居住品质」，它几乎没对手——稀缺就是溢价。",
+              "tags": [
+                "改善盘",
+                "次新房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "阳光丽景小区楼书档案",
+                  "url": "https://m.ke.com/news/bj/xiaoqu/1111027381668.html"
+                },
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：阳光丽景",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%98%B3%E5%85%89%E4%B8%BD%E6%99%AF/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261221-house-3",
+              "title": "新风街 1 号院：2000 年央产大三居，德胜的「能住的老房」",
+              "desc": "2000 年央产房社区，高楼层正规三居 112㎡ 成交约 12.5 万/㎡、总价 1400 万级，满五唯一。德胜不缺老破小，缺的是楼体、户型、采光都站得住的「能住的老房」，这类房源一年出不了几套。",
+              "take": "高总价老房能撑住单价，靠的不是学区而是稀缺的居住品质。",
+              "tags": [
+                "改善盘",
+                "大三居"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风街1号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E8%A1%971%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "weekday": "周日",
