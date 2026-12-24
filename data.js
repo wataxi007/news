@@ -48,8 +48,465 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-23 05:45",
+  "updatedAt": "2026-12-24 05:48",
   "editions": [
+    {
+      "date": "2026-12-24",
+      "weekday": "周四",
+      "issue": 40,
+      "updatedAt": "2026-12-24 05:48",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261224-ai-1",
+              "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+              "desc": "2026年，人工智能技术加速演进，大模型正从知识问答走向复杂推理、多模态理解和智能体执行。从年初到年末，国产大模型产品几乎月月更新，技术创新不断涌现，模型能力和应用边界持续拓展。 这一年，阿里巴巴（千问）、百度（文心）、字节跳动（豆包）、腾。",
+              "take": "",
+              "tags": [
+                "雷锋网"
+              ],
+              "links": [
+                {
+                  "platform": "雷锋网",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "盘点2026年国产大模型十大进展：月更迭代 加速创新",
+                  "url": "https://www.leiphone.com/category/industrynews/DcelyTf7XUpk9XFl.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：盘点2026年国产大模型十大进展：月更迭",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8D%81%E5%A4%A7%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%9C%88%E6%9B%B4%E8%BF%AD%E4%BB%A3%20%E5%8A%A0%E9%80%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：盘点2026年国产大模型十大进展：月更迭",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%9B%98%E7%82%B92026%E5%B9%B4%E5%9B%BD%E4%BA%A7%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%8D%81%E5%A4%A7%E8%BF%9B%E5%B1%95%EF%BC%9A%E6%9C%88%E6%9B%B4%E8%BF%AD%E4%BB%A3%20%E5%8A%A0%E9%80%9F"
+                }
+              ]
+            },
+            {
+              "id": "20261224-ai-2",
+              "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼，还训练出“",
+              "desc": "IT之家 12 月 24 日消息，OpenAI 当地时间 12 月 23 日发布了一份题为《献给另一台机器的十四行诗》（A Sonnet for Another Machine）的调查报告，详细披露了旗下一款实验性 AI 模型 EIM-1 。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告：智能体相互示爱、举办婚礼",
+                  "url": "https://www.ithome.com/1/046/702.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI 公布 EIM-1 智能体异",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%20%E5%85%AC%E5%B8%83%20EIM-1%20%E6%99%BA%E8%83%BD%E4%BD%93%E5%BC%82%E5%B8%B8%E8%A1%8C%E4%B8%BA%E8%B0%83"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI 公布 EIM-1 智能体异",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%20%E5%85%AC%E5%B8%83%20EIM-1%20%E6%99%BA%E8%83%BD%E4%BD%93%E5%BC%82%E5%B8%B8%E8%A1%8C%E4%B8%BA%E8%B0%83"
+                }
+              ]
+            },
+            {
+              "id": "20261224-ai-3",
+              "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+              "desc": "来自量子位的热点：面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+                  "url": "https://www.qbitai.com/2026/12/519073.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：面向物理AI规模化落地打造基础设施 百度",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%9D%A2%E5%90%91%E7%89%A9%E7%90%86AI%E8%A7%84%E6%A8%A1%E5%8C%96%E8%90%BD%E5%9C%B0%E6%89%93%E9%80%A0%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20%E7%99%BE%E5%BA%A6%E7%99%BE%E8%88%B8%E8%AE%A9%E5%85%B7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：面向物理AI规模化落地打造基础设施 百度",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%9D%A2%E5%90%91%E7%89%A9%E7%90%86AI%E8%A7%84%E6%A8%A1%E5%8C%96%E8%90%BD%E5%9C%B0%E6%89%93%E9%80%A0%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%20%E7%99%BE%E5%BA%A6%E7%99%BE%E8%88%B8%E8%AE%A9%E5%85%B7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261224-social-1",
+              "title": "山西爆炸化工厂曾求助当地警方培训",
+              "desc": "来自百度热搜的热点：山西爆炸化工厂曾求助当地警方培训。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "山西爆炸化工厂曾求助当地警方培训",
+                  "url": "https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9B%BE%E6%B1%82%E5%8A%A9%E5%BD%93%E5%9C%B0%E8%AD%A6%E6%96%B9%E5%9F%B9%E8%AE%AD&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：山西爆炸化工厂曾求助当地警方培训",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9B%BE%E6%B1%82%E5%8A%A9%E5%BD%93%E5%9C%B0%E8%AD%A6%E6%96%B9%E5%9F%B9%E8%AE%AD"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：山西爆炸化工厂曾求助当地警方培训",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B1%B1%E8%A5%BF%E7%88%86%E7%82%B8%E5%8C%96%E5%B7%A5%E5%8E%82%E6%9B%BE%E6%B1%82%E5%8A%A9%E5%BD%93%E5%9C%B0%E8%AD%A6%E6%96%B9%E5%9F%B9%E8%AE%AD"
+                }
+              ]
+            },
+            {
+              "id": "20261224-social-2",
+              "title": "官方否认明星赵丽颖获评一级演员",
+              "desc": "来自百度热搜的热点：官方否认明星赵丽颖获评一级演员。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "官方否认明星赵丽颖获评一级演员",
+                  "url": "https://m.baidu.com/s?word=%E5%AE%98%E6%96%B9%E5%90%A6%E8%AE%A4%E6%98%8E%E6%98%9F%E8%B5%B5%E4%B8%BD%E9%A2%96%E8%8E%B7%E8%AF%84%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：官方否认明星赵丽颖获评一级演员",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AE%98%E6%96%B9%E5%90%A6%E8%AE%A4%E6%98%8E%E6%98%9F%E8%B5%B5%E4%B8%BD%E9%A2%96%E8%8E%B7%E8%AF%84%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：官方否认明星赵丽颖获评一级演员",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%98%E6%96%B9%E5%90%A6%E8%AE%A4%E6%98%8E%E6%98%9F%E8%B5%B5%E4%B8%BD%E9%A2%96%E8%8E%B7%E8%AF%84%E4%B8%80%E7%BA%A7%E6%BC%94%E5%91%98"
+                }
+              ]
+            },
+            {
+              "id": "20261224-social-3",
+              "title": "新能源汽车出海 这些城市是隐性搭子",
+              "desc": "来自百度热搜的热点：新能源汽车出海 这些城市是隐性搭子。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "新能源汽车出海 这些城市是隐性搭子",
+                  "url": "https://m.baidu.com/s?word=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%87%BA%E6%B5%B7+%E8%BF%99%E4%BA%9B%E5%9F%8E%E5%B8%82%E6%98%AF%E9%9A%90%E6%80%A7%E6%90%AD%E5%AD%90&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：新能源汽车出海 这些城市是隐性搭子",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%87%BA%E6%B5%B7%20%E8%BF%99%E4%BA%9B%E5%9F%8E%E5%B8%82%E6%98%AF%E9%9A%90%E6%80%A7%E6%90%AD%E5%AD%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：新能源汽车出海 这些城市是隐性搭子",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6%E5%87%BA%E6%B5%B7%20%E8%BF%99%E4%BA%9B%E5%9F%8E%E5%B8%82%E6%98%AF%E9%9A%90%E6%80%A7%E6%90%AD%E5%AD%90"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261224-meme-1",
+              "title": "越南AI女警机器人上岗 网友：吓人",
+              "desc": "来自百度热搜的热点：越南AI女警机器人上岗 网友：吓人。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "越南AI女警机器人上岗 网友：吓人",
+                  "url": "https://m.baidu.com/s?word=%E8%B6%8A%E5%8D%97AI%E5%A5%B3%E8%AD%A6%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8A%E5%B2%97+%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%90%93%E4%BA%BA&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：越南AI女警机器人上岗 网友：吓人",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B6%8A%E5%8D%97AI%E5%A5%B3%E8%AD%A6%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8A%E5%B2%97%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%90%93%E4%BA%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：越南AI女警机器人上岗 网友：吓人",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B6%8A%E5%8D%97AI%E5%A5%B3%E8%AD%A6%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%B8%8A%E5%B2%97%20%E7%BD%91%E5%8F%8B%EF%BC%9A%E5%90%93%E4%BA%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261224-meme-2",
+              "title": "网友反馈 skydive 导致微信强制登出，这类情况该如何妥善处理？",
+              "desc": "网友反馈skydive致微信强制登出。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友反馈 skydive 导致微信强制登出，这类情况该如何妥善处理？",
+                  "url": "https://www.zhihu.com/question/2117255169884935200"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友反馈 skydive 导致微信强制登",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E5%8F%8D%E9%A6%88%20skydive%20%E5%AF%BC%E8%87%B4%E5%BE%AE%E4%BF%A1%E5%BC%BA%E5%88%B6%E7%99%BB%E5%87%BA%20%E8%BF%99%E7%B1%BB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友反馈 skydive 导致微信强制登",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E5%8F%8D%E9%A6%88%20skydive%20%E5%AF%BC%E8%87%B4%E5%BE%AE%E4%BF%A1%E5%BC%BA%E5%88%B6%E7%99%BB%E5%87%BA%20%E8%BF%99%E7%B1%BB"
+                }
+              ]
+            },
+            {
+              "id": "20261224-meme-3",
+              "title": "这一年 世界这样读懂中国式现代化",
+              "desc": "来自百度热搜的热点：这一年 世界这样读懂中国式现代化。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "这一年 世界这样读懂中国式现代化",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%99%E4%B8%80%E5%B9%B4+%E4%B8%96%E7%95%8C%E8%BF%99%E6%A0%B7%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：这一年 世界这样读懂中国式现代化",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%99%E4%B8%80%E5%B9%B4%20%E4%B8%96%E7%95%8C%E8%BF%99%E6%A0%B7%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：这一年 世界这样读懂中国式现代化",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E4%B8%80%E5%B9%B4%20%E4%B8%96%E7%95%8C%E8%BF%99%E6%A0%B7%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%BC%8F%E7%8E%B0%E4%BB%A3%E5%8C%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261224-edu-1",
+              "title": "全区派位：西城小升初的第一优先级，2026 年扩招 1200 人",
+              "desc": "全区派位可自愿填 1-5 所全区任意初中，不看学区。2026 年总计划 6010 人，较上年扩招超 25%：十三分什刹海校区 +320、一六一广安分校 +160、四中道元 +80、三帆 +70、北师大附中 +80。",
+              "take": "名额多的学校中签概率相对高，这是普通学区内孩子进优质初中最公平的一扇门。",
+              "tags": [
+                "小升初",
+                "全区派位"
+              ],
+              "links": [
+                {
+                  "platform": "北京小升初网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "西城小升初全区派位招生计划汇总",
+                  "url": "https://www.xschu.com/zhengcezixun/88628.html"
+                }
+              ]
+            },
+            {
+              "id": "20261224-edu-2",
+              "title": "非京籍家庭在西城：四证审核与工作居住证新规",
+              "desc": "非京籍入学需通过四证审核（就业、住所、户口簿、居住证明）。2026 年北京工作居住证社保要求缩短至 3-12 个月，部分学历可凭中级职称申请。非京籍在西城小升初与京籍同平台填报，但住房产多校划片规则一致。",
+              "take": "非京籍家庭的关键词是「提前一年准备材料」，临到报名再办基本来不及。",
+              "tags": [
+                "非京籍"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261224-edu-3",
+              "title": "对口直升：80% 比例的 14 组小学-初中组合",
+              "desc": "西城 14 组直升组合（如三帆附小→三帆、宏庙→北师大实验分校、西什库→四中），直升比例 80%，要求连续 6 年本校学籍。注意：731 后购房家庭在部分热门直升校（三帆附小、宏庙、西什库等）暂不享直升资格。",
+              "take": "直升是最确定的通路，但「连续六年学籍 + 731 前购房」两个条件缺一不可。",
+              "tags": [
+                "小升初",
+                "对口直升"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261224-house-1",
+              "title": "总价段分布：500-800 万是德胜的主战场",
+              "desc": "10 月成交中 500-800 万占 74%，这就是德胜刚改家庭的主力区间。低于 500 万的多为小面积或特殊房况，高于 900 万的塔尖房源买家池小、去化慢，议价空间反而更大。",
+              "take": "你的预算落在主力区间，选择最多、可以慢慢挑；越偏离主力，越要警惕流动性。",
+              "tags": [
+                "预算规划"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261224-house-2",
+              "title": "新风南里：同一小区同一周，单价能差 4.6 万",
+              "desc": "10 月同一周内：35.6㎡ 一居成交 486 万（13.65 万/㎡），62.8㎡ 两居成交 567 万（9.03 万/㎡）。小户型的价格按「最低上车门槛」定价，不看每平米值多少，看最少多少钱能进来。",
+              "take": "均价是小户型的记分牌——你买大户型，就别被小户型的高单价吓到。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风南里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E5%8D%97%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261224-house-3",
+              "title": "裕中西里 / 裕中东里：德胜的成交量发动机",
+              "desc": "三帆附小划片，两个小区 10 月各成交 11 套并列第一，单价多在 8-11 万、总价 500-700 万，挂牌量大、流通性最好。80% 直升三帆中学的通路在这两个老院子里兑现得最直接。",
+              "take": "预算 600 万上下求直升确定性，这两个盘是绕不开的第一站。",
+              "tags": [
+                "三帆附小",
+                "走量盘"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：裕中西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E8%A3%95%E4%B8%AD%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "weekday": "周三",
