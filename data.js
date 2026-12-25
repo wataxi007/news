@@ -48,8 +48,465 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-24 05:48",
+  "updatedAt": "2026-12-25 05:39",
   "editions": [
+    {
+      "date": "2026-12-25",
+      "weekday": "周五",
+      "issue": 41,
+      "updatedAt": "2026-12-25 05:39",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261225-ai-1",
+              "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+              "desc": "来自量子位的热点：OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+                  "url": "https://www.qbitai.com/2026/12/519232.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：OpenAI算法专家具身创业，突破对齐范",
+                  "url": "https://www.zhihu.com/search?type=content&q=OpenAI%E7%AE%97%E6%B3%95%E4%B8%93%E5%AE%B6%E5%85%B7%E8%BA%AB%E5%88%9B%E4%B8%9A%20%E7%AA%81%E7%A0%B4%E5%AF%B9%E9%BD%90%E8%8C%83%E5%BC%8F%202%E4%B8%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：OpenAI算法专家具身创业，突破对齐范",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=OpenAI%E7%AE%97%E6%B3%95%E4%B8%93%E5%AE%B6%E5%85%B7%E8%BA%AB%E5%88%9B%E4%B8%9A%20%E7%AA%81%E7%A0%B4%E5%AF%B9%E9%BD%90%E8%8C%83%E5%BC%8F%202%E4%B8%AA"
+                }
+              ]
+            },
+            {
+              "id": "20261225-ai-2",
+              "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+              "desc": "IT之家 12 月 25 日消息，当地时间 24 日，据外媒 The Verge 报道，《Entrepreneur》杂志起诉 Meta 侵犯版权一案，又披露了不利于 Meta 的内部材料。一份未删节的法庭文件曝光了 多名 Meta 员工对 。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "明知故犯？曝多名员工私下承认 Meta 训练 AI 方式会损害内容提供方利益",
+                  "url": "https://www.ithome.com/1/047/376.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：明知故犯？曝多名员工私下承认 Meta ",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%98%8E%E7%9F%A5%E6%95%85%E7%8A%AF%20%E6%9B%9D%E5%A4%9A%E5%90%8D%E5%91%98%E5%B7%A5%E7%A7%81%E4%B8%8B%E6%89%BF%E8%AE%A4%20Meta%20%E8%AE%AD%E7%BB%83%20A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：明知故犯？曝多名员工私下承认 Meta ",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%98%8E%E7%9F%A5%E6%95%85%E7%8A%AF%20%E6%9B%9D%E5%A4%9A%E5%90%8D%E5%91%98%E5%B7%A5%E7%A7%81%E4%B8%8B%E6%89%BF%E8%AE%A4%20Meta%20%E8%AE%AD%E7%BB%83%20A"
+                }
+              ]
+            },
+            {
+              "id": "20261225-ai-3",
+              "title": "大食物观 让中国餐桌更丰盛",
+              "desc": "来自百度热搜的热点：大食物观 让中国餐桌更丰盛。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "大食物观 让中国餐桌更丰盛",
+                  "url": "https://m.baidu.com/s?word=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82+%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：大食物观 让中国餐桌更丰盛",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82%20%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：大食物观 让中国餐桌更丰盛",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%A7%E9%A3%9F%E7%89%A9%E8%A7%82%20%E8%AE%A9%E4%B8%AD%E5%9B%BD%E9%A4%90%E6%A1%8C%E6%9B%B4%E4%B8%B0%E7%9B%9B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261225-social-1",
+              "title": "医院通报15岁少年做CT摔落后身亡",
+              "desc": "来自百度热搜的热点：医院通报15岁少年做CT摔落后身亡。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "医院通报15岁少年做CT摔落后身亡",
+                  "url": "https://m.baidu.com/s?word=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：医院通报15岁少年做CT摔落后身亡",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：医院通报15岁少年做CT摔落后身亡",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1"
+                }
+              ]
+            },
+            {
+              "id": "20261225-social-2",
+              "title": "城市更新近4.8万个项目落地",
+              "desc": "来自百度热搜的热点：城市更新近4.8万个项目落地。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "城市更新近4.8万个项目落地",
+                  "url": "https://m.baidu.com/s?word=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：城市更新近4.8万个项目落地",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：城市更新近4.8万个项目落地",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0"
+                }
+              ]
+            },
+            {
+              "id": "20261225-social-3",
+              "title": "马斯克：日本正在走向衰亡",
+              "desc": "来自百度热搜的热点：马斯克：日本正在走向衰亡。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "马斯克：日本正在走向衰亡",
+                  "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：马斯克：日本正在走向衰亡",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：马斯克：日本正在走向衰亡",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261225-meme-1",
+              "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？",
+              "desc": "“匿名投诉河北承德实验中学每月休息日太少，没等来当地教体局的答复。11天后，被投诉中学的校方分管领导却回电解释。”河北承德市民洛女士反映，自己匿名投诉学校，教体局为何把联系方式给了被投诉方学校？ 2026年12月，承德市双滦区教育和体育局答。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？",
+                  "url": "https://www.zhihu.com/question/2119444355740128800"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待河北承德网友匿名举报后个人信息被",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%B2%B3%E5%8C%97%E6%89%BF%E5%BE%B7%E7%BD%91%E5%8F%8B%E5%8C%BF%E5%90%8D%E4%B8%BE%E6%8A%A5%E5%90%8E%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E8%A2%AB%E6%B3%84%E9%9C%B2%E8%87%B3%E8%A2%AB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待河北承德网友匿名举报后个人信息被",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%B2%B3%E5%8C%97%E6%89%BF%E5%BE%B7%E7%BD%91%E5%8F%8B%E5%8C%BF%E5%90%8D%E4%B8%BE%E6%8A%A5%E5%90%8E%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E8%A2%AB%E6%B3%84%E9%9C%B2%E8%87%B3%E8%A2%AB"
+                }
+              ]
+            },
+            {
+              "id": "20261225-meme-2",
+              "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安",
+              "desc": "入冬以来，天气逐渐转凉，在社交平台上，一种“自制保暖房”的取暖方式持续走红。 近日，潮新闻·钱江晚报“浙里帮”关注到一个现象，网友纷纷在社交平台上晒出了自己的“自制保暖房”攻略。这种操作其实并不复杂，用金属架子和透明塑料薄膜，搭建一个类似蔬。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性",
+                  "url": "https://www.zhihu.com/question/2115823133701821400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：杭州小伙花几十元「罩住自己过冬」，用金属",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%9D%AD%E5%B7%9E%E5%B0%8F%E4%BC%99%E8%8A%B1%E5%87%A0%E5%8D%81%E5%85%83%E3%80%8C%E7%BD%A9%E4%BD%8F%E8%87%AA%E5%B7%B1%E8%BF%87%E5%86%AC%E3%80%8D%20%E7%94%A8%E9%87%91%E5%B1%9E%E6%9E%B6%E5%AD%90%E5%92%8C%E9%80%8F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：杭州小伙花几十元「罩住自己过冬」，用金属",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%9D%AD%E5%B7%9E%E5%B0%8F%E4%BC%99%E8%8A%B1%E5%87%A0%E5%8D%81%E5%85%83%E3%80%8C%E7%BD%A9%E4%BD%8F%E8%87%AA%E5%B7%B1%E8%BF%87%E5%86%AC%E3%80%8D%20%E7%94%A8%E9%87%91%E5%B1%9E%E6%9E%B6%E5%AD%90%E5%92%8C%E9%80%8F"
+                }
+              ]
+            },
+            {
+              "id": "20261225-meme-3",
+              "title": "京东2026年终奖公告",
+              "desc": "来自百度热搜的热点：京东2026年终奖公告。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "京东2026年终奖公告",
+                  "url": "https://m.baidu.com/s?word=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：京东2026年终奖公告",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：京东2026年终奖公告",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BA%AC%E4%B8%9C2026%E5%B9%B4%E7%BB%88%E5%A5%96%E5%85%AC%E5%91%8A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261225-edu-1",
+              "title": "2026 年西城小升初新增三所优质初中，全部面向全区派位",
+              "desc": "十三分德胜校区（本部直属，8 个班约 320 人）、北京第四实验学校（初中寄宿班约 80 人，保留西城学籍）、北师大实验中学广外校区（360 人）。三所新校 2026 年 9 月开学，全部纳入全区派位。",
+              "take": "新增学位集中投放，对德胜等热门学区的派位池是直接利好。",
+              "tags": [
+                "小升初",
+                "新校"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新增 3 所优质初中",
+                  "url": "https://www.xscxx.com/youshengxiao/zhuanti/2025032713587.html"
+                }
+              ]
+            },
+            {
+              "id": "20261225-edu-2",
+              "title": "西城学区三大梯队：德胜、月坛、金融街居首",
+              "desc": "家长圈通行分法：德胜（小学初中双顶配、无弱校）、月坛（初中实力超强）、金融街（直升名额多但有掉坑率）为第一梯队；什刹海、展览路、新街口、陶白为均衡的第二梯队。梯队决定了学区房的价差。",
+              "take": "梯队是房价的底层逻辑：德胜贵，贵在「哪所学校都不差」的确定性。",
+              "tags": [
+                "学区选择"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            },
+            {
+              "id": "20261225-edu-3",
+              "title": "德胜学区初中盘点：无弱校的「第一梯队」学区",
+              "desc": "德胜学区初中含四中、八中、十三中、十三分什刹海校区、三帆、三帆裕中、北师大二附中西城实验、西城外国语等。小学端有实验二小德胜校区、育翔、五路通、西师附小、三帆附小，是西城公认顶配学区。",
+              "take": "五路通小学所在的德胜学区，兜底校质量全区最高，这是它的底牌。",
+              "tags": [
+                "德胜学区",
+                "初中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261225-house-1",
+              "title": "马甸南村：月成交 10 套的老盘，议价空间典型案例",
+              "desc": "10 月成交 10 套，76.6㎡ 三居从挂牌 795 万谈到 681 万（议价 14.3%）。1985-89 年楼龄，南北两居三居为主。议价率高的房子多半一开始就挂高了，谈价空间要按挂牌价的虚高程度算。",
+              "take": "在德胜没有「按挂牌价成交」的默认选项，平均折价 7-8% 是常态。",
+              "tags": [
+                "议价案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：马甸南村",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%A9%AC%E7%94%B8%E5%8D%97%E6%9D%91/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261225-house-2",
+              "title": "新外大街甲 8 号院：央产房集中，也是高折价警示区",
+              "desc": "1979-92 年央产房社区，62-87㎡ 南北户型 10.3-11.4 万/㎡。10 月曾出现 81.5㎡ 从 910 万砍到 603.6 万成交（折价 33.7%）的极端个案——反常低价背后往往有硬伤（楼层、学位、抵押、户型）。",
+              "take": "占坑心态捡漏之前，先把产权、抵押、学位占用三件事查透。",
+              "tags": [
+                "央产房",
+                "风险案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新外大街甲8号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E5%A4%96%E5%A4%A7%E8%A1%97%E7%94%B28%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261225-house-3",
+              "title": "户型结构：两居是德胜主力，三居改善行情开始回暖",
+              "desc": "10 月德胜成交：两居 59 套占近半（10.09 万/㎡），一居 28 套单价最硬（12.01 万/㎡），三居 33 套且单价环比上涨 0.2 万——改善客户入场，大三居行情回暖，四居成交极少、波动大。",
+              "take": "改善买三居正在变得有议价筹码：供应增多、行情刚抬头、卖家在让价。",
+              "tags": [
+                "户型选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "weekday": "周四",
