@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-25 05:39",
+  "updatedAt": "2026-12-26 05:34",
   "editions": [
+    {
+      "date": "2026-12-26",
+      "weekday": "周六",
+      "issue": 42,
+      "updatedAt": "2026-12-26 05:34",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261226-ai-1",
+              "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+              "desc": "IT之家 12 月 26 日消息，英伟达研究员 @yukangchen_ 昨日（12 月 25 日）在 X 平台发布推文，宣布推出名为 nano-code2video 的开源 AI 智能体，可直接通过代码生成可编辑的 3D 场景。 研究团队。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "细节拉满：英伟达开源新 AI 智能体，可用代码生成可编辑的 3D 场景",
+                  "url": "https://www.ithome.com/1/047/775.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：细节拉满：英伟达开源新 AI 智能体，可",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BB%86%E8%8A%82%E6%8B%89%E6%BB%A1%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%BC%80%E6%BA%90%E6%96%B0%20AI%20%E6%99%BA%E8%83%BD%E4%BD%93%20%E5%8F%AF%E7%94%A8%E4%BB%A3%E7%A0%81%E7%94%9F"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：细节拉满：英伟达开源新 AI 智能体，可",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BB%86%E8%8A%82%E6%8B%89%E6%BB%A1%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%BC%80%E6%BA%90%E6%96%B0%20AI%20%E6%99%BA%E8%83%BD%E4%BD%93%20%E5%8F%AF%E7%94%A8%E4%BB%A3%E7%A0%81%E7%94%9F"
+                }
+              ]
+            },
+            {
+              "id": "20261226-ai-2",
+              "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+              "desc": "来自量子位的热点：腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+                  "url": "https://www.qbitai.com/2026/12/519501.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：腾讯云联合MiniMax完成20余项沙箱",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%85%BE%E8%AE%AF%E4%BA%91%E8%81%94%E5%90%88MiniMax%E5%AE%8C%E6%88%9020%E4%BD%99%E9%A1%B9%E6%B2%99%E7%AE%B1%E4%BC%98%E5%8C%96%20%E4%B8%BA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：腾讯云联合MiniMax完成20余项沙箱",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%85%BE%E8%AE%AF%E4%BA%91%E8%81%94%E5%90%88MiniMax%E5%AE%8C%E6%88%9020%E4%BD%99%E9%A1%B9%E6%B2%99%E7%AE%B1%E4%BC%98%E5%8C%96%20%E4%B8%BA"
+                }
+              ]
+            },
+            {
+              "id": "20261226-ai-3",
+              "title": "老百姓的事就是大事",
+              "desc": "来自百度热搜的热点：老百姓的事就是大事。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "老百姓的事就是大事",
+                  "url": "https://m.baidu.com/s?word=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：老百姓的事就是大事",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：老百姓的事就是大事",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%80%81%E7%99%BE%E5%A7%93%E7%9A%84%E4%BA%8B%E5%B0%B1%E6%98%AF%E5%A4%A7%E4%BA%8B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261226-social-1",
+              "title": "2026这些突破振奋人心",
+              "desc": "来自百度热搜的热点：2026这些突破振奋人心。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "2026这些突破振奋人心",
+                  "url": "https://m.baidu.com/s?word=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：2026这些突破振奋人心",
+                  "url": "https://www.zhihu.com/search?type=content&q=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：2026这些突破振奋人心",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=2026%E8%BF%99%E4%BA%9B%E7%AA%81%E7%A0%B4%E6%8C%AF%E5%A5%8B%E4%BA%BA%E5%BF%83"
+                }
+              ]
+            },
+            {
+              "id": "20261226-social-2",
+              "title": "演员周连生去世",
+              "desc": "来自百度热搜的热点：演员周连生去世。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "演员周连生去世",
+                  "url": "https://m.baidu.com/s?word=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：演员周连生去世",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：演员周连生去世",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%BC%94%E5%91%98%E5%91%A8%E8%BF%9E%E7%94%9F%E5%8E%BB%E4%B8%96"
+                }
+              ]
+            },
+            {
+              "id": "20261226-social-3",
+              "title": "舅舅出4万供上学 外甥毕业拒还钱",
+              "desc": "来自百度热搜的热点：舅舅出4万供上学 外甥毕业拒还钱。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "舅舅出4万供上学 外甥毕业拒还钱",
+                  "url": "https://m.baidu.com/s?word=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6+%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：舅舅出4万供上学 外甥毕业拒还钱",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6%20%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：舅舅出4万供上学 外甥毕业拒还钱",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%88%85%E8%88%85%E5%87%BA4%E4%B8%87%E4%BE%9B%E4%B8%8A%E5%AD%A6%20%E5%A4%96%E7%94%A5%E6%AF%95%E4%B8%9A%E6%8B%92%E8%BF%98%E9%92%B1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261226-meme-1",
+              "title": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？",
+              "desc": "12 月 25 日消息，美国 NBC 报道，一名 24 岁 SpaceX 员工因长期高强度工作，于今年 7 月 28 日自杀身亡，其母亲已于当地时间 12 月 22 日向美国联邦法院起诉 SpaceX。 IT之家援引博文介绍，死者名为伊莱贾。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息",
+                  "url": "https://www.zhihu.com/question/2119833953964253400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：SpaceX一员工病痛中轻生，其家属称其",
+                  "url": "https://www.zhihu.com/search?type=content&q=SpaceX%E4%B8%80%E5%91%98%E5%B7%A5%E7%97%85%E7%97%9B%E4%B8%AD%E8%BD%BB%E7%94%9F%20%E5%85%B6%E5%AE%B6%E5%B1%9E%E7%A7%B0%E5%85%B6%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：SpaceX一员工病痛中轻生，其家属称其",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=SpaceX%E4%B8%80%E5%91%98%E5%B7%A5%E7%97%85%E7%97%9B%E4%B8%AD%E8%BD%BB%E7%94%9F%20%E5%85%B6%E5%AE%B6%E5%B1%9E%E7%A7%B0%E5%85%B6%E6%AF%8F%E5%91%A8%E5%B7%A5%E4%BD%9C"
+                }
+              ]
+            },
+            {
+              "id": "20261226-meme-2",
+              "title": "被仅退款商家：平台问题最大",
+              "desc": "来自百度热搜的热点：被仅退款商家：平台问题最大。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "被仅退款商家：平台问题最大",
+                  "url": "https://m.baidu.com/s?word=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：被仅退款商家：平台问题最大",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：被仅退款商家：平台问题最大",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%A2%AB%E4%BB%85%E9%80%80%E6%AC%BE%E5%95%86%E5%AE%B6%EF%BC%9A%E5%B9%B3%E5%8F%B0%E9%97%AE%E9%A2%98%E6%9C%80%E5%A4%A7"
+                }
+              ]
+            },
+            {
+              "id": "20261226-meme-3",
+              "title": "华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI电影能救华",
+              "desc": "12月23日，创业板上市公司华谊兄弟（证券简称ST华谊）公告称，全资子公司华谊兄弟电影有限公司与张汉生、北京挖金客信息科技股份有限公司签署《片单合作协议》，三方约定项目总投资不低于1500万元、不超过2000万元，根据《狄仁杰》影视系列IP。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "华谊要拍 AI电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？A",
+                  "url": "https://www.zhihu.com/question/2119483626358301000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：华谊要拍 AI电影《持械入唐》，此前已连",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8D%8E%E8%B0%8A%E8%A6%81%E6%8B%8D%20AI%E7%94%B5%E5%BD%B1%E3%80%8A%E6%8C%81%E6%A2%B0%E5%85%A5%E5%94%90%E3%80%8B%20%E6%AD%A4%E5%89%8D%E5%B7%B2%E8%BF%9E%E7%BB%AD%208%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：华谊要拍 AI电影《持械入唐》，此前已连",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%8E%E8%B0%8A%E8%A6%81%E6%8B%8D%20AI%E7%94%B5%E5%BD%B1%E3%80%8A%E6%8C%81%E6%A2%B0%E5%85%A5%E5%94%90%E3%80%8B%20%E6%AD%A4%E5%89%8D%E5%B7%B2%E8%BF%9E%E7%BB%AD%208%20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261226-edu-1",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261226-edu-2",
+              "title": "幼升小到小升初的完整时间线（西城）",
+              "desc": "4 月 30 日前完成毕业生信息核对；5 月 8-14 日受理外区/外省市回西城审核；5 月下旬直升资格认定；5 月 19-21 日一次性填报全部入学意向；6 月完成全区派位等批次；7 月 2 日学区派位录取，7 月上旬发通知书。",
+              "take": "西城升学是按月推进的流程战，5 月中下旬的填报窗口错过就只剩兜底。",
+              "tags": [
+                "时间线"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261226-edu-3",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261226-house-1",
+              "title": "黄寺大街 24 号院：挂实价的房子谈不动，也最抢手",
+              "desc": "60㎡ 挂 539 万成交 528 万，议价仅 2%。10 月成交 4 套。这印证了当前买家的心态：不怕贵，怕不明码标价——虚高挂盘的房子要多挂两三个月再降价，实价房反而成交最快。",
+              "take": "反过来用它：挂盘价接近实价的房源，遇到合适的就该果断。",
+              "tags": [
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：黄寺大街24号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%BB%84%E5%AF%BA%E5%A4%A7%E8%A1%9724%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261226-house-2",
+              "title": "六铺炕一区 / 二区：西师附小划片，「上车票」逻辑的极致",
+              "desc": "26.4㎡ 一居成交 425 万、单价 16.1 万/㎡，是当月单价最高——它的逻辑不是每平米值多少，而是 425 万是当周最便宜的上车票。西师附小划片房源本来就少，超小户型是稀有物种。",
+              "take": "单价的房价≠房价的贵贱，小户型市场自成一套定价体系。",
+              "tags": [
+                "西师附小",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：六铺炕二区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%85%AD%E9%93%BA%E7%82%95%E4%BA%8C%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261226-house-3",
+              "title": "税费速查：满五唯一、满二、不满二差多少钱",
+              "desc": "德胜成交以满五唯一为主（免增值税与个税）；满二免增值税但有个税（或按原值差额）；不满二增值税+个税都要交，成本可差几十万。央产房还需办上市手续，二类经适房补交土地出让金。",
+              "take": "同样总价的两套房，税费差出来的钱够装一整个房子，签前先算税。",
+              "tags": [
+                "税费"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京 二手房 满五唯一 税费",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%20%E4%BA%8C%E6%89%8B%E6%88%BF%20%E6%BB%A1%E4%BA%94%E5%94%AF%E4%B8%80%20%E7%A8%8E%E8%B4%B9"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "weekday": "周五",
