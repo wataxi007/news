@@ -48,8 +48,472 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-26 05:34",
+  "updatedAt": "2026-12-27 05:25",
   "editions": [
+    {
+      "date": "2026-12-27",
+      "weekday": "周日",
+      "issue": 43,
+      "updatedAt": "2026-12-27 05:25",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261227-ai-1",
+              "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣布只做鸿蒙未",
+              "desc": "“IT早报”时间，大家好，现在是 2026 年 12 月 27 日星期日，今天的重要科技资讯有： 1. 多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉接连出手，限制 Claude 爬取或使用相关资源 因 。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "IT早报 1227：多家中国企业反制 Anthropic；华为何刚称余承东临时宣",
+                  "url": "https://www.ithome.com/1/048/001.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：IT早报 1227：多家中国企业反制 A",
+                  "url": "https://www.zhihu.com/search?type=content&q=IT%E6%97%A9%E6%8A%A5%201227%EF%BC%9A%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%8F%8D%E5%88%B6%20Anthr"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：IT早报 1227：多家中国企业反制 A",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=IT%E6%97%A9%E6%8A%A5%201227%EF%BC%9A%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E5%8F%8D%E5%88%B6%20Anthr"
+                }
+              ]
+            },
+            {
+              "id": "20261227-ai-2",
+              "title": "“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北坡",
+              "desc": "来自量子位的热点：“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北坡。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“2027年AI+芯片会像Vibe Coding一样爆发” &#124; 对话北",
+                  "url": "https://www.qbitai.com/2026/12/519644.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“2027年AI+芯片会像Vibe Co",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C2027%E5%B9%B4AI%2B%E8%8A%AF%E7%89%87%E4%BC%9A%E5%83%8FVibe%20Coding"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“2027年AI+芯片会像Vibe Co",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C2027%E5%B9%B4AI%2B%E8%8A%AF%E7%89%87%E4%BC%9A%E5%83%8FVibe%20Coding"
+                }
+              ]
+            },
+            {
+              "id": "20261227-ai-3",
+              "title": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担",
+              "desc": "近日，山东淄博的刘先生向华商报大风新闻记者反映，他13岁的儿子小刘遭到多名同龄男生殴打。刘先生回忆，2月9日下午5点多，小刘出门骑车散心，去了张店区儿童公园。“他出去大概半个小时后，突然给我打来电话，说他遭到了殴打。 到达儿童公园后，刘先生。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "13岁少年遭6名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存",
+                  "url": "https://www.zhihu.com/question/2120212078267065000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：13岁少年遭6名同龄人殴打，警方称视频灭",
+                  "url": "https://www.zhihu.com/search?type=content&q=13%E5%B2%81%E5%B0%91%E5%B9%B4%E9%81%AD6%E5%90%8D%E5%90%8C%E9%BE%84%E4%BA%BA%E6%AE%B4%E6%89%93%20%E8%AD%A6%E6%96%B9%E7%A7%B0%E8%A7%86%E9%A2%91%E7%81%AD%E5%A4%B1%20%E4%B8%A4%E4%B8%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：13岁少年遭6名同龄人殴打，警方称视频灭",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=13%E5%B2%81%E5%B0%91%E5%B9%B4%E9%81%AD6%E5%90%8D%E5%90%8C%E9%BE%84%E4%BA%BA%E6%AE%B4%E6%89%93%20%E8%AD%A6%E6%96%B9%E7%A7%B0%E8%A7%86%E9%A2%91%E7%81%AD%E5%A4%B1%20%E4%B8%A4%E4%B8%AA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261227-social-1",
+              "title": "一组数据看2026中国向上的轨迹",
+              "desc": "来自百度热搜的热点：一组数据看2026中国向上的轨迹。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "一组数据看2026中国向上的轨迹",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：一组数据看2026中国向上的轨迹",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：一组数据看2026中国向上的轨迹",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9"
+                }
+              ]
+            },
+            {
+              "id": "20261227-social-2",
+              "title": "“羡慕江浙沪独生子女”",
+              "desc": "来自百度热搜的热点：“羡慕江浙沪独生子女”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“羡慕江浙沪独生子女”",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E7%BE%A1%E6%85%95%E6%B1%9F%E6%B5%99%E6%B2%AA%E7%8B%AC%E7%94%9F%E5%AD%90%E5%A5%B3%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“羡慕江浙沪独生子女”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E7%BE%A1%E6%85%95%E6%B1%9F%E6%B5%99%E6%B2%AA%E7%8B%AC%E7%94%9F%E5%AD%90%E5%A5%B3%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“羡慕江浙沪独生子女”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E7%BE%A1%E6%85%95%E6%B1%9F%E6%B5%99%E6%B2%AA%E7%8B%AC%E7%94%9F%E5%AD%90%E5%A5%B3%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261227-social-3",
+              "title": "这种菜被称为“天然消炎药”",
+              "desc": "来自百度热搜的热点：这种菜被称为“天然消炎药”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "这种菜被称为“天然消炎药”",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：这种菜被称为“天然消炎药”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：这种菜被称为“天然消炎药”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%99%E7%A7%8D%E8%8F%9C%E8%A2%AB%E7%A7%B0%E4%B8%BA%E2%80%9C%E5%A4%A9%E7%84%B6%E6%B6%88%E7%82%8E%E8%8D%AF%E2%80%9D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261227-meme-1",
+              "title": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？",
+              "desc": "近日，在《复仇者联盟5》中饰演瓦坎达公主苏睿的女演员莱蒂希娅·赖特（Letitia Wright），因在采访中透露自己的卧推成绩，引发社交媒体和健身圈热议。 采访中，赖特先是表示自己能够卧推230磅（约104公斤），第二次又提到了130公斤。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？",
+                  "url": "https://www.zhihu.com/question/2118048594477462500"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：黑豹演员莱蒂希娅·赖特称卧推 130 公",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E9%BB%91%E8%B1%B9%E6%BC%94%E5%91%98%E8%8E%B1%E8%92%82%E5%B8%8C%E5%A8%85%C2%B7%E8%B5%96%E7%89%B9%E7%A7%B0%E5%8D%A7%E6%8E%A8%20130%20%E5%85%AC%E6%96%A4%E9%81%AD%E7%BD%91%E5%8F%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：黑豹演员莱蒂希娅·赖特称卧推 130 公",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E9%BB%91%E8%B1%B9%E6%BC%94%E5%91%98%E8%8E%B1%E8%92%82%E5%B8%8C%E5%A8%85%C2%B7%E8%B5%96%E7%89%B9%E7%A7%B0%E5%8D%A7%E6%8E%A8%20130%20%E5%85%AC%E6%96%A4%E9%81%AD%E7%BD%91%E5%8F%8B"
+                }
+              ]
+            },
+            {
+              "id": "20261227-meme-2",
+              "title": "古巴已进入备战状态",
+              "desc": "来自百度热搜的热点：古巴已进入备战状态。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "古巴已进入备战状态",
+                  "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：古巴已进入备战状态",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：古巴已进入备战状态",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81"
+                }
+              ]
+            },
+            {
+              "id": "20261227-meme-3",
+              "title": "古巴领导人最新发声：不会投降",
+              "desc": "来自百度热搜的热点：古巴领导人最新发声：不会投降。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "古巴领导人最新发声：不会投降",
+                  "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0%EF%BC%9A%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：古巴领导人最新发声：不会投降",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0%EF%BC%9A%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：古巴领导人最新发声：不会投降",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%A4%E5%B7%B4%E9%A2%86%E5%AF%BC%E4%BA%BA%E6%9C%80%E6%96%B0%E5%8F%91%E5%A3%B0%EF%BC%9A%E4%B8%8D%E4%BC%9A%E6%8A%95%E9%99%8D"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261227-edu-1",
+              "title": "初中新增「三年一学位」：学位记录小学初中分开算",
+              "desc": "自 2026 年 5 月起，房产地址用于转学或回西城升初中后，登记当年至初中毕业原则上不再提供转学及回区初中学位。小学「六年一学位」与初中「三年一学位」独立记录、互不干扰。",
+              "take": "买二手学区房前要同时查小学和初中的学位占用记录，两个系统是分开的。",
+              "tags": [
+                "学位政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261227-edu-2",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261227-edu-3",
+              "title": "初中到高中的通路：西城中考公办普高录取率 93.55%",
+              "desc": "2026 年西城约 1.56 万人中考，公办普高录取率 93.55%。德胜学区初中（德胜中学、华夏女中）平均分领跑全区。四中、八中、北师大实验、北师大附中等为头部高中，校额到校比例持续提高。",
+              "take": "进了西城初中只是起点，中考才是第一次真正分层，校额到校让普通初中也有通道。",
+              "tags": [
+                "中考",
+                "高中"
+              ],
+              "links": [
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城区德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261227-house-1",
+              "title": "人定湖西里：半地下 5.95 万/㎡，便宜都是有理由的",
+              "desc": "63.68㎡ 两居成交 378.8 万、单价 5.95 万，是当周全片区最低——因为它是 -1 层。德胜 10 月 34 套成交里顶层 9 套、一层 2 套、半地下 1 套，接近三分之一是「折价房」。",
+              "take": "顶层一层不是禁区，但必须想清楚为什么买它、将来卖给谁。",
+              "tags": [
+                "楼层折价"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：人定湖西里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%BA%E5%AE%9A%E6%B9%96%E8%A5%BF%E9%87%8C/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261227-house-2",
+              "title": "议价攻略：在德胜从 -7% 开始谈",
+              "desc": "10 月德胜 108 套成交里 99% 低于挂牌价，平均折价 7.2%、中位数 6.4%，平均每套让出约 67 万；高总价盘（阳光丽景均折 10.8%）让利空间更大。另有成交附带「免费住一年」等条件，租金也是钱。",
+              "take": "挂牌价只是起点不是答案；谈价同时把「免费住」这类隐性让利也算进去。",
+              "tags": [
+                "议价策略"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261227-house-3",
+              "title": "学位占用：成交记录里「三年级」「六年级」是什么意思",
+              "desc": "德胜成交明细中每套都标注「X 年级」，指原业主孩子的学位占用状态——西城小学六年一学位、初中三年一学位。占用中的房子，你家孩子上学时学位可能已被锁，买前必须与业主书面确认并到社区核实。",
+              "take": "这是学区房交易里最大的暗雷，宁可多花一周核实，也别赌口头承诺。",
+              "tags": [
+                "学位占用",
+                "避坑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：学区房 学位占用 核实",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AD%A6%E5%8C%BA%E6%88%BF%20%E5%AD%A6%E4%BD%8D%E5%8D%A0%E7%94%A8%20%E6%A0%B8%E5%AE%9E"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "weekday": "周六",
