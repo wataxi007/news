@@ -48,8 +48,465 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-27 05:25",
+  "updatedAt": "2026-12-28 05:54",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "weekday": "周一",
+      "issue": 44,
+      "updatedAt": "2026-12-28 05:54",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261228-ai-1",
+              "title": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重载物理 AI",
+              "desc": "IT之家 12 月 28 日消息，小鹏汽车官方今日宣布，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行正式签署三方战略合作框架协议，将基于小鹏图灵 AI 芯片， 联合开发高算力域控制器并推出 L4 级重载物理 AI 解决方案 。 IT。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "小鹏极睿智芯与斯年智驾、均联智行达成合作，将基于图灵 AI 芯片推出 L4 级重",
+                  "url": "https://www.ithome.com/1/048/293.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：小鹏极睿智芯与斯年智驾、均联智行达成合作",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B0%8F%E9%B9%8F%E6%9E%81%E7%9D%BF%E6%99%BA%E8%8A%AF%E4%B8%8E%E6%96%AF%E5%B9%B4%E6%99%BA%E9%A9%BE%E3%80%81%E5%9D%87%E8%81%94%E6%99%BA%E8%A1%8C%E8%BE%BE%E6%88%90%E5%90%88%E4%BD%9C%20%E5%B0%86%E5%9F%BA%E4%BA%8E"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：小鹏极睿智芯与斯年智驾、均联智行达成合作",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%8F%E9%B9%8F%E6%9E%81%E7%9D%BF%E6%99%BA%E8%8A%AF%E4%B8%8E%E6%96%AF%E5%B9%B4%E6%99%BA%E9%A9%BE%E3%80%81%E5%9D%87%E8%81%94%E6%99%BA%E8%A1%8C%E8%BE%BE%E6%88%90%E5%90%88%E4%BD%9C%20%E5%B0%86%E5%9F%BA%E4%BA%8E"
+                }
+              ]
+            },
+            {
+              "id": "20261228-ai-2",
+              "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+              "desc": "来自量子位的热点：237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+                  "url": "https://www.qbitai.com/2026/12/519778.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：237行纯代码干翻神经网络！OpenAI",
+                  "url": "https://www.zhihu.com/search?type=content&q=237%E8%A1%8C%E7%BA%AF%E4%BB%A3%E7%A0%81%E5%B9%B2%E7%BF%BB%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%20OpenAI%E7%BF%81%E5%AE%B6%E7%BF%8C%E9%A2%A0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：237行纯代码干翻神经网络！OpenAI",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=237%E8%A1%8C%E7%BA%AF%E4%BB%A3%E7%A0%81%E5%B9%B2%E7%BF%BB%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C%20OpenAI%E7%BF%81%E5%AE%B6%E7%BF%8C%E9%A2%A0"
+                }
+              ]
+            },
+            {
+              "id": "20261228-ai-3",
+              "title": "我将无我 不负人民",
+              "desc": "来自百度热搜的热点：我将无我 不负人民。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "我将无我 不负人民",
+                  "url": "https://m.baidu.com/s?word=%E6%88%91%E5%B0%86%E6%97%A0%E6%88%91+%E4%B8%8D%E8%B4%9F%E4%BA%BA%E6%B0%91&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：我将无我 不负人民",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%88%91%E5%B0%86%E6%97%A0%E6%88%91%20%E4%B8%8D%E8%B4%9F%E4%BA%BA%E6%B0%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：我将无我 不负人民",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%88%91%E5%B0%86%E6%97%A0%E6%88%91%20%E4%B8%8D%E8%B4%9F%E4%BA%BA%E6%B0%91"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261228-social-1",
+              "title": "你蹲的“自家果园”可能是1000块布景",
+              "desc": "来自百度热搜的热点：你蹲的“自家果园”可能是1000块布景。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "你蹲的“自家果园”可能是1000块布景",
+                  "url": "https://m.baidu.com/s?word=%E4%BD%A0%E8%B9%B2%E7%9A%84%E2%80%9C%E8%87%AA%E5%AE%B6%E6%9E%9C%E5%9B%AD%E2%80%9D%E5%8F%AF%E8%83%BD%E6%98%AF1000%E5%9D%97%E5%B8%83%E6%99%AF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：你蹲的“自家果园”可能是1000块布景",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BD%A0%E8%B9%B2%E7%9A%84%E2%80%9C%E8%87%AA%E5%AE%B6%E6%9E%9C%E5%9B%AD%E2%80%9D%E5%8F%AF%E8%83%BD%E6%98%AF1000%E5%9D%97%E5%B8%83%E6%99%AF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：你蹲的“自家果园”可能是1000块布景",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BD%A0%E8%B9%B2%E7%9A%84%E2%80%9C%E8%87%AA%E5%AE%B6%E6%9E%9C%E5%9B%AD%E2%80%9D%E5%8F%AF%E8%83%BD%E6%98%AF1000%E5%9D%97%E5%B8%83%E6%99%AF"
+                }
+              ]
+            },
+            {
+              "id": "20261228-social-2",
+              "title": "多名学生拿球拍拍打女老师逼至墙角",
+              "desc": "来自百度热搜的热点：多名学生拿球拍拍打女老师逼至墙角。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "多名学生拿球拍拍打女老师逼至墙角",
+                  "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E6%8B%BF%E7%90%83%E6%8B%8D%E6%8B%8D%E6%89%93%E5%A5%B3%E8%80%81%E5%B8%88%E9%80%BC%E8%87%B3%E5%A2%99%E8%A7%92&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：多名学生拿球拍拍打女老师逼至墙角",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E6%8B%BF%E7%90%83%E6%8B%8D%E6%8B%8D%E6%89%93%E5%A5%B3%E8%80%81%E5%B8%88%E9%80%BC%E8%87%B3%E5%A2%99%E8%A7%92"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：多名学生拿球拍拍打女老师逼至墙角",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E5%90%8D%E5%AD%A6%E7%94%9F%E6%8B%BF%E7%90%83%E6%8B%8D%E6%8B%8D%E6%89%93%E5%A5%B3%E8%80%81%E5%B8%88%E9%80%BC%E8%87%B3%E5%A2%99%E8%A7%92"
+                }
+              ]
+            },
+            {
+              "id": "20261228-social-3",
+              "title": "一片雪花撬动万亿产业",
+              "desc": "来自百度热搜的热点：一片雪花撬动万亿产业。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "一片雪花撬动万亿产业",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：一片雪花撬动万亿产业",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：一片雪花撬动万亿产业",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%80%E7%89%87%E9%9B%AA%E8%8A%B1%E6%92%AC%E5%8A%A8%E4%B8%87%E4%BA%BF%E4%BA%A7%E4%B8%9A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261228-meme-1",
+              "title": "「求你们都去吃水煮蛋」登上社交平台热搜，水煮蛋有什么营养价值？水煮蛋最好该怎么吃？什么时候吃",
+              "desc": "12月15日，话题#我求你们都去吃水煮蛋# 登上微博热搜，引发网友热议。三甲医院医生表示，水煮蛋是鸡蛋诸多做法中营养保留最全面的烹饪方式，但“吃对”比“多吃”更重要。水煮蛋有什么营养价值？水煮蛋最好该怎么吃，什么时候吃？https://mp。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "「求你们都去吃水煮蛋」登上社交平台热搜，水煮蛋有什么营养价值？水煮蛋最好该怎么吃",
+                  "url": "https://www.zhihu.com/question/2119179127756539400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：「求你们都去吃水煮蛋」登上社交平台热搜，",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E3%80%8C%E6%B1%82%E4%BD%A0%E4%BB%AC%E9%83%BD%E5%8E%BB%E5%90%83%E6%B0%B4%E7%85%AE%E8%9B%8B%E3%80%8D%E7%99%BB%E4%B8%8A%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E7%83%AD%E6%90%9C%20%E6%B0%B4%E7%85%AE%E8%9B%8B%E6%9C%89"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：「求你们都去吃水煮蛋」登上社交平台热搜，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E3%80%8C%E6%B1%82%E4%BD%A0%E4%BB%AC%E9%83%BD%E5%8E%BB%E5%90%83%E6%B0%B4%E7%85%AE%E8%9B%8B%E3%80%8D%E7%99%BB%E4%B8%8A%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E7%83%AD%E6%90%9C%20%E6%B0%B4%E7%85%AE%E8%9B%8B%E6%9C%89"
+                }
+              ]
+            },
+            {
+              "id": "20261228-meme-2",
+              "title": "《割猪草》唱哭网友 大秋回应走红",
+              "desc": "来自百度热搜的热点：《割猪草》唱哭网友 大秋回应走红。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "《割猪草》唱哭网友 大秋回应走红",
+                  "url": "https://m.baidu.com/s?word=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%94%B1%E5%93%AD%E7%BD%91%E5%8F%8B+%E5%A4%A7%E7%A7%8B%E5%9B%9E%E5%BA%94%E8%B5%B0%E7%BA%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：《割猪草》唱哭网友 大秋回应走红",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%94%B1%E5%93%AD%E7%BD%91%E5%8F%8B%20%E5%A4%A7%E7%A7%8B%E5%9B%9E%E5%BA%94%E8%B5%B0%E7%BA%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：《割猪草》唱哭网友 大秋回应走红",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E3%80%8A%E5%89%B2%E7%8C%AA%E8%8D%89%E3%80%8B%E5%94%B1%E5%93%AD%E7%BD%91%E5%8F%8B%20%E5%A4%A7%E7%A7%8B%E5%9B%9E%E5%BA%94%E8%B5%B0%E7%BA%A2"
+                }
+              ]
+            },
+            {
+              "id": "20261228-meme-3",
+              "title": "90秒唱出今年的梗",
+              "desc": "来自百度热搜的热点：90秒唱出今年的梗。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "90秒唱出今年的梗",
+                  "url": "https://m.baidu.com/s?word=90%E7%A7%92%E5%94%B1%E5%87%BA%E4%BB%8A%E5%B9%B4%E7%9A%84%E6%A2%97&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：90秒唱出今年的梗",
+                  "url": "https://www.zhihu.com/search?type=content&q=90%E7%A7%92%E5%94%B1%E5%87%BA%E4%BB%8A%E5%B9%B4%E7%9A%84%E6%A2%97"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：90秒唱出今年的梗",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=90%E7%A7%92%E5%94%B1%E5%87%BA%E4%BB%8A%E5%B9%B4%E7%9A%84%E6%A2%97"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261228-edu-1",
+              "title": "特色校、寄宿班与民办校：第二优先级的三类选择",
+              "desc": "与全区派位同批填报：特色校 6 所（回民学校、徐悲鸿美术、月坛日语、西城外国语多语种等）、寄宿校 3 所、民办校可兼报多所。特色校之间不可兼报，被多校同时初录只能确认 1 所且不可更改。",
+              "take": "有明确特长方向（外语、美术）的孩子，这一批次值得用足。",
+              "tags": [
+                "小升初",
+                "特色校"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261228-edu-2",
+              "title": "从高中到大学：北京高考格局与西城的位置",
+              "desc": "西城高中第一梯队为四中、八中、北师大实验、北师大附中等，清北录取与 985 率常年全市领先。北京高考以「强基计划 + 综合评价 + 统招」三条路并行，头部高中在综评和强基报名资源上优势明显。",
+              "take": "升学规划拉长到 12 年看：小学学区的意义是「起点站位」，真正分层在初升高和高考。",
+              "tags": [
+                "高考",
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北京高考升学路径",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E4%BA%AC%E9%AB%98%E8%80%83%20%E5%BC%BA%E5%9F%BA%E8%AE%A1%E5%88%92%20%E7%BB%BC%E5%90%88%E8%AF%84%E4%BB%B7"
+                }
+              ]
+            },
+            {
+              "id": "20261228-edu-3",
+              "title": "官方信息渠道清单：政策以谁发布为准",
+              "desc": "西城升学政策的唯一权威出口是西城区教育考试中心（每年 4-5 月发布义务教育入学政策）与北京市教委官网；北京市义务教育入学服务平台为统一报名入口。公众号解读文章仅作参考，冲突时以官方为准。",
+              "take": "所有升学决策前，先去官方渠道核对当年原文——每年政策都有微调。",
+              "tags": [
+                "官方渠道"
+              ],
+              "links": [
+                {
+                  "platform": "北京市教委",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "北京市教育委员会官网",
+                  "url": "https://jw.beijing.gov.cn/"
+                },
+                {
+                  "platform": "北京市义务教育入学服务平台",
+                  "type": "官网",
+                  "kind": "article",
+                  "title": "义务教育入学服务平台",
+                  "url": "https://yjcx.bjedu.cn/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261228-house-1",
+              "title": "顶层与一层：折价是常态，但流动也最好",
+              "desc": "德胜 10 月 34 套成交里 12 套是顶层或一层，无电梯老楼六层顶折价最狠（低层需降价 10-15% 才能成交）。市场认这些房子，但折价也是真的——买它省下的钱，就是将来卖它要让出的利。",
+              "take": "自住能接受楼层，折价就是你的折扣；但别指望将来原价卖出。",
+              "tags": [
+                "楼层选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261228-house-2",
+              "title": "阳光丽景为什么能贵 2.8 万：次新 + 学区的稀缺组合",
+              "desc": "10 月阳光丽景成交 4 套、均价 13.26 万/㎡，比片区综合价高近 3 万。德胜绝大多数是老公房，成规模的次新商品房只有它——不靠走量靠稀缺。自住率 85%+，租客多为周边陪读家庭。",
+              "take": "判断改善盘价值就一句话：小区形态在整个片区里有多稀缺。",
+              "tags": [
+                "改善盘",
+                "定价逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261228-house-3",
+              "title": "「以五路通为中心」的地毯式搜索圈层怎么画",
+              "desc": "第一圈：双旗杆东里、什坊街 2 号院、德外大街乙 12 号院等五路通直划片；第二圈：育翔、西师附小划片（同属德胜学区，派位池相同）；第三圈：阳光丽景等双划片次新盘。三圈房价差可到 4 万/㎡。",
+              "take": "先划圈再逐盘建档，比中介带着 random 看房效率高得多。",
+              "tags": [
+                "选盘方法"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：五路通",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BA%94%E8%B7%AF%E9%80%9A/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "weekday": "周日",
