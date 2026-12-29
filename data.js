@@ -48,8 +48,488 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-28 05:54",
+  "updatedAt": "2026-12-29 06:53",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "weekday": "周二",
+      "issue": 45,
+      "updatedAt": "2026-12-29 06:53",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261229-ai-1",
+              "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 发布",
+              "desc": "IT之家 12 月 29 日现场消息，在今天上午的摩尔线程 MUSA 开发者大会 · 2026（MDC 2026）活动中，摩尔线程正式发布 驱动 AI 基础设施核心算力的旗舰级 GPU ——MTT S6000。 IT之家从发布会现场获悉，M。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "定位驱动 AI 基础设施核心算力的旗舰级 GPU，摩尔线程 MTT S6000 ",
+                  "url": "https://www.ithome.com/1/048/908.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：定位驱动 AI 基础设施核心算力的旗舰级",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%AE%9A%E4%BD%8D%E9%A9%B1%E5%8A%A8%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%A0%B8%E5%BF%83%E7%AE%97%E5%8A%9B%E7%9A%84%E6%97%97%E8%88%B0%E7%BA%A7%20GPU"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：定位驱动 AI 基础设施核心算力的旗舰级",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%AE%9A%E4%BD%8D%E9%A9%B1%E5%8A%A8%20AI%20%E5%9F%BA%E7%A1%80%E8%AE%BE%E6%96%BD%E6%A0%B8%E5%BF%83%E7%AE%97%E5%8A%9B%E7%9A%84%E6%97%97%E8%88%B0%E7%BA%A7%20GPU"
+                }
+              ]
+            },
+            {
+              "id": "20261229-ai-2",
+              "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+              "desc": "来自量子位的热点：突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+                  "url": "https://www.qbitai.com/2026/12/519945.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：突发！谷歌给Gemini数学能力上锁，碰",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%AA%81%E5%8F%91%20%E8%B0%B7%E6%AD%8C%E7%BB%99Gemini%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E4%B8%8A%E9%94%81%20%E7%A2%B0%E8%BF%99%E4%B8%89%E6%9D%A1%E7%BA%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：突发！谷歌给Gemini数学能力上锁，碰",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%AA%81%E5%8F%91%20%E8%B0%B7%E6%AD%8C%E7%BB%99Gemini%E6%95%B0%E5%AD%A6%E8%83%BD%E5%8A%9B%E4%B8%8A%E9%94%81%20%E7%A2%B0%E8%BF%99%E4%B8%89%E6%9D%A1%E7%BA%A2"
+                }
+              ]
+            },
+            {
+              "id": "20261229-ai-3",
+              "title": "步履所至 牵挂绵长",
+              "desc": "来自百度热搜的热点：步履所至 牵挂绵长。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "步履所至 牵挂绵长",
+                  "url": "https://m.baidu.com/s?word=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3+%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：步履所至 牵挂绵长",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3%20%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：步履所至 牵挂绵长",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%AD%A5%E5%B1%A5%E6%89%80%E8%87%B3%20%E7%89%B5%E6%8C%82%E7%BB%B5%E9%95%BF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261229-social-1",
+              "title": "“鸿茅药酒事件”当事人谭秦东去世",
+              "desc": "来自百度热搜的热点：“鸿茅药酒事件”当事人谭秦东去世。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“鸿茅药酒事件”当事人谭秦东去世",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E2%80%9D%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“鸿茅药酒事件”当事人谭秦东去世",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E2%80%9D%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“鸿茅药酒事件”当事人谭秦东去世",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E9%B8%BF%E8%8C%85%E8%8D%AF%E9%85%92%E4%BA%8B%E4%BB%B6%E2%80%9D%E5%BD%93%E4%BA%8B%E4%BA%BA%E8%B0%AD%E7%A7%A6%E4%B8%9C%E5%8E%BB%E4%B8%96"
+                }
+              ]
+            },
+            {
+              "id": "20261229-social-2",
+              "title": "一组数据感知中国经济发展活力",
+              "desc": "来自百度热搜的热点：一组数据感知中国经济发展活力。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "一组数据感知中国经济发展活力",
+                  "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：一组数据感知中国经济发展活力",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：一组数据感知中国经济发展活力",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E6%84%9F%E7%9F%A5%E4%B8%AD%E5%9B%BD%E7%BB%8F%E6%B5%8E%E5%8F%91%E5%B1%95%E6%B4%BB%E5%8A%9B"
+                }
+              ]
+            },
+            {
+              "id": "20261229-social-3",
+              "title": "“夏虫不可语冰”让日本网民震惊瘫坐",
+              "desc": "来自百度热搜的热点：“夏虫不可语冰”让日本网民震惊瘫坐。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "“夏虫不可语冰”让日本网民震惊瘫坐",
+                  "url": "https://m.baidu.com/s?word=%E2%80%9C%E5%A4%8F%E8%99%AB%E4%B8%8D%E5%8F%AF%E8%AF%AD%E5%86%B0%E2%80%9D%E8%AE%A9%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E9%9C%87%E6%83%8A%E7%98%AB%E5%9D%90&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：“夏虫不可语冰”让日本网民震惊瘫坐",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E2%80%9C%E5%A4%8F%E8%99%AB%E4%B8%8D%E5%8F%AF%E8%AF%AD%E5%86%B0%E2%80%9D%E8%AE%A9%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E9%9C%87%E6%83%8A%E7%98%AB%E5%9D%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：“夏虫不可语冰”让日本网民震惊瘫坐",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E2%80%9C%E5%A4%8F%E8%99%AB%E4%B8%8D%E5%8F%AF%E8%AF%AD%E5%86%B0%E2%80%9D%E8%AE%A9%E6%97%A5%E6%9C%AC%E7%BD%91%E6%B0%91%E9%9C%87%E6%83%8A%E7%98%AB%E5%9D%90"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261229-meme-1",
+              "title": "如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕行？",
+              "desc": "12月27日，多为网友发布视频称海口马拉松出现乌龙事件，选手出发，智界 RX 计时车却“趴窝”堵在路中间，大量选手只能从两侧绕行，出现拥堵与安全隐患。 视频画面显示，发令枪响之后，计时器已经启动，其余引导车辆正常发车，唯独这辆计时车停在原地。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待海口马拉松鸣枪开跑后，智界 RX 计时车突发故障停在赛道中央，导致选手绕",
+                  "url": "https://www.zhihu.com/question/2120593582776239400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待海口马拉松鸣枪开跑后，智界 RX",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%B5%B7%E5%8F%A3%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%B8%A3%E6%9E%AA%E5%BC%80%E8%B7%91%E5%90%8E%20%E6%99%BA%E7%95%8C%20RX%20%E8%AE%A1%E6%97%B6%E8%BD%A6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待海口马拉松鸣枪开跑后，智界 RX",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E6%B5%B7%E5%8F%A3%E9%A9%AC%E6%8B%89%E6%9D%BE%E9%B8%A3%E6%9E%AA%E5%BC%80%E8%B7%91%E5%90%8E%20%E6%99%BA%E7%95%8C%20RX%20%E8%AE%A1%E6%97%B6%E8%BD%A6"
+                }
+              ]
+            },
+            {
+              "id": "20261229-meme-2",
+              "title": "北面3398元羽绒服露肚脐",
+              "desc": "来自百度热搜的热点：北面3398元羽绒服露肚脐。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "北面3398元羽绒服露肚脐",
+                  "url": "https://m.baidu.com/s?word=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：北面3398元羽绒服露肚脐",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：北面3398元羽绒服露肚脐",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8C%97%E9%9D%A23398%E5%85%83%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%9C%B2%E8%82%9A%E8%84%90"
+                }
+              ]
+            },
+            {
+              "id": "20261229-meme-3",
+              "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎样的变化？",
+              "desc": "央视网在25号针对某大厂实习生时间发表评论文章： 央视忍无可忍怒批狼性文化！大家知道是哪家公司先带头的吗？",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "央视怒批狼性文化，国内最早带头推行狼性文化的是哪家公司？让国内的就业环境发生了怎",
+                  "url": "https://www.zhihu.com/question/2120557990348592600"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：央视怒批狼性文化，国内最早带头推行狼性文",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%AE%E8%A7%86%E6%80%92%E6%89%B9%E7%8B%BC%E6%80%A7%E6%96%87%E5%8C%96%20%E5%9B%BD%E5%86%85%E6%9C%80%E6%97%A9%E5%B8%A6%E5%A4%B4%E6%8E%A8%E8%A1%8C%E7%8B%BC%E6%80%A7%E6%96%87%E5%8C%96%E7%9A%84%E6%98%AF%E5%93%AA"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：央视怒批狼性文化，国内最早带头推行狼性文",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%AE%E8%A7%86%E6%80%92%E6%89%B9%E7%8B%BC%E6%80%A7%E6%96%87%E5%8C%96%20%E5%9B%BD%E5%86%85%E6%9C%80%E6%97%A9%E5%B8%A6%E5%A4%B4%E6%8E%A8%E8%A1%8C%E7%8B%BC%E6%80%A7%E6%96%87%E5%8C%96%E7%9A%84%E6%98%AF%E5%93%AA"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261229-edu-1",
+              "title": "给小学家长的长期视角：比择校更稳的三件事",
+              "desc": "政策年年微调，能穿越周期的只有：稳定的家庭学习环境（习惯与阅读量）、身体素质与视力储备、亲子沟通质量。西城路径的意义在于托底与公平，孩子长期的竞争力不来自某一次派位结果。",
+              "take": "把「必须进某校」的焦虑换成「六年里每天可做的事」，性价比高得多。",
+              "tags": [
+                "长期规划"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城升学 规划",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20%E5%8D%87%E5%AD%A6%20%E8%A7%84%E5%88%92"
+                }
+              ]
+            },
+            {
+              "id": "20261229-edu-2",
+              "title": "热门学区小升初的隐性门槛：六年级上学期成绩",
+              "desc": "2026 年热门学区（如德胜）部分学校录取中，六年级上学期 290 分以上成为坊间流传的参考硬门槛（非官方标准）。小升初名义免试，但热门校的实际筛选仍会参考过程性评价与校内排名。",
+              "take": "免试就近是规则，但校内成绩始终是隐性货币，六上这一学期别松。",
+              "tags": [
+                "小升初",
+                "校内成绩"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261229-edu-3",
+              "title": "「731 政策」：2020 年 7 月 31 日是西城幼升小的分水岭",
+              "desc": "731 后在西城购房或迁入户籍的，孩子幼升小不再对应单一划片学校，全部以多校划片方式在学区或相邻学区入学；731 前购房的仍可单校划片。这是西城学区房最核心的一条时间线。",
+              "take": "买房时间点直接决定入学方式，比选哪个小区更要紧。",
+              "tags": [
+                "幼升小",
+                "731政策"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 政策",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%E6%94%BF%E7%AD%96"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261229-house-1",
+              "title": "德外大街乙 12 号院：五路通划片的价格洼地样本",
+              "desc": "五路通小学划片内价格较低的社区，2026 年单价约 9.9 万/㎡（高点跌约 43%）。楼龄老、临街户型多，但总价门槛在五路通划片里相对友好，适合预算有限、认准划片池的家庭。",
+              "take": "洼地=有理由的便宜，实地确认硬伤可接受，它就是性价比。",
+              "tags": [
+                "五路通划片",
+                "价格洼地"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德外大街乙12号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E5%A4%96%E5%A4%A7%E8%A1%97%E4%B9%9912%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261229-house-2",
+              "title": "阳光丽景：德胜少有的次新商品房，改善绕不开的小区",
+              "desc": "黄寺大街 23 号院，首创开发，2002-2008 年分期建成，7 栋 2063 户，容积率 2.8、绿化率 40%，车位比 1:0.8。主力三居 130-148㎡，另有二居 92-112㎡。育翔/西师附小双划片，10 月成交单价约 13.3 万/㎡。",
+              "take": "德胜老公房占绝对多数，想要「学区 + 居住品质」，它几乎没对手——稀缺就是溢价。",
+              "tags": [
+                "改善盘",
+                "次新房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "阳光丽景小区楼书档案",
+                  "url": "https://m.ke.com/news/bj/xiaoqu/1111027381668.html"
+                },
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：阳光丽景",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%98%B3%E5%85%89%E4%B8%BD%E6%99%AF/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261229-house-3",
+              "title": "新风街 1 号院：2000 年央产大三居，德胜的「能住的老房」",
+              "desc": "2000 年央产房社区，高楼层正规三居 112㎡ 成交约 12.5 万/㎡、总价 1400 万级，满五唯一。德胜不缺老破小，缺的是楼体、户型、采光都站得住的「能住的老房」，这类房源一年出不了几套。",
+              "take": "高总价老房能撑住单价，靠的不是学区而是稀缺的居住品质。",
+              "tags": [
+                "改善盘",
+                "大三居"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新风街1号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E9%A3%8E%E8%A1%971%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "weekday": "周一",
