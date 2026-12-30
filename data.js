@@ -48,8 +48,474 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-29 06:53",
+  "updatedAt": "2026-12-30 05:56",
   "editions": [
+    {
+      "date": "2026-12-30",
+      "weekday": "周三",
+      "issue": 46,
+      "updatedAt": "2026-12-30 05:56",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261230-ai-1",
+              "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型登顶权威 A",
+              "desc": "IT之家 12 月 30 日消息， 阿里巴巴今天（12 月 30 日）发布新一代 Qwen-Audio-4 系列语音模型，涵盖实时交互（Live）、语音合成（TTS）和语音识别（ASR），部分后训练在阿里自研的平头哥真武 AI 芯片上完成。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "用自研真武 810 练出世界最强音：阿里 Qwen-Audio-4-TTS 模型",
+                  "url": "https://www.ithome.com/1/049/656.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：用自研真武 810 练出世界最强音：阿里",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%94%A8%E8%87%AA%E7%A0%94%E7%9C%9F%E6%AD%A6%20810%20%E7%BB%83%E5%87%BA%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E9%9F%B3%EF%BC%9A%E9%98%BF%E9%87%8C%20Qwe"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：用自研真武 810 练出世界最强音：阿里",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%94%A8%E8%87%AA%E7%A0%94%E7%9C%9F%E6%AD%A6%20810%20%E7%BB%83%E5%87%BA%E4%B8%96%E7%95%8C%E6%9C%80%E5%BC%BA%E9%9F%B3%EF%BC%9A%E9%98%BF%E9%87%8C%20Qwe"
+                }
+              ]
+            },
+            {
+              "id": "20261230-ai-2",
+              "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+              "desc": "来自量子位的热点：视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+                  "url": "https://www.qbitai.com/2026/12/520025.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：视频模型新源神来了！Sand.ai开源M",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E6%96%B0%E6%BA%90%E7%A5%9E%E6%9D%A5%E4%BA%86%20Sand.ai%E5%BC%80%E6%BA%90MAGI-"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：视频模型新源神来了！Sand.ai开源M",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%A7%86%E9%A2%91%E6%A8%A1%E5%9E%8B%E6%96%B0%E6%BA%90%E7%A5%9E%E6%9D%A5%E4%BA%86%20Sand.ai%E5%BC%80%E6%BA%90MAGI-"
+                }
+              ]
+            },
+            {
+              "id": "20261230-ai-3",
+              "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口",
+              "desc": "12月29日，“南大碎尸案”引爆社交媒体。有网友称该案疑似告破，一名91岁男子被捕。 15时40分，记者致电当年家属接待地点，南京市公安局鼓楼分局华侨路派出所，当地警方表示：以官方通报为准，不信谣不传谣。 在这条新闻的评论区，@南京警方 回。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪",
+                  "url": "https://www.zhihu.com/question/2121323967889928400"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：南京警方回应「南大碎尸案」仍在持续盯办，",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8D%97%E4%BA%AC%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E3%80%8C%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E3%80%8D%E4%BB%8D%E5%9C%A8%E6%8C%81%E7%BB%AD%E7%9B%AF%E5%8A%9E%2030%20%E5%B9%B4"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：南京警方回应「南大碎尸案」仍在持续盯办，",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8D%97%E4%BA%AC%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E3%80%8C%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E3%80%8D%E4%BB%8D%E5%9C%A8%E6%8C%81%E7%BB%AD%E7%9B%AF%E5%8A%9E%2030%20%E5%B9%B4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261230-social-1",
+              "title": "多国提醒民众备些现金",
+              "desc": "来自百度热搜的热点：多国提醒民众备些现金。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "多国提醒民众备些现金",
+                  "url": "https://m.baidu.com/s?word=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：多国提醒民众备些现金",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：多国提醒民众备些现金",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91"
+                }
+              ]
+            },
+            {
+              "id": "20261230-social-2",
+              "title": "古巴驻华大使谈美袭击用中文说6个字",
+              "desc": "来自百度热搜的热点：古巴驻华大使谈美袭击用中文说6个字。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "古巴驻华大使谈美袭击用中文说6个字",
+                  "url": "https://m.baidu.com/s?word=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：古巴驻华大使谈美袭击用中文说6个字",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：古巴驻华大使谈美袭击用中文说6个字",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97"
+                }
+              ]
+            },
+            {
+              "id": "20261230-social-3",
+              "title": "从有房住到住好房",
+              "desc": "来自百度热搜的热点：从有房住到住好房。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "从有房住到住好房",
+                  "url": "https://m.baidu.com/s?word=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：从有房住到住好房",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：从有房住到住好房",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261230-meme-1",
+              "title": "如何看待小明剑魔起诉前房管荔花猫一审判决被驳回全部请求，法院认定「明狗」与「炫狗」均属玩梗调",
+              "desc": "《英雄联盟》主播小明剑魔起诉前房管荔花猫名誉权侵权一案已一审宣判，法院驳回原告全部诉讼请求，案件受理费300元由原告负担。判决书显示，小明剑魔全平台粉丝约180万，具有一定公众影响力，本人也应规范自身在网络中的言行；荔花猫基于曾任直播间房管。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待小明剑魔起诉前房管荔花猫一审判决被驳回全部请求，法院认定「明狗」与「炫狗",
+                  "url": "https://www.zhihu.com/question/2121179904939258000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待小明剑魔起诉前房管荔花猫一审判决",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E5%B0%8F%E6%98%8E%E5%89%91%E9%AD%94%E8%B5%B7%E8%AF%89%E5%89%8D%E6%88%BF%E7%AE%A1%E8%8D%94%E8%8A%B1%E7%8C%AB%E4%B8%80%E5%AE%A1%E5%88%A4%E5%86%B3%E8%A2%AB%E9%A9%B3%E5%9B%9E%E5%85%A8"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待小明剑魔起诉前房管荔花猫一审判决",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E5%B0%8F%E6%98%8E%E5%89%91%E9%AD%94%E8%B5%B7%E8%AF%89%E5%89%8D%E6%88%BF%E7%AE%A1%E8%8D%94%E8%8A%B1%E7%8C%AB%E4%B8%80%E5%AE%A1%E5%88%A4%E5%86%B3%E8%A2%AB%E9%A9%B3%E5%9B%9E%E5%85%A8"
+                }
+              ]
+            },
+            {
+              "id": "20261230-meme-2",
+              "title": "热搜年度报告回望2026",
+              "desc": "来自百度热搜的热点：热搜年度报告回望2026。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "热搜年度报告回望2026",
+                  "url": "https://m.baidu.com/s?word=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：热搜年度报告回望2026",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：热搜年度报告回望2026",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026"
+                }
+              ]
+            },
+            {
+              "id": "20261230-meme-3",
+              "title": "羊年还没到 “羊蹄美甲”先火了",
+              "desc": "来自百度热搜的热点：羊年还没到 “羊蹄美甲”先火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "羊年还没到 “羊蹄美甲”先火了",
+                  "url": "https://m.baidu.com/s?word=%E7%BE%8A%E5%B9%B4%E8%BF%98%E6%B2%A1%E5%88%B0+%E2%80%9C%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E2%80%9D%E5%85%88%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：羊年还没到 “羊蹄美甲”先火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BE%8A%E5%B9%B4%E8%BF%98%E6%B2%A1%E5%88%B0%20%E2%80%9C%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E2%80%9D%E5%85%88%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：羊年还没到 “羊蹄美甲”先火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8A%E5%B9%B4%E8%BF%98%E6%B2%A1%E5%88%B0%20%E2%80%9C%E7%BE%8A%E8%B9%84%E7%BE%8E%E7%94%B2%E2%80%9D%E5%85%88%E7%81%AB%E4%BA%86"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261230-edu-1",
+              "title": "多校划片的「三优先」：二孩顺位、房本早、父母房",
+              "desc": "731 后多校划片录取顺序：同一家庭二孩可直接顺位继承老大就读的学校；同类房产中房本取得时间越早越有优势；父母房优先于四老房（祖辈房）。2027 年起父母新购房可重新超越 731 前的四老房本。",
+              "take": "多校划片不是纯摇号，家庭房产结构本身就有先后手。",
+              "tags": [
+                "幼升小",
+                "多校划片"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261230-edu-2",
+              "title": "西城小升初六大途径的录取顺序，一次填报全部生效",
+              "desc": "所有入学意向 5 月下旬一次性同时填报，按顺序录取：全区派位 → 特色/寄宿/民办 → 对口直升 → 学区登记 → 学区派位。前一批次录取后，后面批次自动作废。理解顺序是填志愿的前提。",
+              "take": "全区派位是「冲高」机会，一旦命中后面志愿全部作废，顺序要按真实意愿排。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新政全解析",
+                  "url": "https://www.xscxx.com/xiaoshengchu/xcqxsc/2026040813504.html"
+                }
+              ]
+            },
+            {
+              "id": "20261230-edu-3",
+              "title": "全区派位：西城小升初的第一优先级，2026 年扩招 1200 人",
+              "desc": "全区派位可自愿填 1-5 所全区任意初中，不看学区。2026 年总计划 6010 人，较上年扩招超 25%：十三分什刹海校区 +320、一六一广安分校 +160、四中道元 +80、三帆 +70、北师大附中 +80。",
+              "take": "名额多的学校中签概率相对高，这是普通学区内孩子进优质初中最公平的一扇门。",
+              "tags": [
+                "小升初",
+                "全区派位"
+              ],
+              "links": [
+                {
+                  "platform": "北京小升初网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "西城小升初全区派位招生计划汇总",
+                  "url": "https://www.xschu.com/zhengcezixun/88628.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261230-house-1",
+              "title": "什坊街 2 号院：跌幅最大的五路通划片盘，水分挤得最干",
+              "desc": "五路通小学划片，2021 年高点 17.86 万/㎡，2026 年回落至约 9.6 万/㎡，跌幅约 47%，是德胜跌得最狠的小区之一。老楼无电梯、户型旧，高点的溢价主要来自学位，如今已基本挤干。",
+              "take": "它标注了纯学位房的定价底线：学区溢价退潮后，房子本身值多少钱。",
+              "tags": [
+                "五路通划片",
+                "价格参考"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：什坊街2号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E4%BB%80%E5%9D%8A%E8%A1%972%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261230-house-2",
+              "title": "改善看房的九项硬清单",
+              "desc": "德胜老房子情况复杂，实地看房逐项过：产权性质（商品房/央产/经适房）、抵押查封、学位占用、税费年限、楼层与电梯、户型改造空间、车位、物业与取暖费、腾房时间。成交快的房子都是条件干净的。",
+              "take": "九项里任何一项含糊，就先别交定金——条件说清楚比藏着值钱。",
+              "tags": [
+                "看房清单"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：二手房 看房 注意事项 清单",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BA%8C%E6%89%8B%E6%88%BF%20%E7%9C%8B%E6%88%BF%20%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9%20%E6%B8%85%E5%8D%95"
+                }
+              ]
+            },
+            {
+              "id": "20261230-house-3",
+              "title": "双旗杆东里：五路通划片的主力老公房社区",
+              "desc": "五路通小学划片内体量较大的社区，2021 年高点约 14.6 万/㎡，2026 年回落至 9.4 万/㎡左右（跌幅约 36%）。户型以一居、两居为主，楼龄老但位置紧贴五路通，是「以五路通为中心」搜索时的第一圈层。",
+              "take": "价格已从高点回落三成以上，同样是老公房，它比高点时便宜了三分之一。",
+              "tags": [
+                "五路通划片",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：双旗杆东里",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%8F%8C%E6%97%97%E6%9D%86%E4%B8%9C%E9%87%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "weekday": "周二",
