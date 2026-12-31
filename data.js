@@ -48,8 +48,474 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2026-12-30 05:56",
+  "updatedAt": "2026-12-31 05:57",
   "editions": [
+    {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "issue": 47,
+      "updatedAt": "2026-12-31 05:57",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20261231-ai-1",
+              "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-Flash，",
+              "desc": "IT之家 12 月 31 日消息，中国电信人工智能科技（北京）有限公司星辰 AGI 实验室昨日（12 月 30 日）开源星辰语义大模型 Xing4.1-Flash， 在国产算力与框架上训练，主打智能体与编程场景。 根据官方介绍，Xing4.。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "8192 张昇腾芯片练出 285B AI 大模型：中国电信开源 Xing4.1-",
+                  "url": "https://www.ithome.com/1/050/221.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：8192 张昇腾芯片练出 285B AI",
+                  "url": "https://www.zhihu.com/search?type=content&q=8192%20%E5%BC%A0%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E7%BB%83%E5%87%BA%20285B%20AI%20%E5%A4%A7%E6%A8%A1%E5%9E%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：8192 张昇腾芯片练出 285B AI",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=8192%20%E5%BC%A0%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E7%BB%83%E5%87%BA%20285B%20AI%20%E5%A4%A7%E6%A8%A1%E5%9E%8B"
+                }
+              ]
+            },
+            {
+              "id": "20261231-ai-2",
+              "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+              "desc": "来自量子位的热点：200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+                  "url": "https://www.qbitai.com/2026/12/520277.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：200+任务零样本泛化、89倍效率硬刚G",
+                  "url": "https://www.zhihu.com/search?type=content&q=200%2B%E4%BB%BB%E5%8A%A1%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%B3%9B%E5%8C%96%E3%80%8189%E5%80%8D%E6%95%88%E7%8E%87%E7%A1%AC%E5%88%9AGPT-A"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：200+任务零样本泛化、89倍效率硬刚G",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=200%2B%E4%BB%BB%E5%8A%A1%E9%9B%B6%E6%A0%B7%E6%9C%AC%E6%B3%9B%E5%8C%96%E3%80%8189%E5%80%8D%E6%95%88%E7%8E%87%E7%A1%AC%E5%88%9AGPT-A"
+                }
+              ]
+            },
+            {
+              "id": "20261231-ai-3",
+              "title": "小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来",
+              "desc": "IT之家注意到，此案源于2024年8月13日发布的一条对撞测试视频。2024年8月14日报道，汽车博主高若翔（网名“原来是翔翔啊”）发布《当小米SU7撞上一辆极氪007》，称小米SU7碰撞后小电瓶断电、车门无法打开、紧急呼叫未接通。 该视频。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "小米SU7碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车",
+                  "url": "https://www.zhihu.com/question/2121887157921118000"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：小米SU7碰撞测试博主「原来是翔翔啊」获",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%B0%8F%E7%B1%B3SU7%E7%A2%B0%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E3%80%8C%E5%8E%9F%E6%9D%A5%E6%98%AF%E7%BF%94%E7%BF%94%E5%95%8A%E3%80%8D%E8%8E%B7%E5%88%91%E4%B8%80%E5%B9%B4%E5%85%AB"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：小米SU7碰撞测试博主「原来是翔翔啊」获",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%B0%8F%E7%B1%B3SU7%E7%A2%B0%E6%92%9E%E6%B5%8B%E8%AF%95%E5%8D%9A%E4%B8%BB%E3%80%8C%E5%8E%9F%E6%9D%A5%E6%98%AF%E7%BF%94%E7%BF%94%E5%95%8A%E3%80%8D%E8%8E%B7%E5%88%91%E4%B8%80%E5%B9%B4%E5%85%AB"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20261231-social-1",
+              "title": "地表最强“跨年CP”",
+              "desc": "来自百度热搜的热点：地表最强“跨年CP”。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "地表最强“跨年CP”",
+                  "url": "https://m.baidu.com/s?word=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：地表最强“跨年CP”",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：地表最强“跨年CP”",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%BA%E2%80%9C%E8%B7%A8%E5%B9%B4CP%E2%80%9D"
+                }
+              ]
+            },
+            {
+              "id": "20261231-social-2",
+              "title": "美议员：每任总统都坚持一个中国政策",
+              "desc": "来自百度热搜的热点：美议员：每任总统都坚持一个中国政策。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "美议员：每任总统都坚持一个中国政策",
+                  "url": "https://m.baidu.com/s?word=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%AF%8F%E4%BB%BB%E6%80%BB%E7%BB%9F%E9%83%BD%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：美议员：每任总统都坚持一个中国政策",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%AF%8F%E4%BB%BB%E6%80%BB%E7%BB%9F%E9%83%BD%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：美议员：每任总统都坚持一个中国政策",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BE%8E%E8%AE%AE%E5%91%98%EF%BC%9A%E6%AF%8F%E4%BB%BB%E6%80%BB%E7%BB%9F%E9%83%BD%E5%9D%9A%E6%8C%81%E4%B8%80%E4%B8%AA%E4%B8%AD%E5%9B%BD%E6%94%BF%E7%AD%96"
+                }
+              ]
+            },
+            {
+              "id": "20261231-social-3",
+              "title": "2027“国补”政策更精准更有温度",
+              "desc": "来自百度热搜的热点：2027“国补”政策更精准更有温度。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "2027“国补”政策更精准更有温度",
+                  "url": "https://m.baidu.com/s?word=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：2027“国补”政策更精准更有温度",
+                  "url": "https://www.zhihu.com/search?type=content&q=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：2027“国补”政策更精准更有温度",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=2027%E2%80%9C%E5%9B%BD%E8%A1%A5%E2%80%9D%E6%94%BF%E7%AD%96%E6%9B%B4%E7%B2%BE%E5%87%86%E6%9B%B4%E6%9C%89%E6%B8%A9%E5%BA%A6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20261231-meme-1",
+              "title": "网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情况呢？",
+              "desc": "周末的时候看到这个帖子很唏嘘，评论区都说这是超强的执行力和自律，搭配了非常糟糕的筛选信息和认知。 但我却能共情她的情况，比如在某些靠算法推荐的平台上，本来只是有点怀疑自己生了病，结果越刷越多，越看越像，连评论区里的症状都能一一对上，甚至觉得。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情",
+                  "url": "https://www.zhihu.com/question/2120855278413537500"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：网友因口渴怀疑自己有胰岛素抵抗，此后满屏",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BD%91%E5%8F%8B%E5%9B%A0%E5%8F%A3%E6%B8%B4%E6%80%80%E7%96%91%E8%87%AA%E5%B7%B1%E6%9C%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97%20%E6%AD%A4%E5%90%8E%E6%BB%A1%E5%B1%8F%E9%83%BD%E6%98%AF%E8%BF%99%E7%A7%8D"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：网友因口渴怀疑自己有胰岛素抵抗，此后满屏",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BD%91%E5%8F%8B%E5%9B%A0%E5%8F%A3%E6%B8%B4%E6%80%80%E7%96%91%E8%87%AA%E5%B7%B1%E6%9C%89%E8%83%B0%E5%B2%9B%E7%B4%A0%E6%8A%B5%E6%8A%97%20%E6%AD%A4%E5%90%8E%E6%BB%A1%E5%B1%8F%E9%83%BD%E6%98%AF%E8%BF%99%E7%A7%8D"
+                }
+              ]
+            },
+            {
+              "id": "20261231-meme-2",
+              "title": "姑姑20年前旧衣被侄女穿火了",
+              "desc": "来自百度热搜的热点：姑姑20年前旧衣被侄女穿火了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "姑姑20年前旧衣被侄女穿火了",
+                  "url": "https://m.baidu.com/s?word=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：姑姑20年前旧衣被侄女穿火了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：姑姑20年前旧衣被侄女穿火了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20261231-meme-3",
+              "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemini 权重是",
+              "desc": "12 月 29 日，谷歌发布公告，确认其独立云端测试环境遭入侵，攻击者窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款模型的相关代码，但尚未披露模型权重是否被盗。 随后，Hugging Face 上出现了。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的Gemi",
+                  "url": "https://www.zhihu.com/question/2121637234361364500"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：如何看待谷歌代码被盗后，网友发现 Hug",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%B0%B7%E6%AD%8C%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97%E5%90%8E%20%E7%BD%91%E5%8F%8B%E5%8F%91%E7%8E%B0%20Hugging"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：如何看待谷歌代码被盗后，网友发现 Hug",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%B0%B7%E6%AD%8C%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97%E5%90%8E%20%E7%BD%91%E5%8F%8B%E5%8F%91%E7%8E%B0%20Hugging"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20261231-edu-1",
+              "title": "非京籍家庭在西城：四证审核与工作居住证新规",
+              "desc": "非京籍入学需通过四证审核（就业、住所、户口簿、居住证明）。2026 年北京工作居住证社保要求缩短至 3-12 个月，部分学历可凭中级职称申请。非京籍在西城小升初与京籍同平台填报，但住房产多校划片规则一致。",
+              "take": "非京籍家庭的关键词是「提前一年准备材料」，临到报名再办基本来不及。",
+              "tags": [
+                "非京籍"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            },
+            {
+              "id": "20261231-edu-2",
+              "title": "对口直升：80% 比例的 14 组小学-初中组合",
+              "desc": "西城 14 组直升组合（如三帆附小→三帆、宏庙→北师大实验分校、西什库→四中），直升比例 80%，要求连续 6 年本校学籍。注意：731 后购房家庭在部分热门直升校（三帆附小、宏庙、西什库等）暂不享直升资格。",
+              "take": "直升是最确定的通路，但「连续六年学籍 + 731 前购房」两个条件缺一不可。",
+              "tags": [
+                "小升初",
+                "对口直升"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261231-edu-3",
+              "title": "2026 年西城小升初新增三所优质初中，全部面向全区派位",
+              "desc": "十三分德胜校区（本部直属，8 个班约 320 人）、北京第四实验学校（初中寄宿班约 80 人，保留西城学籍）、北师大实验中学广外校区（360 人）。三所新校 2026 年 9 月开学，全部纳入全区派位。",
+              "take": "新增学位集中投放，对德胜等热门学区的派位池是直接利好。",
+              "tags": [
+                "小升初",
+                "新校"
+              ],
+              "links": [
+                {
+                  "platform": "小升初信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 西城小升初新增 3 所优质初中",
+                  "url": "https://www.xscxx.com/youshengxiao/zhuanti/2025032713587.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20261231-house-1",
+              "title": "新明胡同：育翔/实验二小双划片的老社区",
+              "desc": "划片育翔小学与实验二小德胜校区，2021 年高点约 16 万/㎡，2026 年约 9.7 万/㎡（跌幅 40%）。社区老但紧邻人定湖公园，生活配套成熟，月成交稳定在 5 套上下，流通性不错。",
+              "take": "公园旁边的老社区，居住体验比数字上的「老」要好，适合实地验证。",
+              "tags": [
+                "改善盘",
+                "老公房"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新明胡同",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E6%98%8E%E8%83%A1%E5%90%8C/"
+                },
+                {
+                  "platform": "今日头条",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区梯队及房价深度分析",
+                  "url": "https://m.toutiao.com/article/7703561980522611209"
+                }
+              ]
+            },
+            {
+              "id": "20261231-house-2",
+              "title": "德胜里一区：1987 年楼龄，成交活跃的育翔划片盘",
+              "desc": "育翔小学划片，1987 年建成，18 层带电梯塔楼，10 月成交 48-60㎡ 户型单价 10.3-11.4 万/㎡。满五唯一房源为主，挂牌价与成交价差距不大，是德胜置换链条里的标准盘。",
+              "take": "带电梯的老塔楼比无电梯板楼抗跌，看房时先看楼体形态再谈价格。",
+              "tags": [
+                "育翔划片",
+                "成交活跃"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：德胜里一区",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E5%BE%B7%E8%83%9C%E9%87%8C%E4%B8%80%E5%8C%BA/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            },
+            {
+              "id": "20261231-house-3",
+              "title": "731 政策对购房的直接影响：买房 ≠ 锁定学校",
+              "desc": "2020 年 7 月 31 日后购房，幼升小走多校划片（在学区或相邻学区内派位），「买哪套房 = 上哪所学校」的公式在西城已不成立。房子决定的是划片池，摇号与调剂仍有变数，二孩顺位是唯一的强确定项。",
+              "take": "为「某所学校」付高溢价的逻辑已经变了，为「学区整体质量」付费更稳。",
+              "tags": [
+                "731政策",
+                "购房逻辑"
+              ],
+              "links": [
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：西城 731 多校划片 买房",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%A5%BF%E5%9F%8E%20731%20%E5%A4%9A%E6%A0%A1%E5%88%92%E7%89%87%20%E4%B9%B0%E6%88%BF"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "weekday": "周三",
