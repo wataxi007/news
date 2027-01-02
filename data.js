@@ -48,8 +48,466 @@
    =========================================================== */
 
 window.NEWS_DATA = {
-  "updatedAt": "2027-01-01 06:26",
+  "updatedAt": "2027-01-02 05:48",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "weekday": "周六",
+      "issue": 49,
+      "updatedAt": "2027-01-02 05:48",
+      "mode": "auto",
+      "sections": [
+        {
+          "id": "ai",
+          "name": "人工智能",
+          "desc": "模型迭代、算力格局与产品落地",
+          "items": [
+            {
+              "id": "20270102-ai-1",
+              "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+              "desc": "IT之家 1 月 2 日消息，据路透社报道，当地时间 1 月 1 日，美国纽约州州长凯茜 · 霍楚尔宣布，在纽约州开展业务的前沿 AI 开发商一旦发生重大安全事件， 必须在 72 小时内上报州政府主管部门 。发布全新模型或对现有模型作出重大。",
+              "take": "",
+              "tags": [
+                "IT之家"
+              ],
+              "links": [
+                {
+                  "platform": "IT之家",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "纽约州 AI 安全新法生效：重大安全事件 72 小时内必须上报州政府",
+                  "url": "https://www.ithome.com/1/050/853.htm"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：纽约州 AI 安全新法生效：重大安全事件",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E7%BA%BD%E7%BA%A6%E5%B7%9E%20AI%20%E5%AE%89%E5%85%A8%E6%96%B0%E6%B3%95%E7%94%9F%E6%95%88%EF%BC%9A%E9%87%8D%E5%A4%A7%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%2072%20"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：纽约州 AI 安全新法生效：重大安全事件",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E7%BA%BD%E7%BA%A6%E5%B7%9E%20AI%20%E5%AE%89%E5%85%A8%E6%96%B0%E6%B3%95%E7%94%9F%E6%95%88%EF%BC%9A%E9%87%8D%E5%A4%A7%E5%AE%89%E5%85%A8%E4%BA%8B%E4%BB%B6%2072%20"
+                }
+              ]
+            },
+            {
+              "id": "20270102-ai-2",
+              "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+              "desc": "来自量子位的热点：一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了。",
+              "take": "",
+              "tags": [
+                "量子位"
+              ],
+              "links": [
+                {
+                  "platform": "量子位",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+                  "url": "https://www.qbitai.com/2027/01/520603.html"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：一家一直盈利的AI Infra企业，竟然",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%B8%80%E5%AE%B6%E4%B8%80%E7%9B%B4%E7%9B%88%E5%88%A9%E7%9A%84AI%20Infra%E4%BC%81%E4%B8%9A%20%E7%AB%9F%E7%84%B6%E6%8A%8A%E8%87%AA%E5%AE%B6%E6%8E%A8"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：一家一直盈利的AI Infra企业，竟然",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%B8%80%E5%AE%B6%E4%B8%80%E7%9B%B4%E7%9B%88%E5%88%A9%E7%9A%84AI%20Infra%E4%BC%81%E4%B8%9A%20%E7%AB%9F%E7%84%B6%E6%8A%8A%E8%87%AA%E5%AE%B6%E6%8E%A8"
+                }
+              ]
+            },
+            {
+              "id": "20270102-ai-3",
+              "title": "联接中外、沟通世界 讲好中国故事",
+              "desc": "来自百度热搜的热点：联接中外、沟通世界 讲好中国故事。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "联接中外、沟通世界 讲好中国故事",
+                  "url": "https://m.baidu.com/s?word=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C+%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：联接中外、沟通世界 讲好中国故事",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C%20%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：联接中外、沟通世界 讲好中国故事",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%81%94%E6%8E%A5%E4%B8%AD%E5%A4%96%E3%80%81%E6%B2%9F%E9%80%9A%E4%B8%96%E7%95%8C%20%E8%AE%B2%E5%A5%BD%E4%B8%AD%E5%9B%BD%E6%95%85%E4%BA%8B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "social",
+          "name": "社会热点",
+          "desc": "当日讨论量最高、且仍有后续的公共事件",
+          "items": [
+            {
+              "id": "20270102-social-1",
+              "title": "车厘子为啥变难吃了",
+              "desc": "来自百度热搜的热点：车厘子为啥变难吃了。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "车厘子为啥变难吃了",
+                  "url": "https://m.baidu.com/s?word=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：车厘子为啥变难吃了",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：车厘子为啥变难吃了",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BD%A6%E5%8E%98%E5%AD%90%E4%B8%BA%E5%95%A5%E5%8F%98%E9%9A%BE%E5%90%83%E4%BA%86"
+                }
+              ]
+            },
+            {
+              "id": "20270102-social-2",
+              "title": "沙梨滞销 老君山每天蒸2000斤送游客",
+              "desc": "来自百度热搜的热点：沙梨滞销 老君山每天蒸2000斤送游客。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "沙梨滞销 老君山每天蒸2000斤送游客",
+                  "url": "https://m.baidu.com/s?word=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80+%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：沙梨滞销 老君山每天蒸2000斤送游客",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80%20%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：沙梨滞销 老君山每天蒸2000斤送游客",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%B2%99%E6%A2%A8%E6%BB%9E%E9%94%80%20%E8%80%81%E5%90%9B%E5%B1%B1%E6%AF%8F%E5%A4%A9%E8%92%B82000%E6%96%A4%E9%80%81%E6%B8%B8%E5%AE%A2"
+                }
+              ]
+            },
+            {
+              "id": "20270102-social-3",
+              "title": "贾玲 如果把我换成马丽呢",
+              "desc": "来自百度热搜的热点：贾玲 如果把我换成马丽呢。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "贾玲 如果把我换成马丽呢",
+                  "url": "https://m.baidu.com/s?word=%E8%B4%BE%E7%8E%B2+%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：贾玲 如果把我换成马丽呢",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%B4%BE%E7%8E%B2%20%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：贾玲 如果把我换成马丽呢",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%B4%BE%E7%8E%B2%20%E5%A6%82%E6%9E%9C%E6%8A%8A%E6%88%91%E6%8D%A2%E6%88%90%E9%A9%AC%E4%B8%BD%E5%91%A2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meme",
+          "name": "网络热梗",
+          "desc": "正在刷屏的句式、梗图与自嘲标签",
+          "items": [
+            {
+              "id": "20270102-meme-1",
+              "title": "俄罗斯民众不畏严寒观看中国烟花",
+              "desc": "来自百度热搜的热点：俄罗斯民众不畏严寒观看中国烟花。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "俄罗斯民众不畏严寒观看中国烟花",
+                  "url": "https://m.baidu.com/s?word=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：俄罗斯民众不畏严寒观看中国烟花",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：俄罗斯民众不畏严寒观看中国烟花",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E4%BF%84%E7%BD%97%E6%96%AF%E6%B0%91%E4%BC%97%E4%B8%8D%E7%95%8F%E4%B8%A5%E5%AF%92%E8%A7%82%E7%9C%8B%E4%B8%AD%E5%9B%BD%E7%83%9F%E8%8A%B1"
+                }
+              ]
+            },
+            {
+              "id": "20270102-meme-2",
+              "title": "迎新文旅热力全开",
+              "desc": "来自百度热搜的热点：迎新文旅热力全开。",
+              "take": "",
+              "tags": [
+                "百度热搜"
+              ],
+              "links": [
+                {
+                  "platform": "百度热搜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "迎新文旅热力全开",
+                  "url": "https://m.baidu.com/s?word=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80&sa=fyb_news"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：迎新文旅热力全开",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：迎新文旅热力全开",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E8%BF%8E%E6%96%B0%E6%96%87%E6%97%85%E7%83%AD%E5%8A%9B%E5%85%A8%E5%BC%80"
+                }
+              ]
+            },
+            {
+              "id": "20270102-meme-3",
+              "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+              "desc": "全国统一的手机购新补贴退出后，多家手机厂商赶在春节前推出优惠。此前超出国补价格上限的华为 Mate 90 Pro 和 Pro Max，这次也参加了促销。据第一财经和界面新闻报道，华为的限时优惠从 12 月 31 日持续到 2 月 28 日。",
+              "take": "",
+              "tags": [
+                "知乎热榜"
+              ],
+              "links": [
+                {
+                  "platform": "知乎热榜",
+                  "type": "原文",
+                  "kind": "article",
+                  "title": "手机国补退出后，部分机型降价千元，如何看待这一现象?",
+                  "url": "https://www.zhihu.com/question/2122291834911208700"
+                },
+                {
+                  "platform": "知乎",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "知乎讨论：手机国补退出后，部分机型降价千元，如何看",
+                  "url": "https://www.zhihu.com/search?type=content&q=%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%20%E9%83%A8%E5%88%86%E6%9C%BA%E5%9E%8B%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83%20%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%BF%99%E4%B8%80%E7%8E%B0"
+                },
+                {
+                  "platform": "小红书",
+                  "type": "站内话题",
+                  "kind": "topic",
+                  "title": "小红书笔记：手机国补退出后，部分机型降价千元，如何看",
+                  "url": "https://www.xiaohongshu.com/search_result?keyword=%E6%89%8B%E6%9C%BA%E5%9B%BD%E8%A1%A5%E9%80%80%E5%87%BA%E5%90%8E%20%E9%83%A8%E5%88%86%E6%9C%BA%E5%9E%8B%E9%99%8D%E4%BB%B7%E5%8D%83%E5%85%83%20%E5%A6%82%E4%BD%95%E7%9C%8B%E5%BE%85%E8%BF%99%E4%B8%80%E7%8E%B0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "edu",
+          "name": "教育规划",
+          "desc": "北京西城升学路径与政策解读 · 以当年官方发布为准",
+          "items": [
+            {
+              "id": "20270102-edu-1",
+              "title": "学区派位是兜底批次：学区内初中必须全部填满",
+              "desc": "前面所有途径都没录取的孩子，最终按学区派位入学，且必须把学区内所有初中不重不漏填满才能提交，否则视为按系统默认顺序随机派位。志愿顺序按真实意愿排，最后一志愿放门槛较低的学校。",
+              "take": "兜底批次也有策略：填满且排好序，才不会被调剂到不想要的学校。",
+              "tags": [
+                "小升初",
+                "志愿填报"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20270102-edu-2",
+              "title": "学区登记入学：420 人的「提前下车」通道",
+              "desc": "在学区内选一所对口初中（三中、七中、三十九中、五十六中等 14 所）自愿登记，报名不超过计划就直接录取。2026 年总计划 420 人。适合想提前锁定中段校、结束小升初焦虑的家庭。",
+              "take": "不求顶尖、求确定的家庭，可以在这一批次提前下车。",
+              "tags": [
+                "小升初",
+                "学区登记"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年西城区小升初完整指南",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzU5ODAzMzgyMA==&mid=2247485350&idx=1&sn=4b30e035077d8d780b35e08c24ef1f98&chksm=ffa781ca29eb3303aab20aedfae1c871ace8524229ca796cfd643b91e20165d65fc40be633d6#rd"
+                }
+              ]
+            },
+            {
+              "id": "20270102-edu-3",
+              "title": "集团化与「0.5+3」：贯通培养正在改变升学打法",
+              "desc": "北京推动教育集团贯通：集团内直升（0.5+3、1+3 项目）可提前锁定高中资源，名额逐年扩容。择校时「选集团」与「选学区」成为两条并行路线，集团内初中往往有隐性升学优势。",
+              "take": "看一所初中别只看派位名单，它属于哪个教育集团，同样影响三年后的去向。",
+              "tags": [
+                "中考",
+                "集团化"
+              ],
+              "links": [
+                {
+                  "platform": "北京中考信息网",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 北京小升初热点汇总",
+                  "url": "https://www.zhongkaobj.cn/zhaosheng/tcszs/2025050713469.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "house",
+          "name": "安家置业",
+          "desc": "五路通周边改善盘档案与购房要点 · 仅供参考，不构成任何购房建议",
+          "items": [
+            {
+              "id": "20270102-house-1",
+              "title": "马甸南村：月成交 10 套的老盘，议价空间典型案例",
+              "desc": "10 月成交 10 套，76.6㎡ 三居从挂牌 795 万谈到 681 万（议价 14.3%）。1985-89 年楼龄，南北两居三居为主。议价率高的房子多半一开始就挂高了，谈价空间要按挂牌价的虚高程度算。",
+              "take": "在德胜没有「按挂牌价成交」的默认选项，平均折价 7-8% 是常态。",
+              "tags": [
+                "议价案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：马甸南村",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E9%A9%AC%E7%94%B8%E5%8D%97%E6%9D%91/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜周记 · 每周成交复盘",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152063&idx=1&sn=e00d5d0fb03e31949f81d5ef12ff3db8&chksm=f2805e4ae251e84bf675fe0d8e4ed52341801ebe829c6167a66ddd1ab9da28f6328b757cb14b#rd"
+                }
+              ]
+            },
+            {
+              "id": "20270102-house-2",
+              "title": "新外大街甲 8 号院：央产房集中，也是高折价警示区",
+              "desc": "1979-92 年央产房社区，62-87㎡ 南北户型 10.3-11.4 万/㎡。10 月曾出现 81.5㎡ 从 910 万砍到 603.6 万成交（折价 33.7%）的极端个案——反常低价背后往往有硬伤（楼层、学位、抵押、户型）。",
+              "take": "占坑心态捡漏之前，先把产权、抵押、学位占用三件事查透。",
+              "tags": [
+                "央产房",
+                "风险案例"
+              ],
+              "links": [
+                {
+                  "platform": "贝壳",
+                  "type": "在售房源",
+                  "kind": "topic",
+                  "title": "贝壳在售：新外大街甲8号院",
+                  "url": "https://bj.ke.com/xiaoqu/rs%E6%96%B0%E5%A4%96%E5%A4%A7%E8%A1%97%E7%94%B28%E5%8F%B7%E9%99%A2/"
+                },
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "德胜学区 10 月成交全解码",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzYyMjk1MTI3NQ==&mid=2247484778&idx=1&sn=4667222b5bc802b00450b1c0930428d2&chksm=fef311f9b9b34fc1d6b043bcd957eec74792515e1c3d3389ce040693de1b40b75ab9bd7c712e#rd"
+                }
+              ]
+            },
+            {
+              "id": "20270102-house-3",
+              "title": "户型结构：两居是德胜主力，三居改善行情开始回暖",
+              "desc": "10 月德胜成交：两居 59 套占近半（10.09 万/㎡），一居 28 套单价最硬（12.01 万/㎡），三居 33 套且单价环比上涨 0.2 万——改善客户入场，大三居行情回暖，四居成交极少、波动大。",
+              "take": "改善买三居正在变得有议价筹码：供应增多、行情刚抬头、卖家在让价。",
+              "tags": [
+                "户型选择"
+              ],
+              "links": [
+                {
+                  "platform": "微信公众号",
+                  "type": "深度 / 解读",
+                  "kind": "article",
+                  "title": "2026 年 10 月西城德胜成交汇总",
+                  "url": "http://mp.weixin.qq.com/s?__biz=MzI3NTAyMDA2Mg==&mid=2649152369&idx=2&sn=40a421b4464690556aab4807c525e744&chksm=f21aa41911b6db671c72d89bdb7773ee33402441c482263dc2723d20148bb5b4dfdc7cd34322#rd"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "weekday": "周五",
